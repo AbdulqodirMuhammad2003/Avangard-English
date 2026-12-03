@@ -1154,4 +1154,45 @@ Writers link a text by **referring back** to earlier parts, so they don't repeat
       q("Clever and amusing:", ["witty", "childish", "annoying", "predictable"]),
     ]
   ),
+  "B2-30": rule(
+    "Sense verbs · assimilation · checking and clarifying",
+    `## Easily confused sense verbs
+**see / look (at) / watch**
+• We **see** automatically, if our eyes are open: It's hard to **see** in this fog.
+• We **look at** something to observe it in detail: **Look at** that house!
+• We **watch** people or things that move or change: I'm **watching** the match.
+**hear / listen (to)**
+• We **hear** automatically: I can't **hear** you.
+• **Listening** is a decision: I like **listening to** the radio.
+**touch / feel**
+• **touch** = put your hand on something (maybe by accident): Don't **touch** that, it's hot!
+• **feel** = touch to find out what it's like: He **felt** the material. Also = have an emotion: I **feel** happy.
+
+## Assimilation in natural speech
+• The sound at the end of a word changes to be closer to the next one:
+→ **/t/, /d/, /n/** before **/p/, /b/, /m/**: te**n** boys → «tem boys» · tha**t** man → «thap man»
+→ **/d/** before **/g/**: goo**d** girl → «goog girl»
+→ **/s/, /z/** before **/ʃ/**: thi**s** shop → «thish-op»
+• You don't need to produce it — but recognizing it helps you understand.
+
+## Checking understanding and clarifying
+• **Checking the other person understands:** Are you still with me? · Do you see what I mean? · You look a bit confused …
+• **Checking you understand:** Do you mean …? · So, are you saying …? · Am I right in thinking (that) …? · So, if I understand you correctly …
+• **Asking someone to repeat:** I'm sorry, I didn't quite catch that last bit. · I'm sorry, what did you say about …? · Sorry, did you say …?
+
+## Tastes
+• sweet · sour · bitter · salty · **umami** (savoury)`,
+    [
+      q("It's hard to ___ in the fog.", ["see", "look at", "watch", "listen"]),
+      q("I'm ___ the football match.", ["watching", "seeing", "looking", "looking to"]),
+      q("I like ___ podcasts.", ["listening to", "hearing", "listening", "hearing to"]),
+      q("Speak louder — I can't ___ you.", ["hear", "listen to", "listen", "watch"]),
+      q("___ how soft this jumper is!", ["Feel", "Touch at", "Watch", "See"]),
+      q("Asking someone to repeat:", ["I didn't quite catch that.", "Are you still with me?", "Do you see what I mean?", "You look confused."]),
+      q("Checking the other person understands:", ["Are you still with me?", "Do you mean …?", "Sorry, did you say …?", "Am I right in thinking …?"]),
+      q("Checking YOU understand:", ["So, are you saying …?", "Are you still with me?", "You look confused.", "Do you see what I mean?"]),
+      q("Lemons taste ___.", ["sour", "bitter", "salty", "savoury"]),
+      q("The savoury fifth taste is called ___.", ["umami", "bitter", "salty", "sour"]),
+    ]
+  ),
 };
