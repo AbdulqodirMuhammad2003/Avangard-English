@@ -1343,4 +1343,41 @@ To understand a long sentence, find the **subject, verb and object** quickly. Th
       q("Her brother really gets on her ___.", ["nerves", "nerve", "mind", "head"]),
     ]
   ),
+  "B2-35": rule(
+    "wish and if only",
+    `## wish + past simple / continuous — the present
+• For things that are **unlikely or impossible now** (we'd like them to be different):
+→ I **wish** we **lived** by the sea. · I **wish** I **was / were** more patient.
+• **wish + could** = an ability you'd like to have: I **wish** I **could** be a bit less honest sometimes.
+
+## wish + past perfect — regrets about the past
+→ I **wish** I **hadn't sold** my car. · I **wish** I**'d had** the courage to challenge her.
+
+## wish + person / thing + would — other people's behaviour
+• We want **someone else** to change; it often shows **annoyance**:
+→ I **wish** she **would stop** shouting. · I **wish** you**'d sell** those records.
+• ⚠ Not about yourself: ~~I wish I would be taller~~ → I wish I **was** taller.
+
+## if only
+• Use **if only** instead of wish in all these situations — it is **stronger, more emphatic**:
+→ **If only** I could turn back time! · **If only** I**'d listened** to my dad. · **If only** I **hadn't opened** my big mouth!
+
+## Contractions
+• **'d** can be **had** (I wish I'd listened = I had listened) or **would** (I wish you'd sell = you would sell).
+
+## Life events and choices
+• settle down · turn down (a job) · stand up to (a bully) · make up (after a row) · miss out on · take up (smoking) · move on · career path · quality time · pension`,
+    [
+      q("I wish we ___ by the sea.", ["lived", "live", "would live", "had live"]),
+      q("I wish I ___ my car. (I sold it)", ["hadn't sold", "didn't sell", "wouldn't sell", "haven't sold"]),
+      q("I wish she ___ stop shouting.", ["would", "will", "had", "does"]),
+      q("If only I ___ turn back time!", ["could", "can", "will", "would have"]),
+      q("Regret about the past:", ["wish + past perfect", "wish + would", "wish + past simple", "wish + present"]),
+      q("Annoyance at someone's behaviour:", ["wish + person + would", "wish + past perfect", "wish + present", "if + will"]),
+      q("In «I wish I'd listened», 'd = …", ["had", "would", "did", "could"]),
+      q("Say no to a job offer:", ["turn it down", "turn it up", "settle down", "make up"]),
+      q("Become friends again after a row:", ["make up", "move on", "turn down", "take up"]),
+      q("Defend yourself against a bully:", ["stand up to", "look up to", "take after", "settle down"]),
+    ]
+  ),
 };
