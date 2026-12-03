@@ -1273,4 +1273,34 @@ When the reporting verb is in the past (said, told), we usually move the verb **
       q("A new discovery in medicine:", ["medical breakthrough", "armed robbery", "economic crisis", "conflict"]),
     ]
   ),
+  "B2-33": rule(
+    "Complex sentences · adjective suffixes · retelling a story",
+    `## Understanding complex sentences
+To understand a long sentence, find the **subject, verb and object** quickly. These features can make it harder:
+• **Participle clauses:** *First founded in the US in 2006*, **BuzzFeed has** branches in several countries.
+• **Relative clauses:** **The site**, *which used to publish only lists*, now **publishes serious news**.
+• **Long subjects or objects:** BuzzFeed **provides** *a fun, easy-to-read alternative to more serious news items*.
+
+## Adjective suffixes -al, -able, -ive, -ant
+• **-al** is the most common, usually from nouns: accident → **accidental**, virus → **viral**, mind → **mental**
+• **-able, -ive, -ant** usually from verbs: drink → **drinkable**, rely → **reliable**, select → **selective**, inform → **informative**, dominate → **dominant**, relate → **relevant**
+• **-able** is a «living suffix» — we use it to make new words: google → **googleable**
+
+## Retelling a (news) story
+• **Quoting other sources:** Apparently, … · …, supposedly. · According to (the article), … · From what I read, … · … or so they say. · They reckon …
+• **Giving your own view:** The sad/strange thing about it is … · What's amazing about it is that … · Personally, I find it …
+• **Being vague:** something like (fifty people) · around (thirty) · I can't remember exactly … · (Ivan) something or other · somewhere in the region of … · …, something like that`,
+    [
+      q("The discovery was ___. (accident)", ["accidental", "accidentable", "accidentive", "accidentant"]),
+      q("This water is ___. (drink)", ["drinkable", "drinkal", "drinkive", "drinkant"]),
+      q("A news source you can trust is ___.", ["reliable", "relevant", "dominant", "viral"]),
+      q("Difficult to stop doing:", ["addictive", "objective", "selective", "informative"]),
+      q("Considering only facts, not opinion:", ["objective", "relevant", "mental", "actual"]),
+      q("___ to the article, she was born in 1887.", ["According", "Apparently", "Supposedly", "Something"]),
+      q("It took him six days, ___.", ["supposedly", "according", "something", "other"]),
+      q("His name's Lloyd something or ___.", ["other", "another", "else", "thing"]),
+      q("Which phrase is vague?", ["something like fifty", "According to the BBC", "The sad thing is", "Personally, I find"]),
+      q("In «The site, which used to publish lists, now publishes news», the subject is …", ["the site", "which", "lists", "news"]),
+    ]
+  ),
 };
