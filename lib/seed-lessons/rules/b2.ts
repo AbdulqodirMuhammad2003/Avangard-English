@@ -1113,4 +1113,45 @@ Writers link a text by **referring back** to earlier parts, so they don't repeat
       q("Notice something suddenly:", ["spot", "observe", "gaze", "distinguish"]),
     ]
   ),
+  "B2-29": rule(
+    "Conditional and conjunction clauses",
+    `## if + present, present (zero conditional)
+• For something that **always happens** as a result of something else:
+→ **If** the battery **is** low, the red light **flashes**. · You **get** a medal **if** you **finish** in the top three.
+• Any present form is possible, including modals: **If** anyone **asks**, you **can say** you're with me.
+
+## if + present, future (first conditional)
+• For a **possible future** situation:
+→ **If** I **get** the job, I**'m going to move** to San Francisco. · **If** it **gets** any colder, it **might** snow.
+• Any future form (will, going to, might …) in the main clause.
+
+## Other conjunctions + present tense with a future meaning
+• **unless** = except if: I **won't** call you **unless** I**'m** running late.
+• **in case** = because it might happen: Give me your number **in case** I **need** to call you. (also: in case … should)
+• **as soon as** = immediately after: Sam will open it **as soon as** he **gets** it.
+• **when** · **until** · **as long as** · **before** · **after**: We'll decide **when** we **get** there.
+• ⚠ Don't use **will** after these conjunctions: ~~when we will get there~~.
+
+## Commas
+• If the **if**-clause comes first, use a comma. If it comes second, no comma: You'll get into trouble if you're late.
+
+## Rating performances
+• **cross or upset:** annoying, irritating, distasteful
+• **funny:** hilarious, comical, witty
+• **boring:** tedious, pointless, predictable
+• **silly:** childish, ridiculous
+• **clever:** witty, thought-provoking`,
+    [
+      q("If you heat ice, it ___.", ["melts", "will melt", "melted", "would melt"]),
+      q("If I get the job, I ___ move abroad.", ["'m going to", "am going", "would", "moved"]),
+      q("Give me your number in case I ___ to call you.", ["need", "will need", "needed", "needing"]),
+      q("I won't call ___ I'm running late.", ["unless", "in case", "as soon as", "until"]),
+      q("We'll decide when we ___ there.", ["get", "will get", "got", "getting"]),
+      q("Wait here ___ I come back.", ["until", "unless", "in case", "if not"]),
+      q("Which conjunction means «except if»?", ["unless", "in case", "as soon as", "until"]),
+      q("Extremely funny:", ["hilarious", "tedious", "distasteful", "pointless"]),
+      q("Not interesting and taking too long:", ["tedious", "witty", "comical", "hilarious"]),
+      q("Clever and amusing:", ["witty", "childish", "annoying", "predictable"]),
+    ]
+  ),
 };
