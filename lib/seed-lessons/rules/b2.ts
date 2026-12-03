@@ -1073,4 +1073,44 @@ Writers link a text by **referring back** to earlier parts, so they don't repeat
       q("Informal way to interrupt:", ["Hang on a minute, …", "I'd like to comment on that …", "Excuse me for interrupting, but …", "I'd like to say something, if I may."]),
     ]
   ),
+  "B2-28": rule(
+    "Order of adjectives",
+    `When we use **more than one adjective before a noun**, they usually go in this order:
+
+**opinion → size → age → shape → colour → origin → purpose → material**
+
+→ a **beautiful round copper** bowl (opinion → shape → material)
+→ a **lovely bright sunny** day (opinion → quality → weather)
+→ a **small yellow rubber** boat (size → colour → material)
+→ a **brilliant old French** film (opinion → age → origin)
+→ an **exquisite 18th-century silver** teapot (opinion → age → material)
+→ a **big car** factory (size → purpose — the purpose is often a **noun**)
+
+## Two colours
+• Always use **and** between two colours: a **red and green** costume · an old **black-and-white** TV.
+
+## After a verb
+• The order is more flexible, and we put **and** before the last adjective. An opinion adjective often goes last.
+→ He was **tall, dark and handsome**. · She was **young, charming and fearless**.
+• Using more than three adjectives together is very unusual.
+
+## Commas
+• Before a noun, use commas between adjectives that give similar information: a cheap, ill-fitting leather coat.
+
+## Looking and seeing
+• **gaze** (long, with pleasure) · **stare** (long, often surprised) · **glare** (angry) · **glance** (quick) · **observe** (carefully, to learn) · **spot** (notice suddenly)
+• gaze / stare / glare / glance + **at**`,
+    [
+      q("a ___ bowl", ["beautiful round copper", "copper round beautiful", "round copper beautiful", "beautiful copper round"]),
+      q("a ___ film", ["brilliant old French", "French old brilliant", "old French brilliant", "brilliant French old"]),
+      q("the ___ boots", ["long black leather", "black long leather", "leather long black", "long leather black"]),
+      q("a red ___ green costume", ["and", "or", "with", "–"]),
+      q("He was tall, dark ___ handsome.", ["and", "but", "or", "with"]),
+      q("Which comes FIRST?", ["opinion", "colour", "material", "origin"]),
+      q("Which comes LAST before the noun?", ["material", "size", "age", "opinion"]),
+      q("Look at someone angrily:", ["glare", "gaze", "glance", "observe"]),
+      q("Look quickly:", ["glance", "stare", "gaze", "observe"]),
+      q("Notice something suddenly:", ["spot", "observe", "gaze", "distinguish"]),
+    ]
+  ),
 };
