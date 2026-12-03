@@ -1195,4 +1195,41 @@ Writers link a text by **referring back** to earlier parts, so they don't repeat
       q("The savoury fifth taste is called ___.", ["umami", "bitter", "salty", "sour"]),
     ]
   ),
+  "B2-31": rule(
+    "Reported speech",
+    `## say and tell
+• **tell** + person: He **told me** he never watched TV.
+• **say** (no person): He **said** he never watched TV. · She said **that** she was hungry.
+
+## Tense changes
+When the reporting verb is in the past (said, told), we usually move the verb **one tense back**:
+• present → past: «I'm hungry.» → He said he **was** hungry.
+• past / present perfect → past perfect: «I arrived at 6.» → He told me he**'d arrived** at 6. · «We've been shopping.» → He said they**'d been** shopping.
+• will / can / must → **would / could / had to**: «I'll be there.» → He told us he**'d be** there.
+
+## No tense change
+• If what the person said is **still true**: «I don't like action films.» → She said she **doesn't like** action films.
+• If the reporting verb is **present**: «I'm going to be late.» → Sarah **says** she**'s going to be** late.
+
+## Time references
+• yesterday → **the day before / the previous day** · tomorrow → **the next day / the following day** · next week → **the week after**
+
+## Reported questions
+• Use **ask, want to know, wonder**. The word order is like a statement (subject + verb), **no do/did**, no question mark.
+→ «When did you learn to drive?» → She wanted to know **when I'd learnt** to drive.
+→ «What time does the film start?» → Eva asked me **what time the film started**.
+• Yes/no questions: **if** or **whether** → He asked me **if** I'd always lived in Edinburgh.`,
+    [
+      q("He ___ me he never watched TV.", ["told", "said", "spoke", "asked"]),
+      q("She ___ that she was tired.", ["said", "told", "told to", "asked"]),
+      q("«I arrived at six.» → He said he ___ at six.", ["'d arrived", "arrives", "has arrived", "will arrive"]),
+      q("«I'll call you.» → She said she ___ me.", ["would call", "will called", "calls", "had call"]),
+      q("«yesterday» in reported speech:", ["the day before", "the next day", "tomorrow", "the following day"]),
+      q("«Do you like sitcoms?» → He asked me ___ I liked sitcoms.", ["if", "that", "do", "what"]),
+      q("She wanted to know where ___.", ["I lived", "did I live", "do I live", "I do live"]),
+      q("«I'm going to be late.» → Sarah says she ___ late.", ["'s going to be", "was going to be", "had been", "would be"]),
+      q("Watching several episodes at a time:", ["binge-watching", "streaming", "subscription", "survey"]),
+      q("One after another, without a break:", ["back-to-back", "commercial breaks", "couch potato", "gripping"]),
+    ]
+  ),
 };
