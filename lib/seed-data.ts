@@ -247,6 +247,7 @@ export const UNITS: UnitSeed[] = [
   { code: "B2-29", level: "B2", title: "29-dars", subtitle: "Sense of humour: if, unless, in case, as soon as", color: "blue", icon: "headphones", locked: 1, date: "", clip: null },
   { code: "B2-30", level: "B2", title: "30-dars", subtitle: "Taste and sound: sense verbs, checking and clarifying", color: "orange", icon: "chat", locked: 1, date: "", clip: null },
   { code: "B2-31", level: "B2", title: "31-dars", subtitle: "Extreme streaming: reported speech", color: "purple", icon: "book", locked: 1, date: "", clip: null },
+  { code: "B2-32", level: "B2", title: "32-dars", subtitle: "Positive news: reporting verbs", color: "green", icon: "headphones", locked: 1, date: "", clip: null },
 ];
 
 export async function seedDatabase() {

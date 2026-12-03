@@ -1232,4 +1232,45 @@ When the reporting verb is in the past (said, told), we usually move the verb **
       q("One after another, without a break:", ["back-to-back", "commercial breaks", "couch potato", "gripping"]),
     ]
   ),
+  "B2-32": rule(
+    "Reporting verbs",
+    `Instead of **say**, we often use more specific **reporting verbs**. Each verb is followed by a particular structure.
+
+## Verb patterns
+1. **+ (that) + clause:** admit, announce, claim, point out, report, argue, add
+→ The supermarket **claims (that)** the campaign was a success.
+2. **+ person + (that) + clause:** remind, assure, inform, tell
+→ The local people **assured the conservationists that** the monkeys would be easy to find.
+3. **+ to + infinitive:** agree, promise, offer, refuse
+→ Many buyers **refuse to buy** odd-shaped fruit.
+4. **+ person + to + infinitive:** tell, persuade, encourage, invite, remind, warn
+→ She **reminded me to email** him. · He **invited me to come** to the concert.
+5. **+ -ing:** deny, suggest, admit
+→ The teens **denied acting** heroically. · He **suggested watching** a film.
+6. **+ person + preposition + -ing:** blame (sb) for, praise (sb) for
+→ Police **praised the teenagers for being** honest.
+
+## Two structures possible
+• deny, promise, report, tell sb can also take **that + clause**:
+→ They **denied doing** it. = They **denied (that)** they had done it.
+
+## Pronunciation
+• In two-syllable reporting verbs, the first syllable is often weak: ad**mit** /ədˈmɪt/, re**mind** /rɪˈmaɪnd/.
+
+## Talking about news
+• **Positive:** inspiring, encouraging, uplifting · medical breakthroughs, peace agreements, environmental campaigns, a cure, victory, survival
+• **Negative:** disturbing, depressing · conflict, violence, economic crisis, suffering, armed robbery, wounded`,
+    [
+      q("She refused ___ the paper.", ["to read", "reading", "read", "that she read"]),
+      q("He admitted ___ the money.", ["taking", "to take", "take", "him to take"]),
+      q("They denied ___ it.", ["doing", "to do", "do", "them doing"]),
+      q("She reminded me ___ him.", ["to call", "calling", "call", "that call"]),
+      q("Police praised them ___ honest.", ["for being", "to be", "being", "of being"]),
+      q("«Don't forget to email him.» → She ___ me to email him.", ["reminded", "denied", "admitted", "refused"]),
+      q("«I didn't copy it.» → He ___ copying it.", ["denied", "admitted", "reminded", "invited"]),
+      q("«Would you like to come?» → She ___ me to come.", ["invited", "denied", "admitted", "refused"]),
+      q("Positive news adjective:", ["uplifting", "disturbing", "depressing", "violent"]),
+      q("A new discovery in medicine:", ["medical breakthrough", "armed robbery", "economic crisis", "conflict"]),
+    ]
+  ),
 };
