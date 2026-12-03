@@ -42,7 +42,7 @@ export const B2_34_ROUNDS: Rounds = [
   {
     title: "2-bosqich",
     words: [
-      w("💞", "relationship", "rɪˈleɪʃnʃɪp|rileyshnship", "ot", "Munosabat", "The way people feel and behave towards each other.", "Three children means three sibling relationships.", "Uchta bola — uchta aka-uka munosabati demak."),
+      w("💞", "relationship", "rɪˈleɪʃnʃɪp|rileyshnship", "ot", "Munosabat", "The way people feel and behave towards each other.", "I have a great relationship with my sister.", "Opam bilan munosabatim juda yaxshi."),
       w("❤️", "devoted to", "dɪˈvəʊtɪd tə|divoutid ta", "ibora", "…ga sadoqatli", "Loving someone very much.", "She's totally devoted to her grandfather.", "U bobosiga butunlay sadoqatli."),
       w("👵", "cares for", "ˈkeəz fə|keaz fa", "ibora", "…ga qaraydi", "Looks after someone who is ill or old.", "She cares for her elderly parents.", "U keksa ota-onasiga qaraydi."),
       w("😊", "joy", "dʒɔɪ|joy", "ot", "Quvonch", "Great happiness.", "The baby has brought a lot of joy to the family.", "Chaqaloq oilaga katta quvonch olib keldi."),
