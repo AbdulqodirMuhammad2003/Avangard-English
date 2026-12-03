@@ -1303,4 +1303,44 @@ To understand a long sentence, find the **subject, verb and object** quickly. Th
       q("In «The site, which used to publish lists, now publishes news», the subject is …", ["the site", "which", "lists", "news"]),
     ]
   ),
+  "B2-34": rule(
+    "Unreal conditionals",
+    `## Second conditional — unreal present or future
+• **if + past, would / might / could + infinitive**
+• An unreal or unlikely situation **now or in the future**:
+→ **If** our flat **was** bigger, the children **would have** a room each.
+→ **If** every couple **had** one less child, they **would save** tonnes of CO2.
+• With **I / he / she** we can use **were**: **If I were you**, I'd talk to him.
+
+## Third conditional — unreal past
+• **if + past perfect, would / might / could + have + past participle**
+• An imaginary past — how things **could have been** different:
+→ **If** we **hadn't worked** together, we **might not have met**.
+→ **If** I**'d had** more children, I**'d have been** less happy.
+
+## Mixed conditionals
+• **Unreal past → present result:** if + past perfect, would + infinitive
+→ **If** you**'d listened** properly, you**'d know** what to do (now).
+• **Unreal present → past result:** if + past, would have + past participle
+→ **If** he **was** more confident, he**'d have asked** her out (last week).
+
+## Pronunciation
+• **would / might / could** are stressed; **have** is weak /əv/: I **would** have done things differently.
+
+## Family and relationships
+• relatives: aunt, niece, sibling, twin, stepfather, sister-in-law, second cousin, godparent
+• phrases: look up to · take after · be close to · be devoted to · care for · turn to · bring up · get on sb's nerves · be left out · tell sb off · spoilt`,
+    [
+      q("If our flat ___ bigger, we'd have more space.", ["was", "had been", "would be", "is"]),
+      q("If we hadn't met, we ___ married.", ["wouldn't have got", "wouldn't get", "didn't get", "hadn't got"]),
+      q("If I ___ you, I'd apologize.", ["were", "am", "had been", "would be"]),
+      q("If you'd listened, you ___ what to do now.", ["'d know", "knew", "'d have known yesterday", "'ll know"]),
+      q("Third conditional form:", ["if + past perfect, would have + pp", "if + past, would + verb", "if + present, will + verb", "if + present, present"]),
+      q("Mixed: past cause, present result:", ["If I'd studied, I'd be a doctor now.", "If I studied, I'd be a doctor.", "If I study, I'll be a doctor.", "If I had studied, I'd have been a doctor."]),
+      q("My sister ___ after my mother — they look the same.", ["takes", "looks", "turns", "brings"]),
+      q("I often ___ to my sister for advice.", ["turn", "look", "take", "bring"]),
+      q("A brother or sister:", ["sibling", "niece", "aunt", "godparent"]),
+      q("Her brother really gets on her ___.", ["nerves", "nerve", "mind", "head"]),
+    ]
+  ),
 };

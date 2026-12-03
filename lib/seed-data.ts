@@ -249,6 +249,7 @@ export const UNITS: UnitSeed[] = [
   { code: "B2-31", level: "B2", title: "31-dars", subtitle: "Extreme streaming: reported speech", color: "purple", icon: "book", locked: 1, date: "", clip: null },
   { code: "B2-32", level: "B2", title: "32-dars", subtitle: "Positive news: reporting verbs", color: "green", icon: "headphones", locked: 1, date: "", clip: null },
   { code: "B2-33", level: "B2", title: "33-dars", subtitle: "Listicles and going viral: adjective suffixes, retelling news", color: "blue", icon: "chat", locked: 1, date: "", clip: null },
+  { code: "B2-34", level: "B2", title: "34-dars", subtitle: "Nearest and dearest: unreal conditionals", color: "orange", icon: "book", locked: 1, date: "", clip: { url: "media:navigate-b2/video/voxpops-12.mp4", title: "Vox pops 12: family", kind: "intervyu", start: null, end: null } },
 ];
 
 export async function seedDatabase() {
