@@ -51,7 +51,7 @@ import { loadExerciseQuestions, loadUnitWords, revealAnswerAction, submitExercis
 import { ANSWER_REVEALS_PER_UNIT } from "@/lib/reveals";
 import { VocabRoundFlow } from "./VocabRoundFlow";
 import { ExerciseRun, RULE_PASS_PCT } from "./ExerciseRun";
-import { levelInfo, levelLabel } from "@/lib/levels";
+import { levelInfo, levelLabel, curriculumOfLevel } from "@/lib/levels";
 import { isMediaRef, LEVEL_BOOKS, mediaUrl } from "@/lib/media";
 import { LEVEL_DONE_REASON, localizeLabel, localizeLockReason } from "@/lib/i18n";
 import { useLang, useT } from "../LangProvider";
@@ -491,7 +491,7 @@ export function LessonsBoard({
                 </a>
               ))}
             </>
-          ) : (
+          ) : curriculumOfLevel(shownLevel.code) === "englishfile" ? null : (
             <a
               href={`/handbooks/Avangard-English-${shownLevel.code}-qollanma.pdf`}
               download

@@ -378,7 +378,8 @@ export const getLevelAccess = cache(async (userId: number): Promise<LevelAccess>
     getCurriculum(userId),
   ]);
   const levels = allLevels.filter(inCurriculum(curriculum));
-  const current = me?.level ?? firstLevelOf(curriculum);
+  // Daraja boshqa kursniki bo'lsa (masalan, o'qituvchining eski darajasi) — kursning boshi.
+  const current = me?.level && levels.some((l) => l.code === me.level) ? me.level : firstLevelOf(curriculum);
   const staff = me?.role === "teacher" || (!!me?.email && PREVIEW_ALL_LEVELS_EMAILS.includes(me.email));
   if (staff) return { staff, current, visible: new Set(levels.map((l) => l.code)), completed: new Set() };
   const currentOrder = levels.find((l) => l.code === current)?.order_index ?? 0;

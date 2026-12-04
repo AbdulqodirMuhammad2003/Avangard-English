@@ -300,10 +300,14 @@ export async function finishExam(userId: number, attemptId: number, answers: Exa
   }
 
   // O'tgan o'quvchi keyingi darajaga ko'tariladi — keyingi daraja ochiladi.
+  // Keyingi daraja — o'sha kursdagi (Navigate yoki English File) navbatdagisi.
   if (passed) {
     await sql`
       UPDATE users SET level = next.code
-      FROM levels cur JOIN levels next ON next.order_index = cur.order_index + 1
+      FROM levels cur JOIN levels next ON next.order_index = (
+        SELECT min(n.order_index) FROM levels n
+        WHERE n.order_index > cur.order_index AND (n.code LIKE 'EF-%') = (cur.code LIKE 'EF-%')
+      )
       WHERE users.id = ${userId} AND users.level = ${level} AND cur.code = ${level}
     `;
   }
