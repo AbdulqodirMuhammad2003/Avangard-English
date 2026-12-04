@@ -8,6 +8,7 @@ import { ProgressRing } from "@/components/ui/ProgressRing";
 import { StatCard } from "@/components/ui/StatCard";
 import { getLang } from "@/lib/lang-server";
 import { localizeLabel, translator, type Lang, type Translate } from "@/lib/i18n";
+import { levelLabel } from "@/lib/levels";
 
 /** Dars natijasi doirasining rangi: 80%+ — yashil, 50–79% — sariq, undan past — qizil. */
 function cellColor(pct: number) {
@@ -170,7 +171,7 @@ export default async function MarksPage({
             </ProgressRing>
             <div className="relative min-w-0">
               <p className="text-xs font-bold uppercase tracking-widest text-white/60">{t("Mening natijam", "My progress")}</p>
-              <p className="font-display mt-1 text-2xl font-extrabold leading-tight">{board.level}</p>
+              <p className="font-display mt-1 text-2xl font-extrabold leading-tight">{levelLabel(board.level)}</p>
               <p className="mt-1 text-sm text-white/75">
                 {myDone >= board.units.length && board.units.length > 0
                   ? t("Barcha darslar 80%+ — imtihonga tayyorsiz!", "All lessons at 80%+ — you're ready for the exam!")
@@ -211,8 +212,8 @@ export default async function MarksPage({
         <h1 className="font-display text-2xl font-bold text-ink-950 dark:text-ink-50">{t("Baholar", "Marks")}</h1>
         <p className="text-sm text-ink-700/60 dark:text-ink-300/60">
           {t(
-            `${board.level} darajasidagi o'quvchilarning har bir dars bo'yicha natijasi (lug'at va mashqlar) va daraja imtihoni.`,
-            `Results of the students at level ${board.level} in every lesson (vocabulary and exercises) and the level exam.`
+            `${levelLabel(board.level)} darajasidagi o'quvchilarning har bir dars bo'yicha natijasi (lug'at va mashqlar) va daraja imtihoni.`,
+            `Results of the students at level ${levelLabel(board.level)} in every lesson (vocabulary and exercises) and the level exam.`
           )}
         </p>
       </div>

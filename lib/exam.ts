@@ -3,7 +3,7 @@ import { sql } from "./db";
 import { getLevelBoard, UNLOCK_RULE_ENABLED, UNLOCK_THRESHOLD } from "./data";
 import { GRAMMAR_BANKS, type ExamGrammarItem } from "./exam-bank";
 import { normalizeAnswer } from "./english-speech";
-import { levelInfo } from "./levels";
+import { curriculumOfLevel, levelInfo, levelLabel } from "./levels";
 import { localizeLabel, translator, type Lang } from "./i18n";
 
 /**
@@ -28,7 +28,7 @@ import { localizeLabel, translator, type Lang } from "./i18n";
 const EXAMS: Record<string, { title: string; bank: Record<string, ExamGrammarItem[]> }> = Object.fromEntries(
   Object.entries(GRAMMAR_BANKS).map(([code, bank]) => [
     code,
-    { title: `${levelInfo(code)?.en ?? code} (${code}) imtihoni`, bank },
+    { title: `${levelInfo(code)?.en ?? code} (${levelLabel(code)}) imtihoni`, bank },
   ])
 );
 /** Bankida savol bor (tayyor) imtihon. */
@@ -36,11 +36,12 @@ const isReady = (level: string) => Object.keys(EXAMS[level]?.bank ?? {}).length 
 const EXAM_LEVELS = Object.keys(EXAMS);
 
 /** O'quvchi qaysi daraja imtihonini ko'radi: o'z darajasiniki; u darajada
- *  imtihon hali bo'lmasa — oxirgi tayyor imtihon (o'tganini ko'rsatish uchun). */
+ *  imtihon hali bo'lmasa — o'z kursidagi oxirgi tayyor imtihon (o'tganini
+ *  ko'rsatish uchun); kursida hech biri bo'lmasa — o'z darajasi («tayyorlanmoqda»). */
 async function examLevelOf(userId: number): Promise<{ level: string; isTeacher: boolean }> {
   const [u] = await sql<{ level: string; role: string }[]>`SELECT level, role FROM users WHERE id = ${userId}`;
   return {
-    level: u && EXAMS[u.level] ? u.level : EXAM_LEVELS[EXAM_LEVELS.length - 1],
+    level: !u ? EXAM_LEVELS[0] : EXAMS[u.level] ? u.level : EXAM_LEVELS.filter((c) => curriculumOfLevel(c) === curriculumOfLevel(u.level)).at(-1) ?? u.level,
     isTeacher: u?.role === "teacher",
   };
 }
@@ -445,7 +446,7 @@ export async function getExamStatus(userId: number, lang: Lang = "uz"): Promise<
 
   return {
     level,
-    title: t(EXAMS[level].title, `${levelInfo(level)?.en ?? level} (${level}) exam`),
+    title: t(EXAMS[level]?.title ?? `${levelInfo(level)?.en ?? level} (${levelLabel(level)}) imtihoni`, `${levelInfo(level)?.en ?? level} (${levelLabel(level)}) exam`),
     passed,
     cycle,
     attemptsUsed,

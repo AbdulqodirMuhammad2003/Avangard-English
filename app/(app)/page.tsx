@@ -8,6 +8,7 @@ import { ProgressRing } from "@/components/ui/ProgressRing";
 import { ActivityHeatmap } from "@/components/ui/ActivityHeatmap";
 import { currentUnitOf, levelUnits } from "@/lib/progress";
 import { langForLevel, localizeLabel, translator } from "@/lib/i18n";
+import { levelLabel } from "@/lib/levels";
 
 export default async function HomePage() {
   const session = await getSession();
@@ -35,14 +36,14 @@ export default async function HomePage() {
     {
       href: "/lessons",
       label: t("Darslar", "Lessons"),
-      desc: t(`${user.level} darajasida ${totalUnits} ta dars`, `${totalUnits} lessons at level ${user.level}`),
+      desc: t(`${levelLabel(user.level)} darajasida ${totalUnits} ta dars`, `${totalUnits} lessons at level ${levelLabel(user.level)}`),
       icon: GraduationCap,
       tint: "from-azure-500 to-[#7c3aed]",
     },
     {
       href: "/lessons",
       label: t("Lug'at", "Vocabulary"),
-      desc: t(`${user.level} darajasida ${totalWords} ta so'z`, `${totalWords} words at level ${user.level}`),
+      desc: t(`${levelLabel(user.level)} darajasida ${totalWords} ta so'z`, `${totalWords} words at level ${levelLabel(user.level)}`),
       icon: BookOpen,
       tint: "from-gold-400 to-gold-600",
     },
@@ -68,7 +69,7 @@ export default async function HomePage() {
           delay={60}
           value={learnedWords}
           label={t("O'rganilgan so'z", "Words learned")}
-          hint={t(`${user.level}: ${totalWords} tadan`, `${user.level}: of ${totalWords}`)}
+          hint={t(`${levelLabel(user.level)}: ${totalWords} tadan`, `${levelLabel(user.level)}: of ${totalWords}`)}
         />
         <StatCard
           icon={CalendarCheck}
@@ -114,7 +115,7 @@ export default async function HomePage() {
           <div>
             <p className="font-display text-lg font-bold text-ink-950 dark:text-ink-50">{t("Lug'at boyligi", "Your vocabulary")}</p>
             <p className="text-sm text-ink-500 dark:text-ink-400">
-              {t(`${user.level} darajasidagi so'zlardan`, `of the words at level ${user.level}`)}
+              {t(`${levelLabel(user.level)} darajasidagi so'zlardan`, `of the words at level ${levelLabel(user.level)}`)}
             </p>
           </div>
         </section>
@@ -136,7 +137,7 @@ export default async function HomePage() {
               <p className="text-xs font-bold uppercase tracking-widest text-gold-300">{t("Joriy dars", "Current lesson")}</p>
               <p className="font-display mt-1 text-lg font-bold leading-snug">{currentUnit.subtitle}</p>
               <p className="mt-0.5 text-xs text-white/60">
-                {currentUnit.level_code} · {localizeLabel(lang, currentUnit.title)} ·{" "}
+                {levelLabel(currentUnit.level_code)} · {localizeLabel(lang, currentUnit.title)} ·{" "}
                 {t(`${doneUnits} / ${totalUnits} dars tugallangan`, `${doneUnits} / ${totalUnits} lessons done`)}
               </p>
             </div>

@@ -3,6 +3,7 @@ import { cache } from "react";
 import { sql } from "./db";
 import { LEVEL_DONE_REASON } from "./i18n";
 import type { ExerciseKind } from "./seed-exercises";
+import { asCurriculum, curriculumOfLevel, firstLevelOf, type Curriculum } from "./levels";
 
 export type { ExerciseKind };
 
@@ -322,6 +323,20 @@ export async function getWordPool(): Promise<{ id: number; word: string; transla
 
 // ---------- Darajalar (A1, A2, B1, B2) ----------
 
+/** Foydalanuvchining kursi (darsligi): o'qituvchiniki — users.curriculum,
+ *  o'quvchiniki — darajasidan (EF-… darajalar — English File). Har kim
+ *  faqat o'z kursining darajalari va darslarini ko'radi. */
+export const getCurriculum = cache(async (userId: number): Promise<Curriculum> => {
+  const [me] = await sql<{ level: string | null; role: string; curriculum: string | null }[]>`
+    SELECT level, role, curriculum FROM users WHERE id = ${userId}
+  `;
+  if (!me) return "navigate";
+  return me.role === "teacher" ? asCurriculum(me.curriculum) : curriculumOfLevel(me.level);
+});
+
+/** Daraja shu kursga tegishlimi. */
+const inCurriculum = (c: Curriculum) => (l: { code: string }) => curriculumOfLevel(l.code) === c;
+
 /**
  * O'quvchining darajalarga ruxsati:
  *  - joriy daraja (`users.level`) — o'qiladi, darslar ochiladi;
@@ -342,7 +357,7 @@ export interface LevelAccess {
 }
 
 export const getLevelAccess = cache(async (userId: number): Promise<LevelAccess> => {
-  const [[me], levels, studied] = await Promise.all([
+  const [[me], allLevels, studied, curriculum] = await Promise.all([
     sql<{ level: string | null; role: string; email: string | null }[]>`
       SELECT level, role, email FROM users WHERE id = ${userId}
     `,
@@ -360,8 +375,10 @@ export const getLevelAccess = cache(async (userId: number): Promise<LevelAccess>
                     WHERE un.level_id = l.id AND p.user_id = ${userId})
          OR EXISTS (SELECT 1 FROM exam_attempts a WHERE a.user_id = ${userId} AND a.level_code = l.code AND a.passed = 1)
     `,
+    getCurriculum(userId),
   ]);
-  const current = me?.level ?? "A1";
+  const levels = allLevels.filter(inCurriculum(curriculum));
+  const current = me?.level ?? firstLevelOf(curriculum);
   const staff = me?.role === "teacher" || (!!me?.email && PREVIEW_ALL_LEVELS_EMAILS.includes(me.email));
   if (staff) return { staff, current, visible: new Set(levels.map((l) => l.code)), completed: new Set() };
   const currentOrder = levels.find((l) => l.code === current)?.order_index ?? 0;
@@ -398,13 +415,14 @@ export async function canStudy(
 
 /** Darajalar ro'yxati o'quvchi ruxsati bilan (getLevelAccess). */
 export async function getLevels(userId: number): Promise<LevelRecord[]> {
-  const [rows, access] = await Promise.all([
+  const [rows, access, curriculum] = await Promise.all([
     sql<Omit<LevelRecord, "locked" | "completed">[]>`
       SELECT id, code, title, description, order_index FROM levels ORDER BY order_index ASC
     `,
     getLevelAccess(userId),
+    getCurriculum(userId),
   ]);
-  return rows.map((l) => ({
+  return rows.filter(inCurriculum(curriculum)).map((l) => ({
     ...l,
     locked: access.visible.has(l.code) ? 0 : 1,
     completed: access.completed.has(l.code) ? 1 : 0,
@@ -414,6 +432,7 @@ export async function getLevels(userId: number): Promise<LevelRecord[]> {
 // ---------- Darslar (Units) ----------
 
 export async function getUnitsForUser(userId: number): Promise<UnitRecord[]> {
+  const englishFile = (await getCurriculum(userId)) === "englishfile";
   return sql<UnitRecord[]>`
     SELECT u.id, u.level_id, l.code as level_code, u.code, u.title, u.subtitle, u.color, u.icon,
            u.order_index, u.locked, u.date_label,
@@ -423,6 +442,7 @@ export async function getUnitsForUser(userId: number): Promise<UnitRecord[]> {
     JOIN levels l ON l.id = u.level_id
     LEFT JOIN user_unit_progress p ON p.unit_id = u.id AND p.user_id = ${userId}
     LEFT JOIN user_answer_reveals r ON r.unit_id = u.id AND r.user_id = ${userId}
+    WHERE (l.code LIKE 'EF-%') = ${englishFile}
     ORDER BY l.order_index ASC, u.order_index ASC
   `;
 }
@@ -670,17 +690,20 @@ export interface LevelBoard {
  *  (sinfdoshlari); o'qituvchi — faqat o'z o'quvchilari; admin
  *  `teacherId` bilan — boshqa o'qituvchining o'quvchilari (faqat ko'rish). */
 export async function getLevelBoard(userId: number, requestedLevel?: string, teacherId?: number): Promise<LevelBoard> {
-  const [me] = await sql<{ level: string; role: string; is_admin: boolean; teacher_id: number | null }[]>`
-    SELECT level, role, is_admin, teacher_id FROM users WHERE id = ${userId}
+  const [me] = await sql<{ level: string; role: string; is_admin: boolean; teacher_id: number | null; curriculum: string | null }[]>`
+    SELECT level, role, is_admin, teacher_id, curriculum FROM users WHERE id = ${userId}
   `;
   const isTeacher = me?.role === "teacher";
   let viewingTeacher: LevelBoard["viewingTeacher"] = null;
+  let viewedCurriculum: Curriculum | null = null;
   if (isTeacher && me.is_admin && teacherId && teacherId !== userId) {
-    const [t] = await sql<{ id: number; name: string }[]>`
-      SELECT id, name FROM users WHERE id = ${teacherId} AND role = 'teacher'
+    const [t] = await sql<{ id: number; name: string; curriculum: string | null }[]>`
+      SELECT id, name, curriculum FROM users WHERE id = ${teacherId} AND role = 'teacher'
     `;
-    if (t) viewingTeacher = t;
+    if (t) viewingTeacher = { id: t.id, name: t.name };
+    if (t) viewedCurriculum = asCurriculum(t.curriculum);
   }
+  const curriculum: Curriculum = viewedCurriculum ?? (isTeacher ? asCurriculum(me?.curriculum) : curriculumOfLevel(me?.level));
   const ownerId = isTeacher ? viewingTeacher?.id ?? userId : me?.teacher_id ?? null;
   // Mazmuni bor darajalar va har birida shu guruhning nechta o'quvchisi borligi.
   const levelRows = await sql<{ code: string; students: number }[]>`
@@ -689,17 +712,18 @@ export async function getLevelBoard(userId: number, requestedLevel?: string, tea
     FROM levels l WHERE EXISTS (SELECT 1 FROM units u WHERE u.level_id = l.id)
     ORDER BY l.order_index
   `;
-  const levels = levelRows.map((r) => r.code);
+  const ownLevelRows = levelRows.filter(inCurriculum(curriculum));
+  const levels = ownLevelRows.map((r) => r.code);
   // O'quvchi — faqat o'z darajasi. O'qituvchi — so'ralgan daraja, aks holda
   // o'quvchilari eng ko'p bo'lgan daraja (o'zining hisobi darajasi emas).
-  const busiest = [...levelRows].sort((a, b) => b.students - a.students)[0];
+  const busiest = [...ownLevelRows].sort((a, b) => b.students - a.students)[0];
   const level = isTeacher
     ? requestedLevel && levels.includes(requestedLevel)
       ? requestedLevel
       : busiest?.students
       ? busiest.code
-      : me?.level ?? "A1"
-    : me?.level ?? "A1";
+      : levels[0] ?? firstLevelOf(curriculum)
+    : me?.level ?? firstLevelOf(curriculum);
   const [users, units] = await Promise.all([
     sql<{ id: number; name: string; avatar_url: string | null }[]>`
       SELECT id, name, CASE WHEN avatar_url LIKE 'data:%' THEN '/avatar/' || id || '?v=' || length(avatar_url) ELSE avatar_url END AS avatar_url

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { levelLabel } from "@/lib/levels";
 
 /** O'qituvchi uchun daraja tanlagich («Baholar» va «Reyting» sahifalarida):
  *  har bir daraja — `?level=A2` havolasi. */
@@ -31,7 +32,7 @@ export function LevelSwitch({
                 : "text-ink-500 hover:bg-ink-50 hover:text-ink-900 dark:text-ink-400 dark:hover:bg-white/10 dark:hover:text-ink-50"
             }`}
           >
-            {code}
+            {levelLabel(code)}
           </Link>
         );
       })}

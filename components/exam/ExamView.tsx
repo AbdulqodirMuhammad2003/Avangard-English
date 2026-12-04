@@ -10,6 +10,7 @@ import { useLang, useT } from "../LangProvider";
 import { ProgressRing } from "../ui/ProgressRing";
 import { celebrate } from "@/lib/celebrate";
 import { completeSound } from "@/lib/sfx";
+import { levelLabel } from "@/lib/levels";
 
 const CARD =
   "rounded-3xl bg-white p-5 shadow-sm ring-1 ring-ink-950/5 sm:p-7 dark:bg-[#201b17] dark:shadow-none dark:ring-white/10";
@@ -50,7 +51,7 @@ function ExamIntro({ status }: { status: ExamStatus }) {
           <div className="min-w-0">
             <h1 className="font-display text-2xl font-bold text-ink-950 dark:text-ink-50">{status.title}</h1>
             <p className="text-sm text-ink-500 dark:text-ink-400">
-              {t(`${status.level} darajasining barcha darslari bo'yicha yakuniy imtihon.`, `The final exam for all the lessons of level ${status.level}.`)}
+              {t(`${levelLabel(status.level)} darajasining barcha darslari bo'yicha yakuniy imtihon.`, `The final exam for all the lessons of level ${levelLabel(status.level)}.`)}
             </p>
           </div>
         </div>

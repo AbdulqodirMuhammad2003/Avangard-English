@@ -51,7 +51,7 @@ import { loadExerciseQuestions, loadUnitWords, revealAnswerAction, submitExercis
 import { ANSWER_REVEALS_PER_UNIT } from "@/lib/reveals";
 import { VocabRoundFlow } from "./VocabRoundFlow";
 import { ExerciseRun, RULE_PASS_PCT } from "./ExerciseRun";
-import { levelInfo } from "@/lib/levels";
+import { levelInfo, levelLabel } from "@/lib/levels";
 import { isMediaRef, LEVEL_BOOKS, mediaUrl } from "@/lib/media";
 import { LEVEL_DONE_REASON, localizeLabel, localizeLockReason } from "@/lib/i18n";
 import { useLang, useT } from "../LangProvider";
@@ -431,7 +431,7 @@ export function LessonsBoard({
                     : "text-ink-600 hover:text-ink-900 dark:text-ink-300 dark:hover:text-ink-50"
                 }`}
               >
-                {level.code}
+                {levelLabel(level.code)}
                 {level.code === currentLevel?.code ? (
                   <span className="ml-1 text-xs font-semibold text-azure-600 dark:text-azure-300">· {t("joriy", "current")}</span>
                 ) : level.order_index < (currentLevel?.order_index ?? 0) ? (
@@ -449,7 +449,7 @@ export function LessonsBoard({
       {shownLevel && (
         <div className="mb-4 flex items-center gap-3">
           <span className="font-display rounded-2xl bg-gradient-to-br from-azure-600 to-azure-900 px-3.5 py-2 text-lg font-bold text-white shadow-sm shadow-azure-900/30">
-            {shownLevel.code}
+            {levelLabel(shownLevel.code)}
           </span>
           <div className="min-w-0">
             <p className="font-display flex flex-wrap items-center gap-x-2 gap-y-1 text-lg font-bold leading-tight text-ink-950 dark:text-ink-50">
@@ -498,7 +498,7 @@ export function LessonsBoard({
               className="btn-press flex items-center gap-2 rounded-full bg-white px-3.5 py-2 text-xs font-semibold text-ink-800 shadow-sm ring-1 ring-ink-950/5 transition-colors hover:bg-ink-50 dark:bg-white/5 dark:text-ink-100 dark:ring-white/10 dark:hover:bg-white/10"
             >
               <Download size={14} className="text-azure-600 dark:text-azure-300" />
-              {t(`${shownLevel.code} qo'llanmasi (PDF)`, `${shownLevel.code} handbook (PDF)`)}
+              {t(`${levelLabel(shownLevel.code)} qo'llanmasi (PDF)`, `${levelLabel(shownLevel.code)} handbook (PDF)`)}
             </a>
           )}
         </div>
@@ -511,8 +511,8 @@ export function LessonsBoard({
           </span>
           <p className="flex-1 text-sm text-ink-800 dark:text-ink-100">
             {t(
-              `${shownLevel.code} darajasi yakunlangan. Darslar endi yopiq, lekin har bir darsdagi natijangiz saqlanib qoladi.`,
-              `You have completed ${shownLevel.code}. Its lessons are closed now, but your result in every lesson is kept.`
+              `${levelLabel(shownLevel.code)} darajasi yakunlangan. Darslar endi yopiq, lekin har bir darsdagi natijangiz saqlanib qoladi.`,
+              `You have completed ${levelLabel(shownLevel.code)}. Its lessons are closed now, but your result in every lesson is kept.`
             )}
           </p>
           {certificateOf(shownLevel.code) && (
@@ -594,7 +594,7 @@ export function LessonsBoard({
                     )}
 
                     <span className="relative rounded-full bg-white/15 px-3 py-0.5 text-[10px] font-bold uppercase tracking-[0.18em] text-white/80 backdrop-blur-sm">
-                      {unit.level_code}
+                      {levelLabel(unit.level_code)}
                     </span>
                     <p className="font-display relative mt-3 text-3xl font-bold tracking-tight">
                       {localizeLabel(lang, unit.title)}
@@ -658,7 +658,7 @@ export function LessonsBoard({
               <button
                 key={item.kind === "unit" ? item.unit.id : `exam-${item.level}`}
                 onClick={() => scrollToCard(i)}
-                aria-label={item.kind === "unit" ? localizeLabel(lang, item.unit.title) : t(`${item.level} imtihoni`, `${item.level} exam`)}
+                aria-label={item.kind === "unit" ? localizeLabel(lang, item.unit.title) : t(`${levelLabel(item.level)} imtihoni`, `${levelLabel(item.level)} exam`)}
                 className={`h-2 rounded-full transition-all duration-300 ${
                   i === activeCard
                     ? "w-6 bg-gold-400"
@@ -1078,7 +1078,7 @@ function ExamCarouselCard({
       <span className="pointer-events-none absolute -bottom-6 -right-4 h-24 w-24 rounded-full bg-black/10" />
 
       <span className="relative rounded-full bg-white/15 px-3 py-0.5 text-[10px] font-bold uppercase tracking-[0.18em] text-white/80 backdrop-blur-sm">
-        {level}
+        {levelLabel(level)}
       </span>
       <span className="relative mt-4 flex h-14 w-14 items-center justify-center rounded-2xl bg-white/15">
         {passed ? <Trophy size={28} /> : <GraduationCap size={28} />}

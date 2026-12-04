@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { sql } from "@/lib/db";
 import { getSession } from "@/lib/auth";
 import { UNLOCK_THRESHOLD } from "@/lib/data";
+import { asCurriculum, curriculumOfLevel, type Curriculum } from "@/lib/levels";
 
 export interface TeacherSession {
   id: number;
@@ -38,6 +39,8 @@ export interface TeacherAccount {
   email: string | null;
   passwordViewable: boolean;
   isAdmin: boolean;
+  /** Kursi (darsligi): navigate | englishfile. */
+  curriculum: Curriculum;
   createdAt: string;
   lastActive: string | null;
   /** O'quvchilari bo'yicha umumiy ko'rsatkichlar. */
@@ -54,9 +57,9 @@ export interface TeacherAccount {
 export async function getTeacherAccounts(students: TeacherStudent[]): Promise<TeacherAccount[]> {
   const teachers = await sql<{
     id: number; name: string; username: string | null; email: string | null; password_viewable: boolean;
-    is_admin: boolean; created_at: Date; last_day: string | null;
+    is_admin: boolean; curriculum: string | null; created_at: Date; last_day: string | null;
   }[]>`
-    SELECT u.id, u.name, u.username, u.email, u.password_view IS NOT NULL AS password_viewable, u.is_admin, u.created_at,
+    SELECT u.id, u.name, u.username, u.email, u.password_view IS NOT NULL AS password_viewable, u.is_admin, u.curriculum, u.created_at,
            (SELECT to_char(max(day), 'YYYY-MM-DD') FROM user_daily_activity a WHERE a.user_id = u.id) AS last_day
     FROM users u WHERE u.role = 'teacher' ORDER BY u.is_admin DESC, u.created_at
   `;
@@ -70,6 +73,7 @@ export async function getTeacherAccounts(students: TeacherStudent[]): Promise<Te
       email: t.email,
       passwordViewable: t.password_viewable,
       isAdmin: t.is_admin,
+      curriculum: asCurriculum(t.curriculum),
       createdAt: t.created_at.toISOString().slice(0, 10),
       lastActive: t.last_day,
       students: mine.length,
@@ -108,8 +112,8 @@ export interface TeacherStudent {
   currentUnit: string | null;
 }
 
-/** Joylashtirish uchun: darajalar va ularning mazmuni bor darslari. */
-export async function getPlacementLevels(): Promise<PlacementLevel[]> {
+/** Joylashtirish uchun: o'qituvchi kursining darajalari va ularning mazmuni bor darslari. */
+export async function getPlacementLevels(curriculum: Curriculum): Promise<PlacementLevel[]> {
   const rows = await sql<{ level: string; level_title: string; id: number; title: string; subtitle: string; order_index: number }[]>`
     SELECT l.code AS level, l.title AS level_title, u.id, u.title, u.subtitle, u.order_index
     FROM units u JOIN levels l ON l.id = u.level_id
@@ -119,6 +123,7 @@ export async function getPlacementLevels(): Promise<PlacementLevel[]> {
   `;
   const levels: PlacementLevel[] = [];
   for (const r of rows) {
+    if (curriculumOfLevel(r.level) !== curriculum) continue;
     let level = levels.find((l) => l.code === r.level);
     if (!level) levels.push((level = { code: r.level, title: r.level_title, units: [] }));
     level.units.push({ id: r.id, title: r.title, subtitle: r.subtitle, order_index: r.order_index });

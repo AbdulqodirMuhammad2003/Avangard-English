@@ -10,6 +10,7 @@ import { updateProfileAction, type ProfileState } from "@/app/actions";
 import type { Certificate } from "@/lib/exam";
 import { downloadCertificate } from "@/lib/certificate";
 import { useT } from "./LangProvider";
+import { levelLabel } from "@/lib/levels";
 
 const initialState: ProfileState = {};
 
@@ -185,7 +186,7 @@ export function EditableAvatar({
                   className="flex items-center justify-between gap-3 rounded-2xl bg-gradient-to-br from-gold-50 to-gold-100 px-4 py-3 ring-1 ring-gold-200 dark:from-gold-950/40 dark:to-gold-900/20 dark:ring-gold-800/40"
                 >
                   <div className="min-w-0">
-                    <p className="text-sm font-bold text-ink-950 dark:text-ink-50">{t(`${cert.level} daraja sertifikati`, `${cert.level} level certificate`)}</p>
+                    <p className="text-sm font-bold text-ink-950 dark:text-ink-50">{t(`${levelLabel(cert.level)} daraja sertifikati`, `${levelLabel(cert.level)} level certificate`)}</p>
                     <p className="text-xs text-ink-500 dark:text-ink-400">
                       {cert.pct}% · {cert.number}
                     </p>

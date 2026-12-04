@@ -1,5 +1,5 @@
 import type { Certificate } from "./exam";
-import { levelInfo } from "./levels";
+import { levelInfo, levelLabel } from "./levels";
 
 
 const W = 2339; // A4 landshaft, ~200 dpi
@@ -70,9 +70,9 @@ export async function downloadCertificate(cert: Certificate, studentName: string
 
   const info = levelInfo(cert.level);
   const level = { uz: info?.uz.toLowerCase() ?? cert.level, en: info?.en ?? cert.level };
-  centered(ctx, `ingliz tilining ${level.uz} (${cert.level}) yakuniy imtihonini`, 1010, `400 48px ${family}`, "#334155");
+  centered(ctx, `ingliz tilining ${level.uz} (${levelLabel(cert.level)}) yakuniy imtihonini`, 1010, `400 48px ${family}`, "#334155");
   centered(ctx, `${cert.pct}% natija bilan muvaffaqiyatli topshirgani uchun berildi.`, 1080, `400 48px ${family}`, "#334155");
-  centered(ctx, `${level.en} (CEFR ${cert.level}) · IELTS ≈ ${info?.ielts ?? "—"}`, 1170, `italic 400 40px ${family}`, "#64748b");
+  centered(ctx, `${level.en} (CEFR ${levelLabel(cert.level)}) · IELTS ≈ ${info?.ielts ?? "—"}`, 1170, `italic 400 40px ${family}`, "#64748b");
 
   // Pastki qator: sana, raqam, imzo
   const date = new Date(cert.date).toLocaleDateString("uz-UZ", { day: "2-digit", month: "long", year: "numeric" });
@@ -105,7 +105,7 @@ export async function downloadCertificate(cert: Certificate, studentName: string
   ctx.stroke();
   ctx.font = `800 40px ${family}`;
   ctx.fillStyle = "#1e3a8a";
-  ctx.fillText(cert.level, W - 480, 1345);
+  ctx.fillText(levelLabel(cert.level), W - 480, 1345);
 
   const { jsPDF } = await import("jspdf");
   const pdf = new jsPDF({ orientation: "landscape", unit: "mm", format: "a4" });

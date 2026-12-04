@@ -4,7 +4,10 @@
  * sertifikat va qo'llanmalar shu ro'yxatdan foydalanadi.
  */
 export interface LevelInfo {
+  /** Bazadagi kod (levels.code, users.level). English File darajalari — EF- bilan. */
   code: string;
+  /** Saytda ko'rinadigan qisqa nom (bo'lmasa — code). */
+  label?: string;
   /** O'zbekcha nomi. */
   uz: string;
   /** Inglizcha (CEFR) nomi. */
@@ -57,6 +60,83 @@ export const LEVEL_INFO: LevelInfo[] = [
     description: "Imtihonning to'rt qismi: Listening, Reading, Writing va Speaking strategiyalari.",
     descriptionEn: "All four parts of the exam: strategies for Listening, Reading, Writing and Speaking.",
   },
+  // ---------- English File kursi (lib/levels.ts: CURRICULA) ----------
+  {
+    code: "EF-BEG",
+    label: "A1",
+    uz: "Boshlang'ich daraja",
+    en: "English File Beginner",
+    ielts: "2.0–3.0",
+    description: "Ingliz tilini noldan boshlaymiz: salomlashish, oila, sonlar va kundalik so'zlar.",
+    descriptionEn: "English from zero: greetings, family, numbers and everyday words.",
+  },
+  {
+    code: "EF-ELE",
+    label: "A2",
+    uz: "Elementar daraja",
+    en: "English File Elementary",
+    ielts: "3.0–4.0",
+    description: "Oddiy suhbatlar, o'tgan va kelasi zamon, kengroq so'z boyligi.",
+    descriptionEn: "Simple conversations, the past and the future, and a bigger vocabulary.",
+  },
+  {
+    code: "EF-PRE",
+    label: "A2+",
+    uz: "O'rtadan quyi daraja",
+    en: "English File Pre-intermediate",
+    ielts: "3.5–4.5",
+    description: "Kundalik mavzularda erkinroq gapirish va asosiy zamonlarni mustahkamlash.",
+    descriptionEn: "Speaking more freely about everyday topics and practising the main tenses.",
+  },
+  {
+    code: "EF-INT",
+    label: "B1",
+    uz: "O'rta daraja",
+    en: "English File Intermediate",
+    ielts: "4.0–5.0",
+    description: "Murakkabroq grammatika va erkin muloqot ko'nikmalari.",
+    descriptionEn: "More complex grammar and the skills to speak freely.",
+  },
+  {
+    code: "EF-UPP",
+    label: "B2",
+    uz: "Yuqori o'rta daraja",
+    en: "English File Upper-intermediate",
+    ielts: "5.5–6.5",
+    description: "Ilg'or grammatika, rasmiy nutq va o'z fikrini asoslab bayon qilish.",
+    descriptionEn: "Advanced grammar, formal speech and giving reasons for your opinions.",
+  },
+  {
+    code: "EF-ADV",
+    label: "C1",
+    uz: "Ilg'or daraja",
+    en: "English File Advanced",
+    ielts: "6.5–7.5",
+    description: "Murakkab matnlar, nozik ma'no farqlari va akademik nutq.",
+    descriptionEn: "Complex texts, fine differences in meaning and academic English.",
+  },
 ];
 
 export const levelInfo = (code: string): LevelInfo | undefined => LEVEL_INFO.find((l) => l.code === code);
+
+/** Daraja nomi saytda: «A1», English File'da ham «A1», «A2+» … */
+export const levelLabel = (code: string | null | undefined): string =>
+  code ? levelInfo(code)?.label ?? code : "";
+
+/** Kurslar (darsliklar). Har o'qituvchiga bittasi biriktiriladi
+ *  (users.curriculum), o'quvchining kursi esa uning darajasidan kelib chiqadi. */
+export type Curriculum = "navigate" | "englishfile";
+export const CURRICULA: Record<Curriculum, { title: string }> = {
+  navigate: { title: "Navigate" },
+  englishfile: { title: "English File" },
+};
+export const DEFAULT_CURRICULUM: Curriculum = "navigate";
+
+export const curriculumOfLevel = (code: string | null | undefined): Curriculum =>
+  code?.startsWith("EF-") ? "englishfile" : "navigate";
+
+export const asCurriculum = (value: string | null | undefined): Curriculum =>
+  value === "englishfile" ? "englishfile" : DEFAULT_CURRICULUM;
+
+/** Kursning birinchi darajasi (yangi o'quvchi shu yerdan boshlaydi). */
+export const firstLevelOf = (c: Curriculum): string => (c === "englishfile" ? "EF-BEG" : "A1");

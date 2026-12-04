@@ -74,6 +74,9 @@ CREATE INDEX IF NOT EXISTS users_teacher_id_idx ON users (teacher_id);
 -- Asosiy admin: barcha o'qituvchilarni va ularning o'quvchilarini ko'radi,
 -- o'qituvchi hisoblarini boshqaradi (node scripts/set-admin.mjs <login>).
 ALTER TABLE users ADD COLUMN IF NOT EXISTS is_admin BOOLEAN NOT NULL DEFAULT false;
+-- O'qituvchining kursi (darsligi): navigate | englishfile; NULL — navigate.
+-- O'quvchining kursi uning darajasidan kelib chiqadi (EF-… — English File).
+ALTER TABLE users ADD COLUMN IF NOT EXISTS curriculum TEXT;
 
 CREATE TABLE IF NOT EXISTS vocabulary_rounds (
   id SERIAL PRIMARY KEY,

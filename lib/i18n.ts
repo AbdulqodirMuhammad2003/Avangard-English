@@ -6,7 +6,7 @@
 export type Lang = "uz" | "en";
 
 export const langForLevel = (level: string | null | undefined): Lang =>
-  !level || level === "A1" ? "uz" : "en";
+  !level || level === "A1" || level === "EF-BEG" ? "uz" : "en";
 
 export type Translate = (uz: string, en: string) => string;
 

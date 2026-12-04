@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { getCurriculum } from "@/lib/data";
 import { notFound } from "next/navigation";
 import {
   getPlacementLevels,
@@ -35,14 +36,14 @@ export default async function TeacherPage({ searchParams }: PageProps<"/teacher"
     subtitle = "O'qituvchilarga login va parol bering, ularning o'quvchilari va natijalarini kuzating.";
     body = <TeachersPanel meId={me.id} teachers={teachers} candidates={candidates} />;
   } else if (otherId && otherId !== me.id) {
-    const [students, levels] = await Promise.all([getTeacherStudents(otherId), getPlacementLevels()]);
+    const [students, levels] = await Promise.all([getTeacherStudents(otherId), getCurriculum(otherId).then(getPlacementLevels)]);
     const teacher = (await getTeacherAccounts(students)).find((t) => t.id === otherId);
     if (!teacher) notFound();
     title = `${teacher.name} — o'quvchilar`;
     subtitle = "Bu o'qituvchining o'quvchilari va natijalari. U sizning o'quvchilaringizni ko'rmaydi.";
     body = <TeacherPanel students={students} levels={levels} canAdd={false} />;
   } else {
-    const [students, levels] = await Promise.all([getTeacherStudents(me.id), getPlacementLevels()]);
+    const [students, levels] = await Promise.all([getTeacherStudents(me.id), getCurriculum(me.id).then(getPlacementLevels)]);
     body = <TeacherPanel students={students} levels={levels} />;
   }
 

@@ -4,12 +4,14 @@ import { useState, useTransition } from "react";
 import Link from "next/link";
 import { Check, ChevronRight, Copy, Eye, EyeOff, KeyRound, ShieldCheck, UserMinus, UserPlus, Users, X } from "@/components/ui/IosIcons";
 import type { TeacherAccount } from "@/lib/teacher";
+import { CURRICULA } from "@/lib/levels";
 import {
   createTeacherAction,
   promoteToTeacherAction,
   resetTeacherPasswordAction,
   revealTeacherCredentialsAction,
   revokeTeacherAction,
+  setTeacherCurriculumAction,
   type TeacherActionResult,
 } from "@/app/teacher-actions";
 import { SITE_HOST, SITE_URL } from "@/lib/site";
@@ -21,6 +23,22 @@ const saveBtn =
 
 function newPassword() {
   return generatePassword() + generatePassword().slice(0, 2);
+}
+
+/** O'qituvchi qaysi kurs (darslik) bo'yicha dars o'tadi — forma maydoni. */
+function CurriculumSelect() {
+  return (
+    <div>
+      <label className={labelClass}>Kurs (darslik)</label>
+      <select name="curriculum" defaultValue="navigate" className={inputClass}>
+        {Object.entries(CURRICULA).map(([code, c]) => (
+          <option key={code} value={code}>
+            {c.title}
+          </option>
+        ))}
+      </select>
+    </div>
+  );
 }
 
 /** Yangi o'qituvchi: yaratilgach login va parol ko'rsatiladi — admin ularni
@@ -92,6 +110,7 @@ function NewTeacherForm({ onClose }: { onClose: () => void }) {
           <label className={labelClass}>Email (ixtiyoriy — Google bilan kirish uchun)</label>
           <input name="email" type="email" className={inputClass} placeholder="sherzod@gmail.com" />
         </div>
+        <CurriculumSelect />
       </div>
       <ErrorText error={error} />
       <button disabled={pending} className="btn-press rounded-full bg-gradient-to-b from-azure-600 to-azure-700 py-2.5 text-sm font-bold text-white hover:from-azure-500 hover:to-azure-600 disabled:opacity-60">
@@ -132,6 +151,7 @@ function PromoteForm({ candidates, onClose }: { candidates: { id: number; name: 
           ))}
         </select>
       </div>
+      <CurriculumSelect />
       <p className="text-xs text-ink-500 dark:text-ink-400">
         Logini va paroli o'zgarmaydi. U o'quvchilar ro'yxatidan chiqadi va o'z o'quvchilarini qo'sha oladi.
       </p>
@@ -248,6 +268,44 @@ function TeacherEditor({ teacher, mode, onDone }: { teacher: TeacherAccount; mod
   );
 }
 
+/** Kurs (darslik): o'qituvchi va uning yangi o'quvchilari qaysi darslik
+ *  bo'yicha o'qishi. Mavjud o'quvchilarning darajasi o'zgarmaydi. */
+function CurriculumPicker({ teacher }: { teacher: TeacherAccount }) {
+  const [value, setValue] = useState(teacher.curriculum);
+  const [error, setError] = useState<string | null>(null);
+  const [pending, startTransition] = useTransition();
+  return (
+    <label className="mt-3 flex flex-wrap items-center gap-2 text-xs text-ink-600 dark:text-ink-300">
+      <span className="font-semibold">Kurs (darslik):</span>
+      <select
+        value={value}
+        disabled={pending}
+        onChange={(e) => {
+          const next = e.target.value as TeacherAccount["curriculum"];
+          const prev = value;
+          setValue(next);
+          setError(null);
+          startTransition(async () => {
+            const res = await setTeacherCurriculumAction(teacher.id, next);
+            if (!res.ok) {
+              setValue(prev);
+              setError(res.error ?? "Saqlanmadi.");
+            }
+          });
+        }}
+        className="rounded-lg border border-ink-200 bg-white px-2 py-1 text-xs font-semibold text-ink-900 dark:border-white/15 dark:bg-white/5 dark:text-ink-100"
+      >
+        {Object.entries(CURRICULA).map(([code, c]) => (
+          <option key={code} value={code}>
+            {c.title}
+          </option>
+        ))}
+      </select>
+      {error && <span className="text-rose-600">{error}</span>}
+    </label>
+  );
+}
+
 /** Admin hisoblari (o'zingiz yoki boshqa admin) bu yerdan tahrirlanmaydi. */
 function TeacherCard({ teacher, isMe }: { teacher: TeacherAccount; isMe: boolean }) {
   const [mode, setMode] = useState<Mode | null>(null);
@@ -284,6 +342,7 @@ function TeacherCard({ teacher, isMe }: { teacher: TeacherAccount; isMe: boolean
       </div>
 
       {!teacher.isAdmin && <TeacherCredentials teacher={teacher} />}
+      <CurriculumPicker teacher={teacher} />
 
       <div className="mt-3 grid grid-cols-2 gap-2 text-xs sm:grid-cols-4">
         {stats.map((s) => (

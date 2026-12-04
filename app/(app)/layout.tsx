@@ -16,6 +16,7 @@ import { logoutAction } from "@/app/actions";
 import { LogOut } from "@/components/ui/IosIcons";
 import { LangProvider } from "@/components/LangProvider";
 import { langForLevel, localizeLabel, translator } from "@/lib/i18n";
+import { levelLabel } from "@/lib/levels";
 
 export default async function AppLayout({ children }: { children: React.ReactNode }) {
   const session = await getSession();
@@ -45,7 +46,7 @@ export default async function AppLayout({ children }: { children: React.ReactNod
               <ContinueButton
                 href={`/lessons?unit=${current.id}`}
                 label={t("Davom etish", "Continue")}
-                detail={`${current.level_code} · ${localizeLabel(lang, current.title)} · ${current.percent}%`}
+                detail={`${levelLabel(current.level_code)} · ${localizeLabel(lang, current.title)} · ${current.percent}%`}
                 percent={current.percent}
               />
             )}
@@ -68,7 +69,7 @@ export default async function AppLayout({ children }: { children: React.ReactNod
             >
               <div className="hidden leading-tight sm:block">
                 <p className="text-sm font-semibold text-ink-950 dark:text-ink-50">{user.name}</p>
-                <p className="text-xs text-ink-600/70 dark:text-ink-300/60">{user.level}</p>
+                <p className="text-xs text-ink-600/70 dark:text-ink-300/60">{levelLabel(user.level)}</p>
               </div>
             </EditableAvatar>
 

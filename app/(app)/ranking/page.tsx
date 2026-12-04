@@ -4,6 +4,7 @@ import { getLevelBoard } from "@/lib/data";
 import { Avatar } from "@/components/Avatar";
 import { LevelSwitch } from "@/components/LevelSwitch";
 import { getT } from "@/lib/lang-server";
+import { levelLabel } from "@/lib/levels";
 
 type Row = Awaited<ReturnType<typeof getLevelBoard>>["students"][number];
 
@@ -60,8 +61,8 @@ export default async function RankingPage({ searchParams }: { searchParams: Prom
         <h1 className="font-display text-2xl font-bold text-ink-950 dark:text-ink-50">{t("Reyting", "Ranking")}</h1>
         <p className="text-sm text-ink-500 dark:text-ink-400">
           {t(
-            `${board.level} darajasida o'qiyotgan o'quvchilar. Ball — barcha darslar bo'yicha natijalaringiz yig'indisi.`,
-            `Students at level ${board.level}. Points are the total of your results in all lessons.`
+            `${levelLabel(board.level)} darajasida o'qiyotgan o'quvchilar. Ball — barcha darslar bo'yicha natijalaringiz yig'indisi.`,
+            `Students at level ${levelLabel(board.level)}. Points are the total of your results in all lessons.`
           )}
         </p>
       </div>
