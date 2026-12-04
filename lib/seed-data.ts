@@ -216,7 +216,7 @@ export const UNITS: UnitSeed[] = [
   { code: "A2-29", level: "A2", title: "29-dars", subtitle: "At the movies: present perfect or past simple", color: "blue", icon: "chat", locked: 1, date: "", clip: { url: "media:navigate-a2/video/report-12.mp4", title: "Park Theatre", kind: "hujjatli", start: null, end: null } },
   { code: "A2-30", level: "A2", title: "30-dars", subtitle: "Bollywood and phone calls", color: "orange", icon: "headphones", locked: 1, date: "", clip: null },
   // ---------- B2 — Upper-intermediate (Navigate B2: har unitdan 3 dars — x.1, x.2, x.3–5) ----------
-  { code: "B2-01", level: "B2", title: "1-dars", subtitle: "The rules of conversation: question types", color: "blue", icon: "chat", locked: 0, date: "", clip: null },
+  { code: "B2-01", level: "B2", title: "1-dars", subtitle: "The rules of conversation: question types", color: "blue", icon: "chat", locked: 0, date: "", clip: { url: "media:navigate-b2/video/voxpops-01.mp4", title: "Vox pops 1: conversation", kind: "intervyu", start: null, end: null } },
   { code: "B2-02", level: "B2", title: "2-dars", subtitle: "Letters and emails: present perfect simple and continuous", color: "orange", icon: "book", locked: 1, date: "", clip: null },
   { code: "B2-03", level: "B2", title: "3-dars", subtitle: "Whistles, phones and emails: verbs + prepositions", color: "purple", icon: "headphones", locked: 1, date: "", clip: { url: "media:navigate-b2/video/report-01.mp4", title: "Minority languages in the British Isles", kind: "hujjatli", start: null, end: null } },
   { code: "B2-04", level: "B2", title: "4-dars", subtitle: "Out of your comfort zone: narrative tenses", color: "green", icon: "book", locked: 1, date: "", clip: null },
