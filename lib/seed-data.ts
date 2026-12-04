@@ -251,6 +251,7 @@ export const UNITS: UnitSeed[] = [
   { code: "B2-33", level: "B2", title: "33-dars", subtitle: "Listicles and going viral: adjective suffixes, retelling news", color: "blue", icon: "chat", locked: 1, date: "", clip: null },
   { code: "B2-34", level: "B2", title: "34-dars", subtitle: "Nearest and dearest: unreal conditionals", color: "orange", icon: "book", locked: 1, date: "", clip: { url: "media:navigate-b2/video/voxpops-12.mp4", title: "Vox pops 12: family", kind: "intervyu", start: null, end: null } },
   { code: "B2-35", level: "B2", title: "35-dars", subtitle: "If I could turn back time: wish and if only", color: "purple", icon: "chat", locked: 1, date: "", clip: null },
+  { code: "B2-36", level: "B2", title: "36-dars", subtitle: "Hipsters and hindsight: vague language, compound adjectives", color: "blue", icon: "headphones", locked: 1, date: "", clip: { url: "media:navigate-b2/video/report-12.mp4", title: "Dynasty – the Churchills", kind: "hujjatli", start: null, end: null } },
 ];
 
 export async function seedDatabase() {

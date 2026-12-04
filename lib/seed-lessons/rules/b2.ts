@@ -1380,4 +1380,47 @@ To understand a long sentence, find the **subject, verb and object** quickly. Th
       q("Defend yourself against a bully:", ["stand up to", "look up to", "take after", "settle down"]),
     ]
   ),
+  "B2-36": rule(
+    "Vague language, compound adjectives and looking back",
+    `## Vague language
+• In spoken English we often use **vague expressions**:
+1. when we can't think of a precise word: **kind of**, **sort of**
+→ It's **kind of** reddish. · His beard is a **sort of** orange colour.
+2. to say there are more examples in a list: **and so on**, **or whatever**, **and that kind / sort / type of thing**, **and things / stuff / places like that**
+→ The shop sells vintage clothes, records **and that kind of thing**.
+→ Some hipsters don't eat eggs or milk **or whatever**.
+• We say them **very quickly**: *kind of* sounds like "kinda", *sort of* like "sorta".
+
+## Compound adjectives
+• Made of **two words**, usually with a **hyphen**:
+1. … + past participle: **high-heeled**, **home-made**, **clean-shaven**, **thick-rimmed**
+2. … + present participle: **good-looking**, **tight-fitting**
+3. … + noun: **last-minute**, **full-time**, **second-hand**, **low-tech**
+4. … + adjective: **sugar-free**, **eco-friendly**, **brand new**
+5. … + preposition: **worn-out**, **run-down**, **turned-up**
+• ⚠ Many have a hyphen **before a noun** but not **after a verb**:
+→ a **well-known** band BUT the band is **well known**.
+
+## Reflecting on life events and choices
+• Looking back: **In retrospect, …** · **With hindsight, …**
+• Things that went well: I'm so glad I … · **Thank goodness** I … · I **couldn't have wished for** a better … · I'm very **grateful to** (person) **for** (+ -ing) · It was **a blessing in disguise**. · … was a good call.
+• Regrets: I **kick myself** about it now. · What was I thinking?
+• Resignation: **What's done is done.** · There's no point in **crying over spilt milk**.
+
+## Writing a biography
+• He was one of the greatest … **of all time** · He was **renowned / best known / famed for** …
+• He was **born and brought up in** … · **At the age of** …, he … · His life **took an unexpected turn** when … · His funeral was attended by …`,
+    [
+      q("It's ___ reddish.", ["kind of", "kinds", "sort", "a kind"]),
+      q("Clothes, music, books and ___ like that.", ["stuff", "stuffs", "so on", "whatever"]),
+      q("Opposite of «baggy»:", ["tight-fitting", "thick-rimmed", "run-down", "low-tech"]),
+      q("Opposite of «brand new»:", ["second-hand", "home-made", "little-known", "clean-shaven"]),
+      q("Correct:", ["The band is well known.", "The band is well-known.", "A well known band.", "A wellknown band."]),
+      q("___ retrospect, it was a good decision.", ["In", "With", "On", "At"]),
+      q("___ hindsight, I should never have started.", ["With", "In", "On", "By"]),
+      q("Something bad that turns out to be good:", ["a blessing in disguise", "spilt milk", "a household name", "a good call"]),
+      q("He was renowned ___ his hard training.", ["for", "of", "by", "with"]),
+      q("He was born and brought ___ in Prague.", ["up", "on", "in", "out"]),
+    ]
+  ),
 };
