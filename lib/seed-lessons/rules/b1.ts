@@ -43,4 +43,41 @@ export const B1_RULES: Record<string, LessonRule> = {
       q("___ kind of films do you like?", ["What", "How", "Which of", "Who"]),
     ]
   ),
+  "B1-02": rule(
+    "Present simple and adverbs of frequency",
+    `We use the **present simple** for habits and facts. **Adverbs of frequency** and **frequency expressions** say **how often** we do things.
+
+## 1. From 100% to 0%
+• **always** → **nearly always / usually / often / most days** → **sometimes / occasionally / every now and then** → **rarely / hardly ever** → **never**
+• Exact frequency: **once / twice / three times + a day / a week / a month**
+→ She does aerobics **twice a week**.
+
+## 2. Where do we put the adverb?
+• **Before** the main verb: He **nearly always listens** to rock music.
+• **After be**: He**'s never** late. · I**'m always** tired on Fridays.
+• In negatives, **after don't / doesn't**: We **don't usually** go abroad.
+• In questions, **after the subject**: Do **you always** work in the morning? · Are **you often** late?
+
+## 3. Where do we put longer expressions?
+• **most days, every now and then, once a week** go at the **end** or at the **beginning** of the sentence.
+→ I cook a nice meal **every now and then**. (NOT I cook every now and then a nice meal.)
+→ **Most days** he goes running.
+
+## 4. Be careful
+• **never** and **hardly ever** already have a negative meaning, so we use a **positive verb**.
+→ I **am never** late. (NOT I'm not never late.)
+• With he / she / it add **-s**: She rarely **goes** for a walk.`,
+    [
+      q("He ___ to rock music.", ["nearly always listens", "listens nearly always", "is nearly always listens", "nearly always listen"]),
+      q("She ___ late for work.", ["is never", "never is", "isn't never", "never does"]),
+      q("We ___ go abroad on holiday.", ["don't usually", "usually not", "aren't usually", "doesn't usually"]),
+      q("Do ___ in the morning?", ["you always work", "always you work", "you work always", "always work you"]),
+      q("Which sentence is correct?", ["I cook fish every now and then.", "I cook every now and then fish.", "I every now and then cook fish.", "I cook now fish every and then."]),
+      q("My doctor is angry because I ___ do exercise.", ["hardly ever", "nearly always", "often", "usually"]),
+      q("She goes to the gym on Mondays and Thursdays. She goes ___.", ["twice a week", "once a week", "twice a month", "every day"]),
+      q("Paul ___ swims in the sea — he loves it.", ["often", "never", "rarely", "hardly ever"]),
+      q("My brother ___ chess most days.", ["plays", "play", "is play", "playing"]),
+      q("How ___ do you go swimming?", ["often", "usually", "many", "much"]),
+    ]
+  ),
 };
