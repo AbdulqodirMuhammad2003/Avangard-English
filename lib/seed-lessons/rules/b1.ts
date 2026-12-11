@@ -80,4 +80,41 @@ export const B1_RULES: Record<string, LessonRule> = {
       q("How ___ do you go swimming?", ["often", "usually", "many", "much"]),
     ]
   ),
+  "B1-03": rule(
+    "Likes and dislikes; noun or verb?; and, but, so",
+    `## 1. Talking about likes and dislikes
+• 😍 I **really love** … · I'm **really into** … · I'm **really interested in** …
+• 🙂 I **quite like** … · I **don't mind** … (= it isn't a problem)
+• 🙁 I'm **not keen on** … · 😡 I **can't stand** … (= I hate)
+• After these phrases we use a **noun** or a **verb + -ing**.
+→ I'm not keen on **swimming** in cold water. · I can't stand large **crowds**.
+• **prefer A to B**: I prefer spring **to** summer. (NOT than summer)
+
+## 2. Nouns and verbs with the same form
+• Some words can be a noun **and** a verb: look, film, record, photograph, dream, plan, promise, text, post.
+→ We **looked** at the map. (verb) = We **had a look** at the map. (noun)
+• When the word is a noun, learn the verb that goes with it:
+→ **have** a look / a dream / an experience
+→ **take** a photograph
+→ **make** a film / a plan / a promise
+→ **write** a blog / a text / a post
+
+## 3. Linking ideas: and, but, so
+• **and** adds information: The weather is good **and** there aren't many people.
+• **but** shows a contrast: The beach is beautiful, **but** it's crowded.
+• **so** shows a result: It's very hot, **so** people stay at home.
+• In informal writing we often start a sentence with And, But or So.`,
+    [
+      q("I'm not keen ___ horror films.", ["on", "in", "at", "of"]),
+      q("I can't stand ___ in long queues.", ["waiting", "wait", "to waiting", "waited"]),
+      q("She's really interested ___ photography.", ["in", "on", "for", "about"]),
+      q("I prefer trains ___ buses.", ["to", "than", "from", "that"]),
+      q("«I don't mind rain» means: ___", ["rain isn't a problem for me", "I hate rain", "I love rain", "I don't know about rain"]),
+      q("Can I ___ a look at your new phone?", ["have", "do", "make", "write"]),
+      q("He always ___ promises but he forgets them.", ["makes", "does", "has", "writes"]),
+      q("In which sentence is «film» a verb?", ["Please don't film me.", "It's a great film.", "Let's watch a film.", "Who made this film?"]),
+      q("It was raining, ___ we stayed at home.", ["so", "but", "and then but", "or"]),
+      q("The hotel is cheap, ___ the rooms are very small.", ["but", "so", "because", "or"]),
+    ]
+  ),
 };
