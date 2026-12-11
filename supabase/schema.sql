@@ -261,3 +261,13 @@ CREATE TABLE IF NOT EXISTS user_answer_reveals (
   used INTEGER NOT NULL DEFAULT 0,
   PRIMARY KEY (user_id, unit_id)
 );
+
+-- Darslardagi siqilgan audio (scripts/audio-to-db.ts). Faqat /media/… orqali,
+-- tizimga kirgan foydalanuvchiga beriladi. `path` — bucket'dagi yo'l bilan bir
+-- xil: navigate-a1/audio/1.5.mp3.
+CREATE TABLE IF NOT EXISTS media_files (
+  path TEXT PRIMARY KEY,
+  content_type TEXT NOT NULL,
+  data BYTEA NOT NULL,
+  created_at TIMESTAMPTZ NOT NULL DEFAULT now()
+);
