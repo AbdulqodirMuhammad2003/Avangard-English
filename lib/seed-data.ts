@@ -242,6 +242,7 @@ export const UNITS: UnitSeed[] = [
   { code: "B1-24", level: "B1", title: "24-dars", subtitle: "Words and bad connections: make and do", color: "green", icon: "book", locked: 1, date: "", clip: null },
   { code: "B1-25", level: "B1", title: "25-dars", subtitle: "Greetings around the world: if + will / might", color: "blue", icon: "chat", locked: 1, date: "", clip: null },
   { code: "B1-26", level: "B1", title: "26-dars", subtitle: "Health and fitness: when, as soon as, before + present", color: "orange", icon: "headphones", locked: 1, date: "", clip: null },
+  { code: "B1-27", level: "B1", title: "27-dars", subtitle: "Doctors, letters and advice: verb + preposition", color: "purple", icon: "book", locked: 1, date: "", clip: null },
   // ---------- B2 — Upper-intermediate (Navigate B2: har unitdan 3 dars — x.1, x.2, x.3–5) ----------
   { code: "B2-01", level: "B2", title: "1-dars", subtitle: "The rules of conversation: question types", color: "blue", icon: "chat", locked: 0, date: "", clip: { url: "media:navigate-b2/video/voxpops-01.mp4", title: "Vox pops 1: conversation", kind: "intervyu", start: null, end: null } },
   { code: "B2-02", level: "B2", title: "2-dars", subtitle: "Letters and emails: present perfect simple and continuous", color: "orange", icon: "book", locked: 1, date: "", clip: null },

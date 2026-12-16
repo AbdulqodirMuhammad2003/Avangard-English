@@ -976,4 +976,38 @@ We use **the** when the listener knows which one we mean:
       q("I'm ___! I've worked for 14 hours.", ["exhausted", "active", "fit", "natural"]),
     ]
   ),
+  "B1-27": rule(
+    "Verb + preposition, giving advice, a formal letter",
+    `## 1. Verb + preposition: learn them together
+• depend **on** · belong **to** · happen **to** · believe **in** · succeed **in** · consist **of** · dream **of** · think **of** · work **for** · worry **about**
+→ She **depends on** social media for her job.
+
+## 2. Preposition + -ing
+→ She worried **about spending** too much time online. · I dream **of visiting** Japan.
+
+## 3. Sequencing words
+• **Firstly** → **Secondly / Next / Then / After that** → **Finally**
+
+## 4. Asking for help and giving advice
+• **Have you got anything for** insect bites? · **Could you give me something for** a headache?
+• You **should / shouldn't** rest. · **I don't think you should** go to work. · You **could try** this cream. · **It's a good idea to** sleep more.
+• Very strong advice: You **must / mustn't** …
+
+## 5. A formal letter
+• **Dear Sir/Madam** → **Yours faithfully** (you don't know the name)
+• **Dear Mrs Holt** → **Yours sincerely** (you know the name)
+• **I am writing to apply for / request …** · **Please find enclosed …** · **I look forward to hearing from you.**`,
+    [
+      q("It depends ___ the weather.", ["on", "of", "from", "in"]),
+      q("This bike belongs ___ my sister.", ["to", "for", "of", "at"]),
+      q("The course consists ___ ten lessons.", ["of", "in", "from", "on"]),
+      q("He's worried about ___ his job.", ["losing", "lose", "to lose", "lost"]),
+      q("You ___ see a doctor. (advice)", ["should", "should to", "are", "can to"]),
+      q("Have you got anything ___ a headache?", ["for", "to", "of", "on"]),
+      q("Dear Sir/Madam … Yours ___,", ["faithfully", "sincerely", "friendly", "lovely"]),
+      q("I look forward to ___ from you.", ["hearing", "hear", "heard", "to hear"]),
+      q("The doctor gave me a ___ for some tablets.", ["prescription", "certificate", "charity", "covering letter"]),
+      q("'Take it easy' means …", ["relax and rest", "work harder", "carry it carefully", "it's not difficult"]),
+    ]
+  ),
 };
