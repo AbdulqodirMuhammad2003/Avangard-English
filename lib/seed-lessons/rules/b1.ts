@@ -695,4 +695,38 @@ We use **the** when the listener knows which one we mean:
       q("It's rude ___ when someone is speaking.", ["to interrupt", "interrupt", "interrupting to", "for interrupt"]),
     ]
   ),
+  "B1-21": rule(
+    "-ed and -ing adjectives, checking into a hotel, short messages",
+    `## 1. -ed adjectives: how a person feels
+→ I'm **bored**. · She was **surprised**. · We were **disappointed**.
+
+## 2. -ing adjectives: the person or thing that causes the feeling
+→ The film was **boring**. · It's **surprising** news. · What an **annoying** noise!
+• Compare: I'm **tired** because the journey was **tiring**. (NOT I feel tiring)
+
+## 3. Paraphrasing
+• Writers use different words for the same thing, so they don't repeat:
+→ I love **Paris**, but **the French capital** is expensive.
+
+## 4. Checking into a hotel
+• Guest: **I'd like to check in, please. · Is Wi-Fi available? · Is there a charge for it? · What time is checkout?**
+• Receptionist: **Do you have a reservation? · Could you fill in the registration form, please?**
+
+## 5. Short notes and messages
+• Leave out pronouns, articles and **be**: I am on the train. → **On train.**
+• Use direct forms: Could you call back? → **Call back after 6.**
+• Use short forms: minutes → **mins**, Tuesday → **Tues**`,
+    [
+      q("I was ___ by his behaviour.", ["surprised", "surprising", "surprise", "surprises"]),
+      q("The news is very ___.", ["worrying", "worried", "worry", "worries"]),
+      q("She's ___ in history.", ["interested", "interesting", "interest", "interests"]),
+      q("I feel ___. Let's go to bed.", ["tired", "tiring", "tire", "tires"]),
+      q("It was an ___ match. Nobody sat down!", ["exciting", "excited", "excite", "excitedly"]),
+      q("Could you fill ___ this form?", ["in", "on", "up in", "at"]),
+      q("'Is there a charge?' means …", ["Do I have to pay?", "Is there electricity?", "Can I change it?", "Is it far?"]),
+      q("You arrive at a hotel. You …", ["check in", "check out", "check up", "check off"]),
+      q("Which is a good short message?", ["On bus. Home at 6.", "I am being on the bus now.", "Bus the is home.", "The bus am I six."]),
+      q("How much ___ have you got?", ["luggage", "luggages", "bags", "suitcases"]),
+    ]
+  ),
 };
