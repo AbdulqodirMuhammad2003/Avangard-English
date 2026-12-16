@@ -939,4 +939,41 @@ We use **the** when the listener knows which one we mean:
       q("Not polite = ___", ["rude", "gentle", "informal", "shy"]),
     ]
   ),
+  "B1-26": rule(
+    "Present tenses in future time clauses: when, if, as soon as, before, after",
+    `## 1. Present after time words
+• After **when, if, as soon as, before, after** we use a **present** tense to talk about the future.
+→ I'll call you **when I get** home. (NOT when I will get)
+→ You'll need to book **before you come**.
+
+## 2. will in the other part
+→ **As soon as** the sun **comes** up, we**'ll start** our walk.
+→ We**'ll be** exhausted **when** the course **finishes**.
+
+## 3. when or if?
+• **when** = I'm sure it will happen: **When** I get home, I'll have dinner.
+• **if** = it's possible, but I'm not sure: **If** it rains, we'll stay here.
+
+## 4. as soon as = immediately after
+→ I'll tell you **as soon as** I know.
+
+## 5. before and after
+• **after** + the first action: **After** I take the photo, I'll put it online.
+• **before** + the second action: **Before** I cook, I'll go for a swim.
+
+## 6. Comma
+• Time clause first → comma. Time clause second → no comma.`,
+    [
+      q("I'll text you when I ___.", ["arrive", "will arrive", "arrived", "arriving"]),
+      q("As soon as the film ends, we ___ home.", ["'ll go", "go will", "went", "going"]),
+      q("We'll have lunch after the lesson ___.", ["finishes", "will finish", "finish", "finished"]),
+      q("___ it rains tomorrow, we'll stay at home. (not sure)", ["If", "When", "After", "Before"]),
+      q("Brush your teeth ___ you go to bed.", ["before", "after", "as soon", "if"]),
+      q("'As soon as' means …", ["immediately after", "a long time before", "perhaps", "at the same time every day"]),
+      q("Which is correct?", ["I'll call you before I leave.", "I'll call you before I'll leave.", "I call you before I will leave.", "I'll call you before I left."]),
+      q("Crisps and burgers are ___ food.", ["junk", "natural", "gentle", "active"]),
+      q("You should ___ up before you run.", ["warm", "hot", "get warmly", "heat"]),
+      q("I'm ___! I've worked for 14 hours.", ["exhausted", "active", "fit", "natural"]),
+    ]
+  ),
 };
