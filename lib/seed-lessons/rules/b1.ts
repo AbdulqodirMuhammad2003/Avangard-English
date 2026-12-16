@@ -433,4 +433,42 @@ export const B1_RULES: Record<string, LessonRule> = {
       q("My cousins ___ with us next week.", ["are staying", "is staying", "stays", "staying"]),
     ]
   ),
+  "B1-12": rule(
+    "Uses of get, invitations and arrangements",
+    `## 1. Meanings of get
+• get + noun: **receive** (get a present) · **buy** (get some bread) · **obtain** (get a job) · **catch** (get the bus)
+• get + adjective / past participle: **become** → get **cold**, get **angry**, get **married**
+• **arrive**: get **home**, get **there**, get **to** work
+→ What time do you **get home**? (NOT get to home)
+• We don't often use **get** in very formal writing.
+
+## 2. Inviting
+• Check first: **Are you free …? · Are you doing anything …?**
+• **Would you like to + infinitive** → Would you like **to meet** for lunch?
+• **Do you fancy + -ing** (informal) → Do you fancy **going** out?
+
+## 3. Answering
+• Yes: **Sounds great! · I'd love to. · That'd be lovely.**
+• No (sorry + reason): **I'm afraid I can't make it because** I'm working.
+
+## 4. Suggesting a time or place
+→ **Shall we meet** at eight? · **Could we meet** on Sunday **instead**?
+→ **How about + -ing / noun** → How about **meeting** on Friday? · How about **Friday**?
+
+## 5. Emails
+• Start: **Dear Seyit** (formal) · **Hi Max** (informal) · How are things?
+• End: **I look forward to hearing from you. · Best wishes** (formal) · **See you soon · Cheers** (informal)`,
+    [
+      q("Do you fancy ___ a coffee?", ["having", "to have", "have", "had"]),
+      q("Would you like ___ with us?", ["to come", "coming", "come", "came"]),
+      q("It's getting cold. Here 'get' means …", ["become", "receive", "buy", "arrive"]),
+      q("What time do you usually ___?", ["get home", "get to home", "get at home", "get in the home"]),
+      q("I'm afraid I can't ___ it tomorrow.", ["make", "do", "have", "get to"]),
+      q("How about ___ on Tuesday instead?", ["meeting", "meet", "to meet", "met"]),
+      q("Shall we ___ at the station?", ["meet", "to meet", "meeting", "met"]),
+      q("I look forward to ___ from you.", ["hearing", "hear", "heard", "hears"]),
+      q("Which is the most formal ending?", ["Best wishes", "Cheers", "See you!", "Bye for now"]),
+      q("Which phrase accepts an invitation?", ["That'd be lovely.", "I'm afraid I can't.", "Are you free?", "How about Monday instead?"]),
+    ]
+  ),
 };
