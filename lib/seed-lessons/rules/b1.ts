@@ -1115,4 +1115,40 @@ We use **the** when the listener knows which one we mean:
       q("'It's not your ___.' 'Thank you.'", ["fault", "bill", "mark", "apology"]),
     ]
   ),
+  "B1-31": rule(
+    "If + past tense + would",
+    `## 1. Unlikely or imagined situations
+• **If + past tense, … would / wouldn't + infinitive**
+→ If people **didn't drive**, the air **would be** cleaner.
+→ If I **had** more money, I**'d travel** the world.
+• The verb is in the past, but we are talking about **now or the future**.
+
+## 2. The if-clause can come first or second
+• If it comes first, use a comma.
+→ **If** she created more jobs, she would be popular. · She would be popular **if** she created more jobs.
+
+## 3. was / were
+• After **if** we can use **was** or **were** with I, he, she, it.
+→ If the situation **was / were** better, we'd have a holiday.
+• Advice: **If I were you, I'd** see a doctor.
+
+## 4. Questions
+→ **What would you do if** you lost your job? · **Would** we **save** money if we used solar power?
+
+## 5. Compare
+• Real: If it **rains**, we**'ll stay** at home. (It's possible.)
+• Imagined: If I **had** wings, I**'d fly** to you. (It isn't real.)`,
+    [
+      q("If I ___ rich, I'd help poor people.", ["were", "am", "would be", "will be"]),
+      q("If we had a car, we ___ to the mountains.", ["would go", "will go", "went", "go"]),
+      q("What ___ you do if you saw a thief?", ["would", "did", "do", "are"]),
+      q("She'd be healthier if she ___ more.", ["slept", "sleeps", "would sleep", "will sleep"]),
+      q("If I ___ you, I'd say sorry.", ["were", "would be", "am", "be"]),
+      q("'If I had wings, …' is …", ["imagined", "real", "in the past", "certain"]),
+      q("I ___ live there if you paid me!", ["wouldn't", "didn't", "don't", "won't"]),
+      q("There's high ___, so it's hard to find a job.", ["unemployment", "hunger", "crime", "farming"]),
+      q("We can't ___ a new car. It's too expensive.", ["afford", "solve", "benefit", "improve"]),
+      q("Which is correct?", ["If I knew, I'd tell you.", "If I would know, I'd tell you.", "If I knew, I'll tell you.", "If I know, I'd tell you."]),
+    ]
+  ),
 };
