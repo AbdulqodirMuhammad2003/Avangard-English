@@ -314,4 +314,47 @@ export const B1_RULES: Record<string, LessonRule> = {
       q("I'm very nervous ___ my interview.", ["about", "for", "with", "at"]),
     ]
   ),
+  "B1-09": rule(
+    "Adverbs of manner and telling a story",
+    `## 1. Adverbs of manner: how?
+• They describe **verbs**. They tell us **how** we do something.
+→ She smiled **politely**. · He drives **carefully**.
+• Most: adjective **+ -ly** → quick – quick**ly**, loud – loud**ly**
+• Ends in -y: **-ily** → angry – angr**ily**, easy – eas**ily**
+• Irregular: good – **well** · fast – **fast** · hard – **hard**
+
+## 2. Adjective or adverb?
+→ He's a **careful** driver. (adjective + noun)
+→ He drives **carefully**. (verb + adverb)
+
+## 3. Position
+• After the object, or after the verb if there is no object.
+→ I asked **them nicely**. · I **smile politely**. (NOT I asked nicely them)
+
+## 4. Telling a story
+• Start: **A funny thing happened** this morning. · **I had a bad experience** when …
+• Go back to the story: **So, anyway, …**
+• End: **It was all OK in the end.** · I was so embarrassed!
+• Respond: **Oh no! · You're joking! · So then what happened?**
+
+## 5. Time sequencers
+• How things change: **At first** … **but after** a while … · **To begin with** … **but then** …
+• Unexpected: **suddenly** · Order: **then, next, half an hour later**
+• Ending: **in the end, finally, at last**
+
+## 6. Pronunciation
+• Before a consonant, final **-t** and **-d** are often silent: lif(t) going up, secon(d) floor`,
+    [
+      q("She sings very ___.", ["well", "good", "goodly", "nice"]),
+      q("What is the adverb from 'angry'?", ["angrily", "angryly", "angerly", "angry"]),
+      q("He's a ___ worker.", ["careful", "carefully", "carefuly", "well"]),
+      q("My brother runs really ___.", ["fast", "fastly", "quick", "faster than"]),
+      q("Which sentence is correct?", ["She opened the letter slowly.", "She opened slowly the letter.", "She slow opened the letter.", "She opened the letter slow."]),
+      q("___ I didn't like the job, but after a month I loved it.", ["At first", "In the end", "At last", "Suddenly"]),
+      q("We had a lot of problems, but ___ everything was fine.", ["in the end", "at first", "to begin with", "on the end"]),
+      q("Which phrase shows surprise?", ["You're joking!", "So, anyway, …", "In the end.", "To begin with."]),
+      q("The rescue team arrived half an hour ___.", ["later", "then", "next", "after"]),
+      q("Please talk ___ in the library.", ["quietly", "quiet", "loud", "quite"]),
+    ]
+  ),
 };
