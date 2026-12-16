@@ -546,4 +546,42 @@ We use **the** when the listener knows which one we mean:
       q("She drank too ___ coffee and couldn't sleep.", ["much", "many", "few", "enough"]),
     ]
   ),
+  "B1-15": rule(
+    "Linkers of reason and result, suffixes, explaining words",
+    `## 1. Giving the reason: because, as, since
+→ I sold it **because** I never used it.
+→ He didn't buy the sofa, **as** his room was too small.
+→ **Since** it was raining, we stayed at home.
+
+## 2. Giving the result: so, therefore, as a result, for this reason
+→ The flat was full of stuff, **so** we sold some things.
+→ I stopped shopping. **As a result,** I saved a lot of money.
+→ My room is tiny. **Therefore,** I can't buy a big bed.
+• **Therefore**, **As a result** and **For this reason** usually start a new sentence and have a comma after them.
+
+## 3. Suffixes
+• Nouns: **-ment** (equipment) · **-ion** (decision) · **-er** (buyer)
+• Adjectives: **-ful** (stressful) · **-able** (comfortable) · **-al** (digital)
+
+## 4. When you don't know a word
+→ I've forgotten the word. **What's it called?**
+→ **It looks like** a phone. · It's long and thin, **like** a stick.
+→ **You use it to** cut things. · **It's a thing which** you put into the wall.
+
+## 5. Commas
+• Don't join two sentences with only a comma.
+→ I received the watch, **but** it's the wrong colour. (NOT I received the watch, it's the wrong colour.)`,
+    [
+      q("I went to bed early ___ I was tired.", ["because", "so", "therefore", "as a result"]),
+      q("The bag was too small, ___ I returned it.", ["so", "since", "because", "as"]),
+      q("The shop was closed. ___, we went home.", ["Therefore", "Because", "Since", "As"]),
+      q("The noun from 'decide' is …", ["decision", "decidement", "decider", "decidion"]),
+      q("The adjective from 'stress' is …", ["stressful", "stressable", "stressment", "stressal"]),
+      q("It looks ___ a small computer.", ["like", "as", "how", "to"]),
+      q("You use it ___ bread.", ["to cut", "for cut", "cutting", "to cutting"]),
+      q("I've forgotten the word. What's it ___?", ["called", "call", "calling", "name"]),
+      q("We want to get rid ___ the old sofa.", ["of", "off", "from", "with"]),
+      q("Which is correct?", ["I ordered a purse, but it's broken.", "I ordered a purse, it's broken.", "I ordered a purse it's, broken.", "I ordered, a purse it's broken."]),
+    ]
+  ),
 };
