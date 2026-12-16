@@ -471,4 +471,41 @@ export const B1_RULES: Record<string, LessonRule> = {
       q("Which phrase accepts an invitation?", ["That'd be lovely.", "I'm afraid I can't.", "Are you free?", "How about Monday instead?"]),
     ]
   ),
+  "B1-13": rule(
+    "Articles: a/an, the, no article",
+    `## 1. a / an
+• With singular countable nouns, when we talk about something **for the first time**, or say what something is.
+→ I bought **a** tablet. · She's **an** engineer.
+• **an** before a vowel **sound**: **an** old box, **an** hour, **an** honest man
+• **a** before a consonant sound: **a** euro, **a** university, **a** useful app
+
+## 2. the
+We use **the** when the listener knows which one we mean:
+• we talked about it before → I bought a tablet. **The** tablet was cheap.
+• there is only one → **the** moon, **the** sun, **the** year 1912
+• it is clear → Could you open **the** window, please?
+
+## 3. No article
+• Plural and uncountable nouns **in general**:
+→ **Museums** are interesting. (NOT The museums)
+→ I love old **furniture**. · **Life** is beautiful.
+
+## 4. Describing present situations
+→ **There's a** camera on the table. (NOT A camera is on the table.)
+
+## 5. Describing objects
+→ It's **made of** leather. · It **looks like** an eye. · It **reminds me of** my childhood.`,
+    [
+      q("We stayed there for ___ hour.", ["an", "a", "the", "–"]),
+      q("I saw a film last night. ___ film was terrible.", ["The", "A", "An", "–"]),
+      q("___ tigers are dangerous animals.", ["–", "The", "A", "An"]),
+      q("She's ___ doctor.", ["a", "the", "an", "–"]),
+      q("The Earth goes around ___ sun.", ["the", "a", "an", "–"]),
+      q("He studies at ___ university in London.", ["a", "an", "–", "some"]),
+      q("The bag is made ___ leather.", ["of", "in", "by", "at"]),
+      q("___ money can't buy happiness.", ["–", "A", "The", "An"]),
+      q("This picture reminds me ___ my village.", ["of", "about", "to", "for"]),
+      q("Which sentence is correct?", ["There's a cat in the garden.", "Cat is in garden.", "There's cat in garden.", "There's a cat in a garden of us."]),
+    ]
+  ),
 };
