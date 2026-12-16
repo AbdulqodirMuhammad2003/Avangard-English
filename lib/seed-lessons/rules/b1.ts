@@ -275,4 +275,43 @@ export const B1_RULES: Record<string, LessonRule> = {
       q("How long ___ to get there?", ["did it take", "did it took", "it took", "was it take"]),
     ]
   ),
+  "B1-08": rule(
+    "Past simple and past continuous",
+    `## 1. Past continuous: was / were + -ing
+→ I **was walking** in the mountains. · He **wasn't sleeping** at 1 p.m.
+→ **Were** you **doing** something nice? – Yes, I **was**. / No, I **wasn't**.
+• For actions which were **not finished** at a past time.
+→ At 10.45 he **was working**. (he started before and continued after)
+
+## 2. Past simple
+• For **finished** actions, one after another:
+→ He **sat** down, **turned** on his computer and **started** to work.
+• For **repeated** past actions:
+→ He **hit** the walls several times.
+
+## 3. Together
+• **Past continuous** = the longer action. **Past simple** = the shorter action that happened in the middle.
+→ **While** he **was returning** to his office, the lift suddenly **stopped**.
+→ I **was having** a shower **when** the phone **rang**.
+
+## 4. State verbs
+• We don't use state verbs (**be, know, want, like …**) in the past continuous.
+→ He **didn't know** what to do. (NOT wasn't knowing)
+
+## 5. Feelings: -ed
+• I'm **excited / embarrassed / exhausted**. (how I feel)
+• We feel something **about** a thing: nervous **about** the exam, guilty **about** the party`,
+    [
+      q("I ___ TV when you called.", ["was watching", "watched", "were watching", "am watching"]),
+      q("While she was running, she ___ over.", ["fell", "was falling", "falls", "fall"]),
+      q("What ___ at nine o'clock last night?", ["were you doing", "did you doing", "you were doing", "was you doing"]),
+      q("They ___ when I came in.", ["weren't working", "wasn't working", "didn't working", "not working"]),
+      q("He opened the door, ___ in and sat down.", ["came", "was coming", "comes", "coming"]),
+      q("I ___ the answer, so I said nothing.", ["didn't know", "wasn't knowing", "don't knew", "wasn't know"]),
+      q("___ it raining when you left?", ["Was", "Did", "Were", "Is"]),
+      q("She called me three times, but I ___.", ["didn't answer", "wasn't answer", "didn't answered", "don't answered"]),
+      q("The lift stopped ___ we were going up.", ["while", "then", "after that", "during"]),
+      q("I'm very nervous ___ my interview.", ["about", "for", "with", "at"]),
+    ]
+  ),
 };
