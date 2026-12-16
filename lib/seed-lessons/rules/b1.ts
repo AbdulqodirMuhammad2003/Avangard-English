@@ -1184,4 +1184,37 @@ We use **the** when the listener knows which one we mean:
       q("Which is correct?", ["We didn't use to have a car.", "We didn't used to have a car.", "We not used to have a car.", "We don't used to have a car."]),
     ]
   ),
+  "B1-33": rule(
+    "Phrasal verbs, giving opinions, writing a slide",
+    `## 1. Phrasal verbs = verb + particle
+• **set up** (start a business) · **take up** (start a hobby) · **give up** (stop) · **find out** (discover) · **carry on** (continue) · **grow up** (become an adult) · **put on** (start wearing) · **put down** (place)
+
+## 2. Where does the object go?
+• No object: All children **grow up**.
+• A noun can go in two places: He **set up** a museum. = He **set** a museum **up**.
+• A pronoun goes in the middle: He **set it up**. (not «set up it»)
+
+## 3. Opinions
+• **I think … / I don't think …** · **In my opinion / view, …** · **Personally, …** · **I don't have strong views on this.**
+
+## 4. Agreeing and disagreeing politely
+• Yes: **I agree.** · **That's right.** · **That's a good point.**
+• No: **I'm afraid I disagree.** · **I'm sorry, but I don't really agree.** · **I take your point, but …** · **True, but what about …?** · **I'm not sure about that.**
+
+## 5. Writing a presentation slide
+• only key points, short phrases · full forms (**do not**, not «don't») · no «I think»
+→ **Do not send personal data by email.**`,
+    [
+      q("I'd like to take ___ swimming.", ["up", "on", "out", "down"]),
+      q("This box is heavy. Let's put ___.", ["it down", "down it", "it up down", "down"]),
+      q("She ___ with you.", ["agrees", "is agree", "is agreeing to", "agree"]),
+      q("___ my opinion, it's too expensive.", ["In", "On", "For", "At"]),
+      q("Which is the most polite?", ["I'm afraid I disagree.", "No!", "You're wrong.", "That's silly."]),
+      q("They set ___ the company in 2010.", ["up", "on", "out", "off it"]),
+      q("'Carry on' means …", ["continue", "stop", "lift", "begin"]),
+      q("I take your ___, but I'm not sure.", ["point", "opinion", "view", "idea of"]),
+      q("Best line for a slide:", ["Do not share passwords.", "I think you shouldn't share passwords.", "Passwords, you know, are secret.", "You don't want to share it, do you?"]),
+      q("Where did you ___ up?", ["grow", "carry", "find", "become"]),
+    ]
+  ),
 };
