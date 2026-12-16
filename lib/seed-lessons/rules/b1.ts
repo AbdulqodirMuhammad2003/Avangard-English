@@ -154,4 +154,44 @@ export const B1_RULES: Record<string, LessonRule> = {
       q("My city ___ very fast these days.", ["is changing", "change", "are changing", "changing"]),
     ]
   ),
+  "B1-05": rule(
+    "Identifying relative clauses: who, which, that, where",
+    `## 1. What are they for?
+• A relative clause tells us **which** person, thing or place we are talking about.
+→ The woman **who took the photos** is my aunt. (Which woman?)
+
+## 2. Which word?
+• People: **who** or **that**
+→ The people **who / that** live at number 23 are very kind.
+• Things: **which** or **that**
+→ The blog **which / that** he writes is really interesting.
+• Places: **where** (= in that place)
+→ This is the café **where** we met.
+• We can't use **that** in place of **where**.
+
+## 3. Be careful with places
+• Use **which / that** when the place is the subject or object of the verb.
+→ This is the house **which** we **bought**. (we bought the house — NOT where we bought)
+→ This is the house **where** we **live**. (we live **there**)
+
+## 4. No extra pronoun
+→ This is the man **who I met** at the wedding. (NOT who I met him)
+→ She's the girl **who sits** next to me. (NOT who she sits)
+
+## 5. Word order
+• Put the clause **immediately after** the noun.
+→ The room **that I sleep in** is big. (NOT The room is big that I sleep in)`,
+    [
+      q("That's the teacher ___ helped me.", ["who", "which", "where", "she"]),
+      q("This is the village ___ I was born.", ["where", "which", "that", "who"]),
+      q("I want a fridge ___ isn't too big.", ["which", "who", "where", "it"]),
+      q("Which sentence is correct?", ["This is the book that I bought.", "This is the book that I bought it.", "This is the book who I bought.", "This is the book where I bought."]),
+      q("The hotel ___ we chose was very cheap.", ["that", "where", "who", "it"]),
+      q("In which sentence can we use 'that'?", ["The man ___ called you is here.", "The town ___ I live is small.", "The room ___ we eat is cold.", "The shop ___ she works is busy."]),
+      q("The people who ___ next door have three dogs.", ["live", "lives", "they live", "living"]),
+      q("Is there a place ___ I can charge my phone?", ["where", "which", "who", "what"]),
+      q("Which sentence is correct?", ["The film that we saw was great.", "The film was great that we saw.", "The film that we saw it was great.", "The film where we saw was great."]),
+      q("An architect is a person ___ designs buildings.", ["who", "which", "where", "he"]),
+    ]
+  ),
 };
