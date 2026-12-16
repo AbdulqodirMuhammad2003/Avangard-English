@@ -1010,4 +1010,73 @@ We use **the** when the listener knows which one we mean:
       q("'Take it easy' means …", ["relax and rest", "work harder", "carry it carefully", "it's not difficult"]),
     ]
   ),
+  "B1-28": rule(
+    "Uses of the -ing form, describing food",
+    `## 1. -ing as the subject
+• A verb + **-ing** can be like a noun.
+→ **Making** an omelette is easy. · **Eating** a lot of sweet food is bad for you.
+• The verb after it is singular: Cooking **is** fun.
+
+## 2. -ing after some verbs
+• **like, love, hate, enjoy, can't stand, don't mind, avoid, consider, prefer, stop, start, keep, give up, practise, imagine**
+→ I **avoid shopping** in supermarkets. · He **gave up eating** sugar.
+
+## 3. -ing after a preposition
+• after adjectives: I'm **interested in trying** new food. · She's **good at baking**.
+• how: You can stay healthy **by eating** vegetables.
+• reason: **Thank you for making** dinner.
+• without: He left **without paying**.
+
+## 4. Describing a dish
+→ It's **a kind of** stew. · It's **made with** lamb. · It's **served with** bread.
+→ It **tastes** sweet / sour / bitter / spicy. · It tastes **like** honey.`,
+    [
+      q("___ breakfast is important.", ["Eating", "Eat", "Ate", "Eaten"]),
+      q("I'm interested ___ learning to cook.", ["in", "on", "at", "for"]),
+      q("She avoids ___ meat.", ["eating", "eat", "to eat", "eats"]),
+      q("Thank you for ___ me.", ["helping", "help", "to help", "helped"]),
+      q("He's good at ___ fish.", ["cooking", "cook", "to cook", "cooks"]),
+      q("Which is correct?", ["Cooking for many people is hard.", "Cook for many people is hard.", "Cooking for many people are hard.", "To cooking for many people is hard."]),
+      q("It's a kind ___ soup.", ["of", "from", "with", "in"]),
+      q("Lemons are ___.", ["sour", "savoury", "bitter", "spicy"]),
+      q("Vegetables that aren't cooked are ___.", ["raw", "boiled", "baked", "fried"]),
+      q("You can make it sweet by ___ honey.", ["adding", "add", "to add", "added"]),
+    ]
+  ),
+  "B1-29": rule(
+    "The passive: present and past simple",
+    `## 1. Form: be + past participle
+• Present: **is / are + made** → The best pasta **is produced** in Italy. · They **aren't cooked** enough.
+• Past: **was / were + made** → The can **was invented** in 1810. · The cars **weren't made** here.
+• Questions: **Where are** these shoes **made**? · **When was** it **invented**?
+
+## 2. Active or passive?
+• Active: we focus on the person who does it. → A French chef **invented** the can.
+• Passive: we focus on the thing. → The can **was invented** by a French chef.
+
+## 3. When do we use the passive?
+• We don't know who did it, or it isn't important.
+→ Over 18 billion cans **are produced** every year.
+
+## 4. by + person
+→ The first cans were used **by** soldiers.
+
+## 5. Other prepositions
+→ made **in** China · made **of** glass · made **from** milk · made **with** honey · served **with** bread
+
+## 6. Containers
+• a **can** of cola · a **tin** of fish · a **jar** of honey · a **carton** of milk · a **packet** of crisps · a **tube** of toothpaste · a **box** of chocolates`,
+    [
+      q("Tea ___ in China.", ["is grown", "grows by", "is grow", "are grown"]),
+      q("These cars ___ in Japan last year.", ["were made", "was made", "are make", "made"]),
+      q("The phone was invented ___ Bell.", ["by", "from", "with", "of"]),
+      q("When ___ the house built?", ["was", "did", "were", "has"]),
+      q("The food ___ served cold.", ["isn't", "doesn't", "aren't", "don't"]),
+      q("Which is passive?", ["Dinner is served at 7.", "They serve dinner at 7.", "We are serving dinner.", "She serves dinner."]),
+      q("English is ___ here.", ["spoken", "spoke", "speak", "speaking"]),
+      q("a ___ of toothpaste", ["tube", "jar", "carton", "can"]),
+      q("a ___ of honey", ["jar", "tube", "packet", "carton"]),
+      q("The bottle is made ___ glass.", ["of", "by", "in", "at"]),
+    ]
+  ),
 };

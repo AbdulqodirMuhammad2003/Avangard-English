@@ -127,6 +127,8 @@ import { B1_24_EXERCISES, B1_24_ROUNDS } from "./b1-24-make-do-clarify";
 import { B1_25_EXERCISES, B1_25_ROUNDS } from "./b1-25-greetings";
 import { B1_26_EXERCISES, B1_26_ROUNDS } from "./b1-26-back-to-nature";
 import { B1_27_EXERCISES, B1_27_ROUNDS } from "./b1-27-advice";
+import { B1_28_EXERCISES, B1_28_ROUNDS } from "./b1-28-taste";
+import { B1_29_EXERCISES, B1_29_ROUNDS } from "./b1-29-canned-food";
 import { A1_RULES } from "./rules/a1";
 import { A2_RULES } from "./rules/a2";
 import { B1_RULES } from "./rules/b1";
@@ -289,6 +291,8 @@ const LESSONS: LessonContent[] = [
   { code: "B1-25", rounds: B1_25_ROUNDS, exercises: B1_25_EXERCISES },
   { code: "B1-26", rounds: B1_26_ROUNDS, exercises: B1_26_EXERCISES },
   { code: "B1-27", rounds: B1_27_ROUNDS, exercises: B1_27_EXERCISES },
+  { code: "B1-28", rounds: B1_28_ROUNDS, exercises: B1_28_EXERCISES },
+  { code: "B1-29", rounds: B1_29_ROUNDS, exercises: B1_29_EXERCISES },
 ];
 
 /** Har bir darsning «Qoida» bo'limi (sodda tushuntirish + 10 ta test) —
