@@ -395,4 +395,42 @@ export const B1_RULES: Record<string, LessonRule> = {
       q("Do you want to ___ a new hobby?", ["take up", "taking up", "take off", "took up"]),
     ]
   ),
+  "B1-11": rule(
+    "Future plans: going to and present continuous",
+    `## 1. be going to + infinitive
+→ I**'m going to change** a few things. · She **isn't going to cook** today.
+→ **Are** you **going to finish** your food?
+• For **plans and intentions**, often with no fixed time or place.
+→ I**'m going to get** a new computer.
+
+## 2. Present continuous: am / is / are + -ing
+→ We**'re having** dinner at 8 p.m. · **Is** he **staying** here for two weeks?
+• For plans with a **fixed time or place**, often with other people.
+→ I**'m meeting** a friend for lunch **at one o'clock**.
+
+## 3. Which one?
+• Both are often possible and very similar.
+→ I**'m going to see** / I**'m seeing** my sister tonight.
+• In your diary (time, place, tickets) → **present continuous**
+• Only in your head → **going to**
+
+## 4. With the verb go
+• We usually say **I'm going to the gym** (NOT I'm going to go to the gym).
+
+## 5. Be careful
+• Don't use the present simple for personal plans: I**'m meeting** Ali tomorrow. (NOT I meet Ali tomorrow)
+• Pronunciation: in fast speech **going to** sounds like one word, "gonna".`,
+    [
+      q("I ___ a friend at 10 a.m. tomorrow.", ["'m meeting", "meet", "going to meet", "met"]),
+      q("She's going to ___ a new phone.", ["buy", "buying", "buys", "to buy"]),
+      q("___ you going to watch the match?", ["Are", "Do", "Is", "Will"]),
+      q("We ___ going to have a party this year.", ["aren't", "don't", "isn't", "not"]),
+      q("What time ___ tonight?", ["are they arriving", "they are arriving", "do they arriving", "are they arrive"]),
+      q("Which sentence is a fixed arrangement?", ["I'm seeing the doctor at 3.15.", "I'm going to learn French one day.", "I'm going to be famous.", "I'm going to read more."]),
+      q("He ___ to Samarkand tomorrow. He has a ticket.", ["is going", "goes to go", "go", "going"]),
+      q("I'm not going to ___ my emails at weekends.", ["check", "checking", "checks", "to check"]),
+      q("Make sure you log ___ when you finish.", ["out", "off from", "up", "away"]),
+      q("My cousins ___ with us next week.", ["are staying", "is staying", "stays", "staying"]),
+    ]
+  ),
 };
