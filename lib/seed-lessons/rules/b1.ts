@@ -902,4 +902,41 @@ We use **the** when the listener knows which one we mean:
       q("On a form, 'N/A' means …", ["not applicable", "no answer, please", "new address", "name and age"]),
     ]
   ),
+  "B1-25": rule(
+    "if + present simple, will / won't / might",
+    `## 1. Form
+• **If + present simple**, **will / won't / might + infinitive**
+→ **If** Pablo **comes** here, he**'ll bring** his family.
+→ **If** you **don't visit** Lin, she **won't be** happy.
+
+## 2. Use
+• A possible action in the future and its result.
+→ If it **rains**, we**'ll stay** at home.
+• Advice: If you **smile**, people **will like** you.
+
+## 3. might: when we aren't sure about the result
+→ If I meet the Director, I **might discuss** my pay.
+
+## 4. Order and comma
+• If-clause first → comma: **If I have time, I'll call you.**
+• If-clause second → no comma: **I'll call you if I have time.**
+
+## 5. Questions
+→ **Will** they be upset if I don't stay? · **What will happen** if we're late?
+
+## 6. Be careful: no will after if
+→ If it **rains** … (NOT If it will rain …)`,
+    [
+      q("If you ___ late, they'll start without you.", ["are", "will be", "were", "be"]),
+      q("If I see Anna, I ___ her the news.", ["'ll tell", "tell will", "told", "telling"]),
+      q("She ___ be happy if you forget her birthday.", ["won't", "isn't", "doesn't", "didn't"]),
+      q("We'll miss the train if we ___ hurry.", ["don't", "won't", "aren't", "not"]),
+      q("If it's cold, I ___ go out. I'm not sure.", ["might not", "didn't", "not", "am not"]),
+      q("What will you do if you ___ the exam?", ["don't pass", "won't pass", "not pass", "didn't passed"]),
+      q("Which is correct?", ["If he comes, we'll eat.", "If he will come, we'll eat.", "If he comes, we'll to eat.", "If he come, we'll eat."]),
+      q("People ___ hands when they meet in business.", ["shake", "clap", "nod", "bump"]),
+      q("The part of your face above your eyes is your ___.", ["forehead", "chin", "cheek", "elbow"]),
+      q("Not polite = ___", ["rude", "gentle", "informal", "shy"]),
+    ]
+  ),
 };

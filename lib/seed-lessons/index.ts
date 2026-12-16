@@ -124,6 +124,7 @@ import { B1_20_EXERCISES, B1_20_ROUNDS } from "./b1-20-getting-away";
 import { B1_22_EXERCISES, B1_22_ROUNDS } from "./b1-22-human-brain";
 import { B1_23_EXERCISES, B1_23_ROUNDS } from "./b1-23-education";
 import { B1_24_EXERCISES, B1_24_ROUNDS } from "./b1-24-make-do-clarify";
+import { B1_25_EXERCISES, B1_25_ROUNDS } from "./b1-25-greetings";
 import { A1_RULES } from "./rules/a1";
 import { A2_RULES } from "./rules/a2";
 import { B1_RULES } from "./rules/b1";
@@ -283,6 +284,7 @@ const LESSONS: LessonContent[] = [
   { code: "B1-22", rounds: B1_22_ROUNDS, exercises: B1_22_EXERCISES },
   { code: "B1-23", rounds: B1_23_ROUNDS, exercises: B1_23_EXERCISES },
   { code: "B1-24", rounds: B1_24_ROUNDS, exercises: B1_24_EXERCISES },
+  { code: "B1-25", rounds: B1_25_ROUNDS, exercises: B1_25_EXERCISES },
 ];
 
 /** Har bir darsning «Qoida» bo'limi (sodda tushuntirish + 10 ta test) —
