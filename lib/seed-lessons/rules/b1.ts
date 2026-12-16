@@ -357,4 +357,42 @@ export const B1_RULES: Record<string, LessonRule> = {
       q("Please talk ___ in the library.", ["quietly", "quiet", "loud", "quite"]),
     ]
   ),
+  "B1-10": rule(
+    "Verbs with -ing and to",
+    `## 1. Two verbs together
+• After some verbs the second verb is **-ing**. After others it is **to + infinitive**.
+
+## 2. Verb + -ing
+• Likes and dislikes: **like, love, hate, enjoy, can't stand**
+→ I **enjoy swimming** in the morning. · He **can't stand being** late.
+• Also: **imagine, keep, go, stop**
+→ I **keep losing** my keys. · They **go jogging** every evening.
+
+## 3. Verb + to + infinitive
+• Plans and decisions: **hope, plan, want, would like, agree, decide**
+→ She **hopes to start** her own business. · They **decided to move** flat.
+• Also: **learn, need**
+→ He **learned to swim** when he was twenty.
+
+## 4. Be careful
+• **like** + -ing, but **would like** + to:
+→ I **like cooking**. (in general) · I**'d like to cook** dinner tonight.
+• The second verb **never changes**: She decided to **take** the exam. (NOT to takes)
+
+## 5. Talking about age
+→ in your **early** twenties (21–23) · **mid**-twenties (24–26) · **late** twenties (27–29)
+→ in your **sixties** · a **teenager** · **middle-aged** · **elderly**`,
+    [
+      q("I'd like ___ my own business.", ["to start", "starting", "start", "to starting"]),
+      q("She enjoys ___ to music.", ["listening", "to listen", "listen", "listens"]),
+      q("They decided ___ a bigger flat.", ["to buy", "buying", "buy", "bought"]),
+      q("He keeps ___ me late at night.", ["calling", "to call", "call", "calls"]),
+      q("Which verb is followed by -ing?", ["can't stand", "hope", "decide", "plan"]),
+      q("Which verb is followed by to + infinitive?", ["agree", "enjoy", "imagine", "stop"]),
+      q("She needs ___ her exams.", ["to pass", "passing", "pass", "passes"]),
+      q("A person who is 28 is in their ___ twenties.", ["late", "early", "mid", "middle"]),
+      q("Penny decided to ___ the job.", ["take", "takes", "taking", "took"]),
+      q("Do you want to ___ a new hobby?", ["take up", "taking up", "take off", "took up"]),
+    ]
+  ),
 };
