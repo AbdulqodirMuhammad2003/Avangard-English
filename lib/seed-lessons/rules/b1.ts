@@ -835,4 +835,39 @@ We use **the** when the listener knows which one we mean:
       q("It isn't true. It's a ___.", ["myth", "thought", "skill", "brain"]),
     ]
   ),
+  "B1-23": rule(
+    "Rules: must, have to, can",
+    `## 1. It's necessary: must / have to + infinitive
+→ Teachers **must** be qualified. · I **have to** study tonight. · She **has to** work on Saturday.
+• **have to** is more common for rules from other people; **must** is often for written rules or the speaker's own feelings.
+• Questions: **Do** you **have to** get up early? (more common than Must you …?)
+
+## 2. It's NOT necessary: don't have to
+→ He **doesn't have to** fill in a form. (He can, but it isn't necessary.)
+
+## 3. It's OK / allowed: can
+→ You **can** leave your books here. · **Can** we go home now?
+
+## 4. It's NOT allowed: can't / mustn't
+→ You **can't** enter this room. · You **mustn't** tell anyone.
+
+## 5. Be careful: mustn't ≠ don't have to
+→ You **mustn't** pay. = Don't pay!
+→ You **don't have to** pay. = It's free, or it's your choice.
+
+## 6. No "to" after must and can
+→ You must **go**. (NOT must to go)`,
+    [
+      q("Tomorrow is a holiday. We ___ go to school.", ["don't have to", "mustn't", "can't", "must"]),
+      q("You ___ smoke in the hospital.", ["mustn't", "don't have to", "must", "have to"]),
+      q("My sister ___ wear a uniform at work.", ["has to", "have to", "must to", "can to"]),
+      q("___ I use your phone, please?", ["Can", "Must", "Do", "Have"]),
+      q("___ you have to work late?", ["Do", "Must", "Are", "Have"]),
+      q("All students must ___ on time.", ["arrive", "to arrive", "arriving", "arrives"]),
+      q("'You don't have to come' means …", ["It isn't necessary.", "It isn't allowed.", "It's a rule.", "It's impossible."]),
+      q("You can't park here. = You ___ park here.", ["mustn't", "don't have to", "have to", "can"]),
+      q("She's got a ___ in economics from Tashkent University.", ["degree", "grade", "uniform", "rule"]),
+      q("Parents don't pay for a ___ school.", ["state", "private", "strict", "practical"]),
+    ]
+  ),
 };

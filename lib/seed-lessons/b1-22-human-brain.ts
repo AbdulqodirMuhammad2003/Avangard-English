@@ -53,7 +53,7 @@ export const B1_22_ROUNDS: Rounds = [
       w("🤖", "robot", "ˈrəʊbɒt|roubot", "ot", "Robot", "A machine that can do a person's work.", "One day a robot might cook your dinner.", "Bir kun kelib robot kechki ovqatingizni pishirishi mumkin."),
       w("📡", "scan", "skæn|sken", "fe'l", "Skanerlamoq", "Use a machine to look inside something.", "Computers will soon be able to scan our brains.", "Kompyuterlar tez orada miyamizni skanerlay oladi."),
       w("🤔", "doubt", "daʊt|daut", "fe'l", "Shubhalanmoq", "Think that something is probably not true.", "I doubt that machines will ever feel pain.", "Mashinalar qachondir og'riq his qilishiga shubham bor."),
-      w("👍", "useless", "ˈjuːsləs|yuuslas", "sifat", "Foydasiz; hech narsaga yaramaydigan", "Not useful; very bad at something.", "This old map is useless — the roads have changed.", "Bu eski xarita foydasiz — yo'llar o'zgargan."),
+      w("🗑️", "useless", "ˈjuːsləs|yuuslas", "sifat", "Foydasiz; hech narsaga yaramaydigan", "Not useful; very bad at something.", "This old map is useless — the roads have changed.", "Bu eski xarita foydasiz — yo'llar o'zgargan."),
     ],
   },
 ];
