@@ -113,6 +113,7 @@ import { B1_10_EXERCISES, B1_10_ROUNDS } from "./b1-10-changing-directions";
 import { B1_11_EXERCISES, B1_11_ROUNDS } from "./b1-11-without-internet";
 import { B1_12_EXERCISES, B1_12_ROUNDS } from "./b1-12-challenges-invitations";
 import { B1_13_EXERCISES, B1_13_ROUNDS } from "./b1-13-objects";
+import { B1_14_EXERCISES, B1_14_ROUNDS } from "./b1-14-money";
 import { A1_RULES } from "./rules/a1";
 import { A2_RULES } from "./rules/a2";
 import { B1_RULES } from "./rules/b1";
@@ -261,6 +262,7 @@ const LESSONS: LessonContent[] = [
   { code: "B1-11", rounds: B1_11_ROUNDS, exercises: B1_11_EXERCISES },
   { code: "B1-12", rounds: B1_12_ROUNDS, exercises: B1_12_EXERCISES },
   { code: "B1-13", rounds: B1_13_ROUNDS, exercises: B1_13_EXERCISES },
+  { code: "B1-14", rounds: B1_14_ROUNDS, exercises: B1_14_EXERCISES },
 ];
 
 /** Har bir darsning «Qoida» bo'limi (sodda tushuntirish + 10 ta test) —

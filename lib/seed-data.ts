@@ -229,6 +229,7 @@ export const UNITS: UnitSeed[] = [
   { code: "B1-11", level: "B1", title: "11-dars", subtitle: "Living without the internet: future plans", color: "purple", icon: "headphones", locked: 1, date: "", clip: null },
   { code: "B1-12", level: "B1", title: "12-dars", subtitle: "Challenges and invitations: get, making arrangements", color: "green", icon: "book", locked: 1, date: "", clip: null },
   { code: "B1-13", level: "B1", title: "13-dars", subtitle: "Your world in objects: articles", color: "blue", icon: "chat", locked: 1, date: "", clip: null },
+  { code: "B1-14", level: "B1", title: "14-dars", subtitle: "It's all about the money: quantifiers", color: "orange", icon: "headphones", locked: 1, date: "", clip: null },
   // ---------- B2 — Upper-intermediate (Navigate B2: har unitdan 3 dars — x.1, x.2, x.3–5) ----------
   { code: "B2-01", level: "B2", title: "1-dars", subtitle: "The rules of conversation: question types", color: "blue", icon: "chat", locked: 0, date: "", clip: { url: "media:navigate-b2/video/voxpops-01.mp4", title: "Vox pops 1: conversation", kind: "intervyu", start: null, end: null } },
   { code: "B2-02", level: "B2", title: "2-dars", subtitle: "Letters and emails: present perfect simple and continuous", color: "orange", icon: "book", locked: 1, date: "", clip: null },

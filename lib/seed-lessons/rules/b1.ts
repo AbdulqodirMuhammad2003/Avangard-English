@@ -508,4 +508,42 @@ We use **the** when the listener knows which one we mean:
       q("Which sentence is correct?", ["There's a cat in the garden.", "Cat is in garden.", "There's cat in garden.", "There's a cat in a garden of us."]),
     ]
   ),
+  "B1-14": rule(
+    "Quantifiers: some, any, much, many, a few, a little, enough",
+    `## 1. some and any (countable and uncountable)
+• **some** in positive sentences: I need **some** money.
+• **any** in negatives and questions: I haven't got **any** time. · Have you got **any** coins?
+• **some** in offers and requests: Would you like **some** tea? · Could I have **some** water?
+
+## 2. Large quantity
+• **a lot of / lots of** + both: a lot of **coins**, lots of **money**
+• **many** + countable, **much** + uncountable — usually in negatives and questions:
+→ How **many** people? · We haven't got **much** time.
+
+## 3. Small quantity
+• **a few** + countable: **a few** receipts
+• **a little** + uncountable: **a little** money
+
+## 4. too much / too many / enough
+• **too many** + countable, **too much** + uncountable = more than we want (negative)
+→ There are **too many** shops. · I spent **too much** money.
+• **enough** = all that is necessary. It goes **before the noun**:
+→ I haven't got **enough time**. (NOT time enough)
+
+## 5. Money verbs
+→ **lend** money **to** somebody · **borrow** money **from** somebody
+→ **spend** money **on** something · **pay for** something`,
+    [
+      q("We haven't got ___ milk.", ["any", "some", "many", "a few"]),
+      q("There are ___ banks in the town — only three.", ["a few", "a little", "much", "any"]),
+      q("I've got ___ money, so I can buy a coffee.", ["a little", "a few", "many", "any"]),
+      q("There are too ___ cars in the city.", ["many", "much", "a lot", "enough"]),
+      q("How ___ time do we have?", ["much", "many", "few", "lot"]),
+      q("Which is correct?", ["I haven't got enough time.", "I haven't got time enough.", "I haven't enough got time.", "I haven't got the enough time."]),
+      q("Would you like ___ cake?", ["some", "many", "a few", "much of"]),
+      q("Can you ___ me some money until Monday?", ["lend", "borrow", "owe", "spend"]),
+      q("He spends a lot of money ___ clothes.", ["on", "for", "to", "in"]),
+      q("She drank too ___ coffee and couldn't sleep.", ["much", "many", "few", "enough"]),
+    ]
+  ),
 };
