@@ -584,4 +584,115 @@ We use **the** when the listener knows which one we mean:
       q("Which is correct?", ["I ordered a purse, but it's broken.", "I ordered a purse, it's broken.", "I ordered a purse it's, broken.", "I ordered, a purse it's broken."]),
     ]
   ),
+  "B1-16": rule(
+    "Making comparisons",
+    `## 1. Comparative + than — two people or things
+• short adjectives: **-er** → quiet → **quieter than**
+• one vowel + one consonant: **hotter**, **bigger**
+• ending in -y: **-ier** → tidy → **tidier**
+• longer adjectives: **more / less** → **more creative than**, **less confident than**
+
+## 2. Superlative — one in a whole group
+• **the -est / the -iest** → **the quietest**, **the laziest**
+• **the most / the least** + long adjective → **the most patient** person, **the least sociable** student
+
+## 3. Irregular
+→ good – **better** – **the best** · bad – **worse** – **the worst** · far – **further** – **the furthest**
+
+## 4. as … as
+• **(just) as … as** = equal: Alan is **just as creative as** David.
+• **not as … as** = not equal: I'm **not as tall as** my sister. (She's taller.)
+
+## 5. Be careful
+• After **than** and **as** use an object pronoun: They're younger than **us**. (NOT than we)
+• Don't use **more** and **-er** together: **happier** (NOT more happier)
+• **as** and **than** are weak: we say them very quickly, with /ə/.`,
+    [
+      q("She's ___ than her sister.", ["shyer", "more shyer", "the shyest", "as shy"]),
+      q("He's the ___ person in the office.", ["most hard-working", "more hard-working", "hard-workingest", "as hard-working"]),
+      q("I'm not as old ___ you.", ["as", "than", "like", "so"]),
+      q("The comparative of 'bad' is …", ["worse", "badder", "worst", "more bad"]),
+      q("My flat is ___ than yours.", ["bigger", "biger", "more big", "biggest"]),
+      q("'A isn't as rich as B' means …", ["B is richer than A.", "A is richer than B.", "They're equal.", "A is the richest."]),
+      q("They are older than ___.", ["us", "we", "our", "ourselves are"]),
+      q("This exercise is ___ difficult than the first one.", ["less", "least", "as", "the less"]),
+      q("She's just ___ clever as her brother.", ["as", "than", "more", "so more"]),
+      q("It's ___ hotel in the city.", ["the best", "the better", "best", "the goodest"]),
+    ]
+  ),
+  "B1-17": rule(
+    "Present perfect simple and past simple",
+    `## 1. Form of the present perfect
+• **have / has + past participle**
+→ I **have travelled** around the world. · He **hasn't met** our cousins.
+→ **Have** you **talked** to my brother? – Yes, I **have**.
+
+## 2. Use
+• **Present perfect**: something in the past when we **don't say the exact time** (experiences)
+→ He **has found** his mother. · I **have been** to India.
+• **Past simple**: something at a **specific time** in the past
+→ Saroo **lost** his mother **when he was five**. · I **went** there **in 2019**.
+
+## 3. ever and never
+• **ever** (questions) = at some time in your life: **Have** you **ever been** to India?
+• **never** = at no time up to now: I**'ve never been** there.
+• Don't use **not** and **never** together. (NOT I haven't never been)
+
+## 4. In a conversation
+• Start with the present perfect, then give details in the past simple:
+→ **Have** you ever **missed** your stop? – Yes, I **have**. I **fell** asleep last week.
+• Questions with **When …?** → past simple: **When did** you **go**?
+
+## 5. Irregular past participles
+→ be – **been** · go – **gone / been** · write – **written** · see – **seen** · take – **taken** · find – **found** · lose – **lost** · make – **made** · buy – **bought**`,
+    [
+      q("I ___ my friend yesterday.", ["saw", "have seen", "seen", "have saw"]),
+      q("Have you ever ___ a book in English?", ["read", "readed", "reading", "reads"]),
+      q("She ___ never been to the sea.", ["has", "have", "is", "did"]),
+      q("The past participle of 'write' is …", ["written", "wrote", "writed", "writen"]),
+      q("When ___ to Samarkand?", ["did you go", "have you gone", "have you been", "you went"]),
+      q("Which is correct?", ["I've never met him.", "I haven't never met him.", "I've never meet him.", "I never have meet him."]),
+      q("They ___ married in 2015.", ["got", "have got", "have get", "gotten have"]),
+      q("He has ___ his keys. He can't open the door.", ["lost", "lose", "losed", "losing"]),
+      q("A: Have you ever been to Italy? B: Yes, I ___ there in May.", ["went", "have been", "have gone", "go"]),
+      q("Your sister's daughter is your ___.", ["niece", "nephew", "cousin", "aunt"]),
+    ]
+  ),
+  "B1-18": rule(
+    "just, already, yet; negative prefixes; responding to news",
+    `## 1. Present perfect with just, already and yet
+• **just** = a very short time ago. Before the main verb:
+→ I**'ve just got** here.
+• **already** = before now, or earlier than expected. Before the main verb:
+→ Winter **has already arrived**!
+• **yet** = up to now. In **negatives and questions**, at the **end**:
+→ I **haven't finished yet**. · **Have** you **seen** them **yet**?
+
+## 2. Prefixes: un-, dis-, im-
+• They give the opposite meaning:
+→ happy – **un**happy · fair – **un**fair · honest – **dis**honest · organized – **dis**organized · polite – **im**polite · patient – **im**patient
+• There's no rule, so learn them with the word.
+• **a bit** makes a negative adjective more polite: He's **a bit** disorganized.
+
+## 3. Manners
+→ **It's rude to** interrupt. · **It's polite to** take a gift. · **It's OK to** eat with your fingers.
+
+## 4. Giving and responding to news
+• Give: **Guess what! · Have you heard the news? · I've got some good news.**
+• Good: **That's fantastic! · How wonderful! · Congratulations!**
+• Bad: **Oh no! · How awful! · What a shame! · Never mind.**
+• **How + adjective**, **What a + noun**: How **terrible**! · What a **pity**!`,
+    [
+      q("I've ___ seen that film. Let's watch something else.", ["already", "yet", "ever", "since"]),
+      q("Have you done the shopping ___?", ["yet", "just", "already yet", "never"]),
+      q("Where do we put 'yet'?", ["At the end of the sentence", "Before the main verb", "At the beginning", "After 'have'"]),
+      q("She has ___ arrived — one minute ago.", ["just", "yet", "never", "ever"]),
+      q("The opposite of 'honest' is …", ["dishonest", "unhonest", "imhonest", "inhonest"]),
+      q("The opposite of 'possible' is …", ["impossible", "unpossible", "dispossible", "nopossible"]),
+      q("___ a shame! I'm sorry you can't come.", ["What", "How", "That's", "Such"]),
+      q("___ wonderful! What are their names?", ["How", "What", "What a", "That"]),
+      q("My friend is ill. I say: ___", ["Get well soon!", "Well done!", "Congratulations!", "Guess what!"]),
+      q("It's rude ___ when someone is speaking.", ["to interrupt", "interrupt", "interrupting to", "for interrupt"]),
+    ]
+  ),
 };
