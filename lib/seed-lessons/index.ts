@@ -119,6 +119,8 @@ import { B1_16_EXERCISES, B1_16_ROUNDS } from "./b1-16-character";
 import { B1_17_EXERCISES, B1_17_ROUNDS } from "./b1-17-long-way-home";
 import { B1_18_EXERCISES, B1_18_ROUNDS } from "./b1-18-manners-news";
 import { B1_21_EXERCISES, B1_21_ROUNDS } from "./b1-21-cold-city-hotel";
+import { B1_19_EXERCISES, B1_19_ROUNDS } from "./b1-19-on-the-move";
+import { B1_20_EXERCISES, B1_20_ROUNDS } from "./b1-20-getting-away";
 import { A1_RULES } from "./rules/a1";
 import { A2_RULES } from "./rules/a2";
 import { B1_RULES } from "./rules/b1";
@@ -272,6 +274,8 @@ const LESSONS: LessonContent[] = [
   { code: "B1-16", rounds: B1_16_ROUNDS, exercises: B1_16_EXERCISES },
   { code: "B1-17", rounds: B1_17_ROUNDS, exercises: B1_17_EXERCISES },
   { code: "B1-18", rounds: B1_18_ROUNDS, exercises: B1_18_EXERCISES },
+  { code: "B1-19", rounds: B1_19_ROUNDS, exercises: B1_19_EXERCISES },
+  { code: "B1-20", rounds: B1_20_ROUNDS, exercises: B1_20_EXERCISES },
   { code: "B1-21", rounds: B1_21_ROUNDS, exercises: B1_21_EXERCISES },
 ];
 

@@ -234,6 +234,8 @@ export const UNITS: UnitSeed[] = [
   { code: "B1-16", level: "B1", title: "16-dars", subtitle: "The quiet revolution: character and comparisons", color: "green", icon: "chat", locked: 1, date: "", clip: null },
   { code: "B1-17", level: "B1", title: "17-dars", subtitle: "A long way home: family, present perfect and past simple", color: "blue", icon: "headphones", locked: 1, date: "", clip: null },
   { code: "B1-18", level: "B1", title: "18-dars", subtitle: "Good manners and good news: just, already, yet", color: "orange", icon: "book", locked: 1, date: "", clip: null },
+  { code: "B1-19", level: "B1", title: "19-dars", subtitle: "On the move: transport, will and might", color: "purple", icon: "chat", locked: 1, date: "", clip: null },
+  { code: "B1-20", level: "B1", title: "20-dars", subtitle: "Getting away: holidays, something, anyone, nowhere", color: "green", icon: "headphones", locked: 1, date: "", clip: null },
   { code: "B1-21", level: "B1", title: "21-dars", subtitle: "Extreme places and hotels: -ed and -ing adjectives", color: "blue", icon: "book", locked: 1, date: "", clip: null },
   // ---------- B2 — Upper-intermediate (Navigate B2: har unitdan 3 dars — x.1, x.2, x.3–5) ----------
   { code: "B2-01", level: "B2", title: "1-dars", subtitle: "The rules of conversation: question types", color: "blue", icon: "chat", locked: 0, date: "", clip: { url: "media:navigate-b2/video/voxpops-01.mp4", title: "Vox pops 1: conversation", kind: "intervyu", start: null, end: null } },

@@ -729,4 +729,78 @@ We use **the** when the listener knows which one we mean:
       q("How much ___ have you got?", ["luggage", "luggages", "bags", "suitcases"]),
     ]
   ),
+  "B1-19": rule(
+    "Prediction: will and might",
+    `## 1. will / won't + infinitive (without to)
+• For predictions: things we think, guess or know about the future.
+→ People **will use** public transport more. · Driving **won't be** dangerous one day.
+→ **Will** planes **fly** without pilots soon?
+
+## 2. might / might not + infinitive (without to)
+• When we are **not sure**.
+→ Public transport **might be** more crowded soon. · I **might not need** my car.
+
+## 3. probably and definitely
+• after **will**, but before **won't**:
+→ He**'ll probably pass** his test. · They **probably won't** come.
+→ I**'ll definitely** be there. (100% sure)
+
+## 4. I think … / I don't think …
+→ **I think** he**'ll come**. · **I don't think** they**'ll win**.
+
+## 5. Be careful
+• **will** and **might** never change: she **might** come (NOT mights).
+• No **to**: It will **be** late. (NOT will to be)
+• We don't usually ask questions with **might**: **Do you think** it **might** rain?`,
+    [
+      q("I think people ___ electric cars in the future.", ["will drive", "will to drive", "drives", "will driving"]),
+      q("We're not sure. We ___ go by bus.", ["might", "will definitely", "won't", "are"]),
+      q("She ___ be late. (= almost certain)", ["'ll probably", "might not", "is probably", "won't"]),
+      q("They ___ come to the party. They're abroad.", ["probably won't", "won't to", "might to", "will"]),
+      q("I don't think it ___ expensive.", ["will be", "being", "will being", "might to be"]),
+      q("Which is correct?", ["He might be tired.", "He mights be tired.", "He might to be tired.", "He might is tired."]),
+      q("___ the train be on time?", ["Will", "Does", "Is", "Has"]),
+      q("The price of a journey is the ___.", ["fare", "fair", "fuel", "track"]),
+      q("It's cheaper if you book ___ advance.", ["in", "on", "at", "for"]),
+      q("'I might go' means …", ["Perhaps I'll go.", "I'll definitely go.", "I won't go.", "I have to go."]),
+    ]
+  ),
+  "B1-20": rule(
+    "something, anyone, everybody, nowhere, etc.",
+    `## 1. The words
+• **People**: somebody / someone · everybody / everyone · nobody / no one · anybody / anyone
+• **Things**: something · everything · nothing · anything
+• **Places**: somewhere · everywhere · nowhere · anywhere
+• **-body** and **-one** mean the same.
+
+## 2. some- and every-: positive sentences
+→ I need **something** to eat. · **Everyone** leaves their shoes outside.
+
+## 3. any-: negatives and questions
+→ I **haven't** seen **anything** like this. · **Has anybody** called?
+
+## 4. no-: negative meaning, positive verb
+→ **Nobody is** serving food. (NOT Nobody isn't)
+→ I **didn't** see **anybody**. = I **saw nobody**. (NOT I didn't see nobody)
+
+## 5. Singular verb
+→ **Everybody hates** waiting. · **Nothing is** free.
+
+## 6. Adding information
+• + adjective: something **new**, somewhere **hot**
+• + to + infinitive: somewhere **to stay**, nothing **to do**
+• + who / that: someone **who can help**`,
+    [
+      q("There isn't ___ in the room.", ["anybody", "nobody", "somebody", "everybody"]),
+      q("___ knows the answer. It's a mystery.", ["Nobody", "Anybody", "Everybody", "Somebody"]),
+      q("I'm hungry. I need ___ to eat.", ["something", "anything", "nothing", "somewhere"]),
+      q("Everyone ___ here now.", ["is", "are", "be", "were"]),
+      q("Let's go ___ warm this winter.", ["somewhere", "something", "someone", "anything"]),
+      q("Which is correct?", ["I didn't buy anything.", "I didn't buy nothing.", "I didn't bought anything.", "I not buy anything."]),
+      q("I've looked ___, but I can't find my phone.", ["everywhere", "anywhere", "nowhere", "everything"]),
+      q("Do you know ___ who speaks Chinese?", ["anyone", "anything", "nowhere", "everything"]),
+      q("Which phrase is correct?", ["something interesting", "interesting something", "something of interesting", "a something interesting"]),
+      q("You have to apply ___ a visa.", ["for", "to", "at", "about"]),
+    ]
+  ),
 };
