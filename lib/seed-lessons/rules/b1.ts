@@ -870,4 +870,36 @@ We use **the** when the listener knows which one we mean:
       q("Parents don't pay for a ___ school.", ["state", "private", "strict", "practical"]),
     ]
   ),
+  "B1-24": rule(
+    "make and do, asking for clarification, completing a form",
+    `## 1. do: actions, housework, study
+• do **exercise**, do **sport**, do **homework**, do **a course**, do **an exam**, do **the washing-up**, do **the ironing**, do **a job**, do **nothing**, do something **well / badly**
+
+## 2. make: there is a result or product
+• make **a cake**, make **a list**, make **a noise**, make **a mistake**, make **a decision**, make **friends**, make **money**, make **a phone call**, make **an appointment**
+
+## 3. When you don't hear or understand
+• Repeat: **Sorry, what was that? · Could you repeat that, please? · Pardon?**
+• Louder: **Please could you speak up?**
+• Explain: **What do you mean by …? · Please could you explain …?**
+• Problem: **You're breaking up. · It's a really bad connection. · I'm a bit lost.**
+
+## 4. Completing a form
+• **surname** = family name · **first name** = given name · **D.O.B.** = date of birth
+• **occupation** = job · **N/A** = not applicable (it isn't about you)
+• **next of kin** = the family member to call in an emergency
+• Check: Is the information correct, complete and in the right place? Is the spelling right?`,
+    [
+      q("I need to ___ a decision.", ["make", "do", "take up", "have"]),
+      q("Have you ___ your homework?", ["done", "made", "did", "make"]),
+      q("She ___ friends very easily.", ["makes", "does", "has", "gets"]),
+      q("Who ___ the ironing in your family?", ["does", "makes", "is", "goes"]),
+      q("I've ___ a terrible mistake!", ["made", "done", "did", "make"]),
+      q("The other person is too quiet. You say:", ["Please could you speak up?", "You're breaking up.", "Never mind.", "I'm a bit lost."]),
+      q("What do you mean ___ «soon»?", ["by", "with", "for", "at"]),
+      q("Your 'surname' is your …", ["family name", "first name", "job", "address"]),
+      q("'Never mind' means …", ["It isn't important.", "I'm angry.", "Think about it.", "I never say that."]),
+      q("On a form, 'N/A' means …", ["not applicable", "no answer, please", "new address", "name and age"]),
+    ]
+  ),
 };
