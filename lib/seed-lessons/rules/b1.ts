@@ -1079,4 +1079,40 @@ We use **the** when the listener knows which one we mean:
       q("The bottle is made ___ glass.", ["of", "by", "in", "at"]),
     ]
   ),
+  "B1-30": rule(
+    "Reference words, problems in a restaurant, apostrophes",
+    `## 1. Reference words
+• **this, that, these, those** refer back to a word or a whole idea.
+→ One third of our food is wasted. **This** is shocking.
+• **the one / the ones** refer back to a noun.
+→ I don't want the green apple. I want **the** red **one**.
+• **so** + auxiliary + subject refers back to a verb.
+→ The red apples look fresh. **So do** the green ones.
+
+## 2. Words with two meanings
+• **left**: not right / still there · **mark**: a spot / a score · **charge**: ask for money / put electricity in · **pretty**: beautiful / quite · **funny**: makes you laugh / strange
+
+## 3. Problems in a restaurant
+• Explain: **There seems to be a mistake.** · **You've charged us for** two coffees. · **I'm afraid** I can't eat this.
+• Ask: **Could you (possibly)** bring me a cloth? · **Would you mind waiting?** (+ -ing) · **I'd like to** order something else.
+• Apologize: **I do apologize.** · **I'm terribly sorry.**
+• Answer: **Don't worry about it.** · **It's not your fault.**
+
+## 4. Apostrophes
+• Short forms: **it's** = it is / it has · **weren't** · **won't**
+• One person: the **waiter's** shirt. More than one: my **parents'** restaurant.
+• No apostrophe in a plural: The **starters** were good.`,
+    [
+      q("These shoes are old. I need some new ___.", ["ones", "one", "this", "so"]),
+      q("My sister loves pizza and ___ I.", ["so do", "so am", "so", "do so"]),
+      q("Would you mind ___ the door?", ["opening", "open", "to open", "opened"]),
+      q("There ___ to be a problem.", ["seems", "seem", "is seem", "seeming"]),
+      q("___ I can't eat this. It's too salty.", ["I'm afraid", "I'm scary", "I afraid", "I'm mind"]),
+      q("This is my ___ restaurant. (two parents)", ["parents'", "parent's", "parents", "parents's"]),
+      q("___ a great place for lunch.", ["It's", "Its", "Its'", "It"]),
+      q("There's some soup ___. Would you like it?", ["left", "right", "mark", "past"]),
+      q("They ___ us too much for the coffee.", ["charged", "spilt", "wasted", "served for"]),
+      q("'It's not your ___.' 'Thank you.'", ["fault", "bill", "mark", "apology"]),
+    ]
+  ),
 };
