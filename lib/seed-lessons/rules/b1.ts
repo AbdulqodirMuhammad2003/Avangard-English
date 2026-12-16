@@ -233,4 +233,46 @@ export const B1_RULES: Record<string, LessonRule> = {
       q("I read about it ___ the internet.", ["on", "in", "at", "by"]),
     ]
   ),
+  "B1-07": rule(
+    "Past simple",
+    `## 1. When do we use it?
+• For **finished actions in the past**. We often use it to tell stories.
+→ His journey **started** at 3.16 p.m. · She **left** the house early.
+
+## 2. Regular verbs
+• Most verbs: **+ -ed** → enter**ed**, land**ed**
+• Ends in -e: **+ -d** → decide**d**
+• Consonant + y: **-ied** → copy – cop**ied**, marry – marr**ied**
+• Vowel + y: **+ -ed** → enjoy**ed**
+• Short vowel + consonant: double the last letter → pla**nn**ed, sto**pp**ed
+
+## 3. Irregular verbs
+→ go – **went** · take – **took** · fall – **fell** · fly – **flew** · begin – **began**
+→ grow – **grew** · wear – **wore** · get – **got** · set – **set**
+• The form is the **same for all persons**: she **wore** (NOT she wores). Only **be** changes: was / were.
+
+## 4. Negatives and questions: did + infinitive
+→ He **didn't sleep** well. (NOT didn't slept)
+→ **Did** you **enjoy** it? (NOT Did you enjoyed)
+• With **be** we don't use did: They **weren't** late. · **Was** it cold?
+
+## 5. Saying when
+• **in** March / 2014 · **on** Tuesday / 21st April · **last** night / week
+• two years **ago** · **the** other day · **the** day before yesterday · **when** I was young
+
+## 6. Pronunciation
+• After **/t/** and **/d/**, -ed is an extra syllable /ɪd/: start**ed**, need**ed**, land**ed**`,
+    [
+      q("The plane ___ off an hour late.", ["took", "taked", "take", "taken"]),
+      q("She ___ the exam because she was ill.", ["didn't take", "didn't took", "wasn't take", "doesn't took"]),
+      q("___ you see the fireworks?", ["Did", "Were", "Was", "Have been"]),
+      q("What is the past simple of 'copy'?", ["copied", "copyed", "copid", "coppied"]),
+      q("They ___ their holiday very carefully.", ["planned", "planed", "plan", "plans"]),
+      q("We met six months ___.", ["ago", "before", "last", "past"]),
+      q("He was born ___ 20th April.", ["on", "in", "at", "the"]),
+      q("My grandparents ___ very happy.", ["were", "was", "did", "been"]),
+      q("In which word is -ed an extra syllable?", ["decided", "watched", "moved", "looked"]),
+      q("How long ___ to get there?", ["did it take", "did it took", "it took", "was it take"]),
+    ]
+  ),
 };
