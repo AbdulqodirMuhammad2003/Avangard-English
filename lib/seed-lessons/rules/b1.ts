@@ -194,4 +194,43 @@ export const B1_RULES: Record<string, LessonRule> = {
       q("An architect is a person ___ designs buildings.", ["who", "which", "where", "he"]),
     ]
   ),
+  "B1-06": rule(
+    "Phrases with on, missing words, giving directions",
+    `## 1. Phrases with on
+• Learn these as **complete phrases**:
+→ **on time** (not late) · **on the way** · **on business** · **on holiday**
+→ **on the internet** · **on TV** · **on public transport** · **on the left / right**
+
+## 2. Sentences with missing words
+• We often leave out words so that we don't repeat them.
+• Pronoun: She lives in Brussels and **(she)** works for a bank.
+• Pronoun + auxiliary: He's working at home and **(he's)** writing a report.
+• In informal questions and answers: **(Have you)** ever been there? · **(I)** don't know.
+
+## 3. Asking for directions
+→ **Could you tell me how to get to** the station?
+→ **Excuse me, is this the right way to** the library? · **Is it far?**
+
+## 4. Giving directions
+→ **Go straight along** this road. · **Go past** the bank. · **Cross** the garden.
+→ **Keep going until** you reach a crossroads. (keep + **-ing**)
+→ **Turn left.** · **Take the second right.**
+→ **It takes** about ten minutes. · **You can't miss it.**
+
+## 5. Text messages (informal only)
+• **pls** = please · **CU** = see you · **RU** = are you · **thnx** = thanks
+• **GR8** = great · **sry** = sorry · **asap** = as soon as possible`,
+    [
+      q("I'm in Berlin ___ — I have four meetings today.", ["on business", "in business", "for business", "at business"]),
+      q("The bus was late, so I wasn't ___.", ["on time", "on the way", "on the left", "on TV"]),
+      q("Could you tell me ___ to the airport?", ["how to get", "how get", "to get how", "how getting"]),
+      q("Keep ___ until you see a park.", ["going", "go", "to go", "goes"]),
+      q("___ the second right.", ["Take", "Make", "Do", "Have"]),
+      q("It ___ about ten minutes.", ["takes", "makes", "needs to", "does"]),
+      q("He's sitting in a café and (…) reading. What is missing?", ["he's", "he", "him", "he does"]),
+      q("Is this the right way ___ the station?", ["to", "for", "at", "on"]),
+      q("What does 'asap' mean?", ["as soon as possible", "as slow as possible", "at seven a.m., please", "are you soon at the park"]),
+      q("I read about it ___ the internet.", ["on", "in", "at", "by"]),
+    ]
+  ),
 };
