@@ -117,4 +117,41 @@ export const B1_RULES: Record<string, LessonRule> = {
       q("The hotel is cheap, ___ the rooms are very small.", ["but", "so", "because", "or"]),
     ]
   ),
+  "B1-04": rule(
+    "Present simple and present continuous",
+    `## 1. Present simple
+• For **routines** and things that are **always true**.
+→ I **leave** my house at 8 a.m. · She **doesn't like** fish. · **Do** you **give** money to street performers?
+• Time words: **always, usually, every Sunday, occasionally, never**
+
+## 2. Present continuous: am / is / are + -ing
+• For things happening **now** or **around now**, and for things that are **changing**.
+→ We**'re sitting** in a café **right now**.
+→ **Are** you **working** today? · She **isn't enjoying** the film.
+→ More and more people **are reading** online **these days**.
+• Time words: **now, right now, at the moment, today, this week, these days**
+
+## 3. Compare
+→ He **works** in a bank. (his job) · He**'s working** at home **today**. (only now)
+→ What **do** you **do**? (= What's your job?) · What **are** you **doing**? (= now)
+
+## 4. State verbs
+• Some verbs describe a **state**, not an action. We **don't usually** use them in the continuous.
+• Feelings: **like, love, hate** · Wishes: **want, need, prefer**
+• Thoughts: **know, understand, believe, remember, forget, agree**
+• Others: **be, cost, belong, own, seem, mean**
+→ I **understand** now. (NOT I'm understanding now)`,
+    [
+      q("Look! That man ___ a huge picture on the pavement.", ["is drawing", "draws", "draw", "drawing"]),
+      q("The shops ___ at nine every morning.", ["open", "are opening", "opens", "is opening"]),
+      q("I ___ this song. It's great!", ["love", "'m loving it", "am love", "loves"]),
+      q("What ___ at the moment?", ["are you doing", "do you do", "you are doing", "you do"]),
+      q("She usually ___ to work by bus.", ["goes", "is going", "go", "going"]),
+      q("___ what this word means?", ["Do you know", "Are you knowing", "You know do", "Does you know"]),
+      q("We can't go out now — it ___.", ["is raining", "rains", "rain", "raining"]),
+      q("Which time expression goes with the present continuous?", ["right now", "every Sunday", "never", "usually"]),
+      q("My uncle ___ in a factory. He started there in 2010.", ["works", "is work", "work", "working"]),
+      q("My city ___ very fast these days.", ["is changing", "change", "are changing", "changing"]),
+    ]
+  ),
 };

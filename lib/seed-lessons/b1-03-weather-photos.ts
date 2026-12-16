@@ -30,7 +30,7 @@ export const B1_03_ROUNDS: Rounds = [
     title: "2-bosqich",
     words: [
       w("🥵", "humid", "ˈhjuːmɪd|hyuumid", "sifat", "Dim, nam va issiq", "Warm and wet in an uncomfortable way.", "It's so hot and humid that I can't sleep.", "Shunchalik issiq va dimki, uxlay olmayapman."),
-      w("🌤️", "mild", "maɪld|mayld", "sifat", "Mo''tadil, yumshoq (ob-havo)", "Not too cold.", "Yesterday was really cold, but today it's mild.", "Kecha juda sovuq edi, bugun esa yumshoq."),
+      w("🌤️", "mild", "maɪld|mayld", "sifat", "Mo'tadil, yumshoq (ob-havo)", "Not too cold.", "Yesterday was really cold, but today it's mild.", "Kecha juda sovuq edi, bugun esa yumshoq."),
       w("😊", "pleasant", "ˈpleznt|pleznt", "sifat", "Yoqimli", "Nice and enjoyable.", "The weather is very pleasant in spring.", "Bahorda ob-havo juda yoqimli."),
       w("💧", "damp", "dæmp|demp", "sifat", "Zax, nam", "A little wet, often cold.", "Wear your raincoat. It's another damp day today.", "Plashingizni kiying. Bugun yana nam kun."),
       w("🌦️", "showers", "ˈʃaʊəz|shauaz", "ot", "Qisqa yomg'irlar", "Short periods of rain.", "There are going to be some showers later.", "Keyinroq qisqa yomg'irlar yog'adi."),
