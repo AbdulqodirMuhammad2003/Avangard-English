@@ -803,4 +803,36 @@ We use **the** when the listener knows which one we mean:
       q("You have to apply ___ a visa.", ["for", "to", "at", "about"]),
     ]
   ),
+  "B1-22": rule(
+    "Ability: can and be able to",
+    `## 1. Present: can or be able to + infinitive
+→ The brain **can think** creatively. = The brain **is able to think** creatively.
+→ Computers **can't feel** emotions. = Computers **aren't able to feel** emotions.
+• **can** is more common. After **can** there is no **to**.
+
+## 2. Future: will / won't / might + be able to
+• We don't use **can** for predictions about ability.
+→ We **will be able to talk** to robots. (NOT will can)
+→ I **won't be able to pass** this exam.
+→ She **might not be able to** remember. (not sure)
+
+## 3. After another verb: be able to
+→ I'd like **to be able to** speak Japanese. (NOT to can)
+
+## 4. good at / terrible at + noun or -ing
+• from best to worst: **brilliant at** → **very good at** → **good at** → **quite good at** → **OK at** → **not very good at** → **terrible / useless at**
+→ He's **brilliant at** maths. · I'm **terrible at remembering** names.`,
+    [
+      q("In the future, we ___ talk to robots.", ["will be able to", "will can", "can to", "will able to"]),
+      q("She ___ speak four languages.", ["can", "can to", "able to", "is able"]),
+      q("I'd like to ___ play the guitar.", ["be able to", "can", "able", "be able"]),
+      q("Computers ___ able to feel love.", ["aren't", "don't", "can't", "won't"]),
+      q("He's very good ___ maths.", ["at", "in", "on", "for"]),
+      q("I'm terrible at ___ names.", ["remembering", "remember", "to remember", "remembered"]),
+      q("I ___ be able to come. I'm not sure.", ["might", "can", "am", "do"]),
+      q("'I won't be able to help' means …", ["I can't help in the future.", "I don't want to help.", "I helped before.", "I must help."]),
+      q("Which is the best?", ["She's brilliant at chess.", "She's OK at chess.", "She's quite good at chess.", "She's useless at chess."]),
+      q("It isn't true. It's a ___.", ["myth", "thought", "skill", "brain"]),
+    ]
+  ),
 };
