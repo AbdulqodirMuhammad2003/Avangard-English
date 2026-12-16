@@ -1151,4 +1151,37 @@ We use **the** when the listener knows which one we mean:
       q("Which is correct?", ["If I knew, I'd tell you.", "If I would know, I'd tell you.", "If I knew, I'll tell you.", "If I know, I'd tell you."]),
     ]
   ),
+  "B1-32": rule(
+    "Used to",
+    `## 1. Past habits and situations that are not true now
+• **used to + infinitive**
+→ People **used to go** to the cinema to watch the news. (They don't now.)
+→ This café **used to be** a school.
+
+## 2. Negative and questions: use to (without -d)
+• **didn't use to** → We **didn't use to have** a TV.
+• **Did … use to …?** → **Did** you **use to read** newspapers?
+
+## 3. We don't use «used to» …
+• for something that happened once → In 2009 a plane **landed** in the river. (not «used to land»)
+• with a number of times or a period → I **was** on TV five times. · He **worked** there for ten years.
+
+## 4. Present habits: usually
+→ I **usually** get my news online these days. (not «used to»)
+
+## 5. News
+• **news** is singular → The news **is** good. · **This** news **was** shocking.`,
+    [
+      q("I ___ play tennis when I was young.", ["used to", "use to", "usually", "am used to"]),
+      q("She didn't ___ like fish.", ["use to", "used to", "uses to", "using to"]),
+      q("___ they use to live here?", ["Did", "Do", "Were", "Are"]),
+      q("He used to ___ a taxi.", ["drive", "drove", "driving", "drives"]),
+      q("I ___ my leg in 2019.", ["broke", "used to break", "use to break", "usually broke"]),
+      q("Today I ___ read the news on my phone.", ["usually", "used to", "use to", "did use to"]),
+      q("The news ___ bad today.", ["is", "are", "were", "be"]),
+      q("Water covered the streets. It was a ___.", ["flood", "strike", "robbery", "volcano"]),
+      q("There are no trains because of the ___.", ["strike", "article", "flock", "election"]),
+      q("Which is correct?", ["We didn't use to have a car.", "We didn't used to have a car.", "We not used to have a car.", "We don't used to have a car."]),
+    ]
+  ),
 };
