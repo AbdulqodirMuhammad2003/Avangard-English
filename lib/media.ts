@@ -1,6 +1,6 @@
 /**
- * Litsenziyalangan audio va video (masalan, Navigate A2 treklari) Supabase
- * Storage'ning yopiq bucket'ida saqlanadi. Saytda ular faqat `/media/…`
+ * Litsenziyalangan video va kitoblar Cloudflare R2'ning yopiq bucket'ida
+ * (lib/r2.ts), audio esa bazada (media_files) saqlanadi. Saytda ular faqat `/media/…`
  * orqali ochiladi: app/media/[...path]/route.ts tizimga kirganini tekshirib,
  * qisqa muddatli imzolangan havolaga yo'naltiradi.
  *

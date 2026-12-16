@@ -1,7 +1,7 @@
 /**
- * Litsenziyalangan audio/videoni Supabase Storage'ning yopiq bucket'iga
- * yuklaydi (lib/media.ts). Kalitlar .env.local dan: SUPABASE_URL,
- * SUPABASE_SERVICE_ROLE_KEY.
+ * Litsenziyalangan audio/videoni Cloudflare R2'ning yopiq bucket'iga
+ * yuklaydi (lib/r2.ts). Kalitlar .env.local dan: R2_ENDPOINT,
+ * R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY.
  *
  *   npm run media:upload -- <papka> <bucket ichidagi papka> [--apply]
  *   npm run media:upload -- "C:/…/Navigate A2 Audio" navigate-a2/audio --apply
@@ -22,6 +22,7 @@ loadEnvConfig(process.cwd());
 import { readdirSync, readFileSync, statSync } from "node:fs";
 import { join, relative } from "node:path";
 import { MEDIA_BUCKET } from "../lib/media";
+import { r2Url } from "../lib/r2";
 
 const [srcDir, destDir] = process.argv.slice(2).filter((a) => !a.startsWith("--"));
 const apply = process.argv.includes("--apply");
@@ -29,14 +30,6 @@ if (!srcDir || !destDir) {
   console.error("Foydalanish: npm run media:upload -- <papka> <bucket ichidagi papka> [--apply]");
   process.exit(1);
 }
-
-const base = process.env.SUPABASE_URL;
-const key = process.env.SUPABASE_SERVICE_ROLE_KEY;
-if (!base || !key) {
-  console.error(".env.local da SUPABASE_URL va SUPABASE_SERVICE_ROLE_KEY kerak.");
-  process.exit(1);
-}
-const headers = { Authorization: `Bearer ${key}`, apikey: key };
 
 const shortName = (file: string) =>
   file
@@ -49,6 +42,8 @@ const shortName = (file: string) =>
     .replace(/^Track_(\d+)_(\d+)([A-Za-z]?)\./, (_, u, t, s) => `${+u}.${+t}${s.toLowerCase()}.`)
     .replace(/^nav_a1_report_unit(\d+)_olb/, (_, u) => `report-${String(u).padStart(2, "0")}`)
     .replace(/^nav_a1_voxpops_unit([\d_]+)_olb/, (_, u) => `voxpops-${u}`)
+    // Navigate B2 Report Unit 1.mp4 → report-01.mp4, … Voxpops Unit 12.mp4 → voxpops-12.mp4.
+    .replace(/^Navigate B2 (Report|Voxpops) Unit (\d+)/, (_, k, u) => `${k.toLowerCase()}-${u.padStart(2, "0")}`)
     .replace(/^Track_GR_/, "gr-")
     .replace(/^Track_/, "")
     .replace(/^report_u(\d+)_olb/, "report-$1")
@@ -60,22 +55,6 @@ function listFiles(dir: string): string[] {
     const path = join(dir, name);
     return statSync(path).isDirectory() ? listFiles(path) : /\.(mp3|mp4)$/i.test(name) ? [path] : [];
   });
-}
-
-async function ensureBucket() {
-  const res = await fetch(`${base}/storage/v1/bucket/${MEDIA_BUCKET}`, { headers });
-  if (res.ok) {
-    const bucket = (await res.json()) as { public: boolean };
-    if (bucket.public) throw new Error(`«${MEDIA_BUCKET}» bucket ochiq (public) — yopiq bo'lishi kerak.`);
-    return;
-  }
-  const created = await fetch(`${base}/storage/v1/bucket`, {
-    method: "POST",
-    headers: { ...headers, "Content-Type": "application/json" },
-    body: JSON.stringify({ id: MEDIA_BUCKET, name: MEDIA_BUCKET, public: false }),
-  });
-  if (!created.ok) throw new Error(`Bucket yaratilmadi: ${created.status} ${await created.text()}`);
-  console.log(`+ bucket «${MEDIA_BUCKET}» (yopiq)`);
 }
 
 async function main() {
@@ -95,13 +74,14 @@ async function main() {
     return;
   }
 
-  await ensureBucket();
   let done = 0;
   for (const t of targets) {
     const type = t.dest.endsWith(".mp4") ? "video/mp4" : t.dest.endsWith(".pdf") ? "application/pdf" : "audio/mpeg";
-    const res = await fetch(`${base}/storage/v1/object/${MEDIA_BUCKET}/${t.dest}`, {
-      method: "POST",
-      headers: { ...headers, "Content-Type": type, "x-upsert": "true", "Cache-Control": "max-age=31536000" },
+    const url = r2Url("PUT", t.dest, 3600);
+    if (!url) throw new Error(".env.local da R2_ENDPOINT, R2_ACCESS_KEY_ID va R2_SECRET_ACCESS_KEY kerak.");
+    const res = await fetch(url, {
+      method: "PUT",
+      headers: { "Content-Type": type, "Cache-Control": "private, max-age=31536000" },
       body: readFileSync(t.file),
     });
     if (!res.ok) throw new Error(`${t.dest}: ${res.status} ${await res.text()}`);

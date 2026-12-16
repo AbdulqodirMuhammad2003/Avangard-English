@@ -1,6 +1,7 @@
 import { getSession } from "@/lib/auth";
 import { sql } from "@/lib/db";
 import { MEDIA_BUCKET } from "@/lib/media";
+import { r2Url } from "@/lib/r2";
 
 /** Imzolangan havola shuncha soniya amal qiladi — video uchun yetarli. */
 const SIGNED_URL_SECONDS = 60 * 60;
@@ -38,10 +39,10 @@ async function audioFromDb(path: string, range: string | null) {
 
 /**
  * Yopiq audio/videoni faqat tizimga kirgan foydalanuvchiga beradi: audio avval
- * bazadan (audioFromDb), topilmasa va qolgan fayllar uchun —
- * Supabase Storage'dan qisqa muddatli imzolangan havola olib, unga
- * yo'naltiradi. Kalitlar faqat serverda (SUPABASE_URL,
- * SUPABASE_SERVICE_ROLE_KEY).
+ * bazadan (audioFromDb), topilmasa va qolgan fayllar uchun — Cloudflare R2
+ * ning (lib/r2.ts) qisqa muddatli imzolangan havolasiga yo'naltiradi. R2
+ * kalitlari kiritilmagan bo'lsa, eski ombor — Supabase Storage ishlatiladi.
+ * Kalitlar faqat serverda.
  */
 export async function GET(req: Request, { params }: { params: Promise<{ path: string[] }> }) {
   if (!(await getSession())) return new Response("Avval tizimga kiring.", { status: 401 });
@@ -52,6 +53,11 @@ export async function GET(req: Request, { params }: { params: Promise<{ path: st
   if (path.at(-1)!.endsWith(".mp3")) {
     const audio = await audioFromDb(path.join("/"), req.headers.get("range"));
     if (audio) return audio;
+  }
+
+  const r2 = r2Url("GET", path.join("/"), SIGNED_URL_SECONDS);
+  if (r2) {
+    return new Response(null, { status: 302, headers: { Location: r2, "Cache-Control": "private, max-age=600" } });
   }
 
   const base = process.env.SUPABASE_URL;
