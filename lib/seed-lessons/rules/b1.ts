@@ -1253,4 +1253,37 @@ We use **the** when the listener knows which one we mean:
       q("Which is correct?", ["I've lived here for ten years.", "I live here since ten years.", "I've lived here since ten years.", "I'm living here for 2010."]),
     ]
   ),
+  "B1-35": rule(
+    "Uses of the infinitive with to",
+    `## 1. to + infinitive for a reason (why?)
+→ I'm here **to see** the manager. · He called me **to arrange** a meeting.
+• Not «for see»: I went to the shop **to buy** bread.
+
+## 2. After adjectives
+→ It's **nice to meet** you. · It was **difficult to answer** the questions. · I'm **happy to help**.
+• Pattern: **It's + adjective + to …** → It's important **to make** eye contact.
+
+## 3. After some verbs
+• **want, need, hope, plan, decide, learn, agree, would like, manage, forget, remember, try**
+→ Only a few people **managed to pass** the test. · **Don't forget to write** to Mr Sanders.
+→ **Remember to wear** a tie. · **Try to smile** when you speak.
+
+## 4. Negative: not + to
+→ **Try not to move.** (not «try to not move») · It's nice **not to work** at the weekend.
+
+## 5. Job responsibilities
+• **recruit / train** staff · **deal with / answer** enquiries · **write** reports · **attend** meetings · **advise / entertain** clients · **manage** a team · **give** presentations`,
+    [
+      q("I'm calling ___ about the job.", ["to ask", "for ask", "asking for", "ask"]),
+      q("It's easy ___ this mistake.", ["to make", "make", "making to", "for make"]),
+      q("Did you manage ___ him?", ["to find", "find", "finding", "for finding"]),
+      q("Try ___ shout.", ["not to", "to not", "don't", "not"]),
+      q("Remember ___ your passport!", ["to take", "take", "taking to", "for take"]),
+      q("Which is correct?", ["She went out to buy milk.", "She went out for buy milk.", "She went out buy milk.", "She went out for to buy milk."]),
+      q("I ___ five meetings a week.", ["attend", "attend to", "deal", "advise"]),
+      q("Who ___ customer complaints?", ["deals with", "deals", "attends", "recruits for"]),
+      q("We need to ___ new staff.", ["recruit", "entertain", "attend", "advise about"]),
+      q("It's nice ___ at the weekend.", ["not to work", "to not work", "not working to", "don't work"]),
+    ]
+  ),
 };
