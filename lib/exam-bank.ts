@@ -7,6 +7,7 @@
  */
 
 import { A1_EXAM_BANK } from "./exam-banks/a1";
+import { B1_EXAM_BANK } from "./exam-banks/b1";
 
 export interface ExamGrammarItem {
   prompt: string;
@@ -20,6 +21,6 @@ export interface ExamGrammarItem {
 export const GRAMMAR_BANKS: Record<string, Record<string, ExamGrammarItem[]>> = {
   A1: A1_EXAM_BANK,
   A2: {},
-  B1: {},
+  B1: B1_EXAM_BANK,
   B2: {},
 };
