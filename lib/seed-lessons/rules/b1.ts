@@ -1217,4 +1217,40 @@ We use **the** when the listener knows which one we mean:
       q("Where did you ___ up?", ["grow", "carry", "find", "become"]),
     ]
   ),
+  "B1-34": rule(
+    "Present perfect with for and since",
+    `## 1. A situation that started in the past and continues now
+• **have / has + past participle**
+→ I**'ve worked** here for five years. (I still work here.)
+→ She**'s been** my boss since 2019. (not «she is my boss since»)
+
+## 2. for + length of time
+• **for** three months · **for** two years · **for** a long time · **for** ages
+
+## 3. since + the beginning
+• **since** 2011 · **since** Monday · **since** 8 a.m. · **since** I was a child
+• After **since** we often use the past simple: I've had this desk **since I started** here.
+
+## 4. Questions
+→ **How long have** you **worked** here? · **How long has** he **known** her?
+
+## 5. Present perfect or past simple?
+• still true → I**'ve lived** here for ten years.
+• finished → I **lived** in Paris for two years. Now I live in Rome.
+
+## 6. Talking about jobs
+→ I'm **an** accountant. · I work **as a** nurse. · I work **in** sales. · I work **for** a construction company.`,
+    [
+      q("I've been here ___ two hours.", ["for", "since", "from", "in"]),
+      q("She's worked here ___ 2016.", ["since", "for", "in", "from"]),
+      q("How long ___ you known him?", ["have", "do", "did", "are"]),
+      q("I ___ this phone since May.", ["have had", "have", "had", "am having"]),
+      q("We've been friends since we ___ at school.", ["were", "are", "have been", "be"]),
+      q("He works ___ a nurse.", ["as", "like", "in", "for"]),
+      q("She works ___ sales.", ["in", "as", "a", "on"]),
+      q("A judge works in a ___.", ["court", "laboratory", "building site", "factory"]),
+      q("I haven't seen you for ___!", ["ages", "last year", "Monday", "2010"]),
+      q("Which is correct?", ["I've lived here for ten years.", "I live here since ten years.", "I've lived here since ten years.", "I'm living here for 2010."]),
+    ]
+  ),
 };
