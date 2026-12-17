@@ -1286,4 +1286,35 @@ We use **the** when the listener knows which one we mean:
       q("It's nice ___ at the weekend.", ["not to work", "to not work", "not working to", "don't work"]),
     ]
   ),
+  "B1-36": rule(
+    "Linkers for surprising information, phrases with in, job interviews",
+    `## 1. Linkers for surprising information
+• **although / even though + clause** → **Although** he was late, he got the job. (no «but» after it)
+• **despite + noun / -ing** → **Despite being** late, he got the job. · **despite** the rain
+• **However,** at the start of a new sentence → He was late. **However**, he got the job.
+• **Instead,** = not that, but this → His parents wanted him to be an engineer. **Instead**, he became an actor.
+
+## 2. Phrases with in
+• jobs: **in** IT, **in** sales · clothes: **in** a suit, **in** jeans · time/place: **in** five years' time, **in** the middle
+• fixed: **in charge of** · **in a hurry** · **in trouble** · **in a mess** · **in detail** · **in common** · **in front of**
+
+## 3. Answering questions in an interview
+• I've got a degree **in** … · I've worked **as** a … for … years. · I'm currently working **for** …
+• I'd really like to **get into** … · I'm good **at** + -ing · I find it hard **to** …
+
+## 4. A CV: formal words
+• was the boss of → **managed** · went to → **attended** · helped → **assisted** · brilliant → **fluent** · a few words → **basic** · ask me → **available on request**`,
+    [
+      q("___ it was late, they carried on working.", ["Although", "Despite", "However", "Instead"]),
+      q("___ the rain, we played football.", ["Despite", "Although", "Even though", "However"]),
+      q("I studied hard. ___, I failed the exam.", ["However", "Although", "Despite", "Even"]),
+      q("He didn't phone. ___, he sent a text.", ["Instead", "Although", "Despite", "Even though"]),
+      q("She's ___ charge of the office.", ["in", "on", "at", "for"]),
+      q("I can't stop. I'm in a ___.", ["hurry", "mess", "detail", "common"]),
+      q("I've worked ___ a nurse for five years.", ["as", "like", "for", "in"]),
+      q("I'm good ___ talking to people.", ["at", "in", "for", "with"]),
+      q("Formal word for «went to» (a conference):", ["attended", "visited to", "was at", "goed"]),
+      q("Which is correct?", ["Although I was tired, I finished.", "Although I was tired, but I finished.", "Despite I was tired, I finished.", "However I was tired, I finished."]),
+    ]
+  ),
 };

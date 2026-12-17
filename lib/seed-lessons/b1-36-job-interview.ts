@@ -18,7 +18,7 @@ export const B1_36_ROUNDS: Rounds = [
       w("🔀", "although", "ɔːlˈðəʊ|oolzou", "bog'lovchi", "Garchi … bo'lsa ham", "Used before surprising information.", "Although it was hot, he wore a heavy suit.", "Havo issiq bo'lsa ham, u qalin kostyum kiydi."),
       w("❗", "even though", "ˌiːvn ˈðəʊ|iivn zou", "bog'lovchi", "… ga qaramay (kuchliroq)", "A stronger way to say «although».", "He answered his phone even though he was in an interview.", "Suhbatda bo'lishiga qaramay, u telefonga javob berdi."),
       w("🛡️", "despite", "dɪˈspaɪt|dispayt", "predlog", "… ga qaramay", "Used before a noun or -ing.", "She went to work despite feeling ill.", "Mazasi yo'qligiga qaramay, u ishga bordi."),
-      w("↩️", "however", "haʊˈevə|hauevа", "ravish", "Biroq", "Used at the start of a sentence to show contrast.", "They offered me the job. However, I didn't take it.", "Menga ishni taklif qilishdi. Biroq men olmadim."),
+      w("↩️", "however", "haʊˈevə|haueva", "ravish", "Biroq", "Used at the start of a sentence to show contrast.", "They offered me the job. However, I didn't take it.", "Menga ishni taklif qilishdi. Biroq men olmadim."),
       w("🔄", "instead", "ɪnˈsted|insted", "ravish", "Buning o'rniga", "In place of something else.", "I asked her to call me. Instead, she emailed me.", "Unga qo'ng'iroq qilishini so'radim. Buning o'rniga u email yozdi."),
       w("👤", "candidate", "ˈkændɪdət|kendidat", "ot", "Nomzod", "A person who wants a job.", "The best candidate got the job.", "Eng yaxshi nomzod ishga olindi."),
       w("🎙️", "interview", "ˈɪntəvjuː|intavyuu", "ot", "Suhbat (ishga qabul)", "A meeting where someone asks you questions for a job.", "I've got a job interview on Friday.", "Juma kuni ishga qabul suhbatim bor."),

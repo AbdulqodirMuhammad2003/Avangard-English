@@ -135,6 +135,7 @@ import { B1_32_EXERCISES, B1_32_ROUNDS } from "./b1-32-news";
 import { B1_33_EXERCISES, B1_33_ROUNDS } from "./b1-33-opinions";
 import { B1_34_EXERCISES, B1_34_ROUNDS } from "./b1-34-working-environment";
 import { B1_35_EXERCISES, B1_35_ROUNDS } from "./b1-35-changing-work";
+import { B1_36_EXERCISES, B1_36_ROUNDS } from "./b1-36-job-interview";
 import { A1_RULES } from "./rules/a1";
 import { A2_RULES } from "./rules/a2";
 import { B1_RULES } from "./rules/b1";
@@ -305,6 +306,7 @@ const LESSONS: LessonContent[] = [
   { code: "B1-33", rounds: B1_33_ROUNDS, exercises: B1_33_EXERCISES },
   { code: "B1-34", rounds: B1_34_ROUNDS, exercises: B1_34_EXERCISES },
   { code: "B1-35", rounds: B1_35_ROUNDS, exercises: B1_35_EXERCISES },
+  { code: "B1-36", rounds: B1_36_ROUNDS, exercises: B1_36_EXERCISES },
 ];
 
 /** Har bir darsning «Qoida» bo'limi (sodda tushuntirish + 10 ta test) —
