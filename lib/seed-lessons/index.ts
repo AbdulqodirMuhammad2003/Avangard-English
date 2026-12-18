@@ -136,10 +136,12 @@ import { B1_33_EXERCISES, B1_33_ROUNDS } from "./b1-33-opinions";
 import { B1_34_EXERCISES, B1_34_ROUNDS } from "./b1-34-working-environment";
 import { B1_35_EXERCISES, B1_35_ROUNDS } from "./b1-35-changing-work";
 import { B1_36_EXERCISES, B1_36_ROUNDS } from "./b1-36-job-interview";
+import { EF_ELE_01_EXERCISES, EF_ELE_01_ROUNDS } from "./ef-ele-01-welcome";
 import { A1_RULES } from "./rules/a1";
 import { A2_RULES } from "./rules/a2";
 import { B1_RULES } from "./rules/b1";
 import { B2_RULES } from "./rules/b2";
+import { EF_ELE_RULES } from "./rules/ef-ele";
 
 export interface LessonContent {
   code: string;
@@ -307,11 +309,12 @@ const LESSONS: LessonContent[] = [
   { code: "B1-34", rounds: B1_34_ROUNDS, exercises: B1_34_EXERCISES },
   { code: "B1-35", rounds: B1_35_ROUNDS, exercises: B1_35_EXERCISES },
   { code: "B1-36", rounds: B1_36_ROUNDS, exercises: B1_36_EXERCISES },
+  { code: "EF-ELE-01", rounds: EF_ELE_01_ROUNDS, exercises: EF_ELE_01_EXERCISES },
 ];
 
 /** Har bir darsning «Qoida» bo'limi (sodda tushuntirish + 10 ta test) —
  *  mashqlar ro'yxatining boshiga qo'yiladi. */
-const RULES: Record<string, SeedExercise> = { ...A1_RULES, ...A2_RULES, ...B1_RULES, ...B2_RULES };
+const RULES: Record<string, SeedExercise> = { ...A1_RULES, ...A2_RULES, ...B1_RULES, ...B2_RULES, ...EF_ELE_RULES };
 
 export const LESSON_CONTENT: LessonContent[] = LESSONS.map((l) => ({
   ...l,
