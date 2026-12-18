@@ -647,4 +647,40 @@ Kimgadir **nima qilish / qilmaslik** kerakligini aytamiz.
       q("She ___ a big fan of jazz when she was a teenager.", ["was", "were", "is", "did"]),
     ]
   ),
+  "EF-ELE-20": rule(
+    "Past Simple: to'g'ri fe'llar (-ed)",
+    `O'tgan zamonda tugagan ish uchun **Past Simple** ishlatiladi. To'g'ri fe'llarga **-ed** qo'shiladi va u **hamma shaxslar** uchun bir xil.
+
+## Shakllari
+• (+) I / he / they book**ed** the tickets.
+• (−) He **didn't want** to pay. (didn't + fe'lning **asl shakli**)
+• (?) **Did** you **check** the airport? — Yes, I **did**. / No, I **didn't**.
+• **Where did** they **want** to go? — They want**ed** to go to Trinidad.
+
+## -ed imlosi
+• Oddiy: ask → ask**ed**, want → want**ed**
+• **-e** bilan tugasa → **-d**: decide → decide**d**, live → live**d**
+• undosh + **y** → **-ied**: study → stud**ied**, reply → repl**ied**
+• qisqa unli + undosh → ikkilanadi: stop → sto**pp**ed, travel → trave**ll**ed
+
+## -ed talaffuzi
+• Ko'pincha /d/ yoki /t/: called /d/, booked /t/
+• Faqat **t** yoki **d** dan keyin /ɪd/: wait**ed**, need**ed**, decid**ed**
+
+## Vaqt iboralari
+• **yesterday**, **last** night / week / month / summer (the last week — xato)
+• five minutes **ago**, three days **ago** · **in** 2017 · **the day before yesterday**`,
+    [
+      q("He ___ to change his surname.", ["decided", "decide", "decides", "decideed"]),
+      q("We ___ want to pay.", ["didn't", "don't", "weren't", "not"]),
+      q("___ you book the tickets?", ["Did", "Do", "Were", "Was"]),
+      q("Did she call you? — No, she ___.", ["didn't", "doesn't", "wasn't", "not called"]),
+      q("study → ___", ["studied", "studyed", "studed", "studdied"]),
+      q("stop → ___", ["stopped", "stoped", "stopt", "stopied"]),
+      q("In which verb is -ed /ɪd/?", ["waited", "called", "booked", "lived"]),
+      q("I saw her ___.", ["three days ago", "ago three days", "before three days", "three days last"]),
+      q("We went to Turkey ___.", ["last summer", "the last summer", "in last summer", "summer ago"]),
+      q("Which is correct?", ["Did you watch TV last night?", "Did you watched TV last night?", "Do you watched TV last night?", "Were you watch TV last night?"]),
+    ]
+  ),
 };

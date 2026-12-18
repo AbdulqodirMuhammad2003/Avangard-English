@@ -155,6 +155,7 @@ import { EF_ELE_16_EXERCISES, EF_ELE_16_ROUNDS } from "./ef-ele-16-glass-bottle"
 import { EF_ELE_17_EXERCISES, EF_ELE_17_ROUNDS } from "./ef-ele-17-third-friday";
 import { EF_ELE_18_EXERCISES, EF_ELE_18_ROUNDS } from "./ef-ele-18-making-music";
 import { EF_ELE_19_EXERCISES, EF_ELE_19_ROUNDS } from "./ef-ele-19-selfies";
+import { EF_ELE_20_EXERCISES, EF_ELE_20_ROUNDS } from "./ef-ele-20-wrong-place";
 import { A1_RULES } from "./rules/a1";
 import { A2_RULES } from "./rules/a2";
 import { B1_RULES } from "./rules/b1";
@@ -346,6 +347,7 @@ const LESSONS: LessonContent[] = [
   { code: "EF-ELE-17", rounds: EF_ELE_17_ROUNDS, exercises: EF_ELE_17_EXERCISES },
   { code: "EF-ELE-18", rounds: EF_ELE_18_ROUNDS, exercises: EF_ELE_18_EXERCISES },
   { code: "EF-ELE-19", rounds: EF_ELE_19_ROUNDS, exercises: EF_ELE_19_EXERCISES },
+  { code: "EF-ELE-20", rounds: EF_ELE_20_ROUNDS, exercises: EF_ELE_20_EXERCISES },
 ];
 
 /** Har bir darsning «Qoida» bo'limi (sodda tushuntirish + 10 ta test) —
