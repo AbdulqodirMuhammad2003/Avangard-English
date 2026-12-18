@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import { sql } from "@/lib/db";
 import { getSession } from "@/lib/auth";
 import { UNLOCK_THRESHOLD } from "@/lib/data";
-import { asCurriculum, curriculumOfLevel, type Curriculum } from "@/lib/levels";
+import { asCourseSet, curriculumOfLevel, type CourseSet, type Curriculum } from "@/lib/levels";
 
 export interface TeacherSession {
   id: number;
@@ -39,8 +39,8 @@ export interface TeacherAccount {
   email: string | null;
   passwordViewable: boolean;
   isAdmin: boolean;
-  /** Kursi (darsligi): navigate | englishfile. */
-  curriculum: Curriculum;
+  /** Kurslari (darsliklari): navigate | englishfile | ikkalasi. */
+  curriculum: CourseSet;
   createdAt: string;
   lastActive: string | null;
   /** O'quvchilari bo'yicha umumiy ko'rsatkichlar. */
@@ -73,7 +73,7 @@ export async function getTeacherAccounts(students: TeacherStudent[]): Promise<Te
       email: t.email,
       passwordViewable: t.password_viewable,
       isAdmin: t.is_admin,
-      curriculum: asCurriculum(t.curriculum),
+      curriculum: asCourseSet(t.curriculum),
       createdAt: t.created_at.toISOString().slice(0, 10),
       lastActive: t.last_day,
       students: mine.length,
@@ -112,8 +112,8 @@ export interface TeacherStudent {
   currentUnit: string | null;
 }
 
-/** Joylashtirish uchun: o'qituvchi kursining darajalari va ularning mazmuni bor darslari. */
-export async function getPlacementLevels(curriculum: Curriculum): Promise<PlacementLevel[]> {
+/** Joylashtirish uchun: o'qituvchi kurslarining darajalari va ularning mazmuni bor darslari. */
+export async function getPlacementLevels(curricula: Curriculum[]): Promise<PlacementLevel[]> {
   const rows = await sql<{ level: string; level_title: string; id: number; title: string; subtitle: string; order_index: number }[]>`
     SELECT l.code AS level, l.title AS level_title, u.id, u.title, u.subtitle, u.order_index
     FROM units u JOIN levels l ON l.id = u.level_id
@@ -123,7 +123,7 @@ export async function getPlacementLevels(curriculum: Curriculum): Promise<Placem
   `;
   const levels: PlacementLevel[] = [];
   for (const r of rows) {
-    if (curriculumOfLevel(r.level) !== curriculum) continue;
+    if (!curricula.includes(curriculumOfLevel(r.level))) continue;
     let level = levels.find((l) => l.code === r.level);
     if (!level) levels.push((level = { code: r.level, title: r.level_title, units: [] }));
     level.units.push({ id: r.id, title: r.title, subtitle: r.subtitle, order_index: r.order_index });

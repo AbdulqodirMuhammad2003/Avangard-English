@@ -4,7 +4,7 @@ import { useState, useTransition } from "react";
 import Link from "next/link";
 import { Check, ChevronRight, Copy, Eye, EyeOff, KeyRound, ShieldCheck, UserMinus, UserPlus, Users, X } from "@/components/ui/IosIcons";
 import type { TeacherAccount } from "@/lib/teacher";
-import { CURRICULA } from "@/lib/levels";
+import { COURSE_SETS } from "@/lib/levels";
 import {
   createTeacherAction,
   promoteToTeacherAction,
@@ -31,7 +31,7 @@ function CurriculumSelect() {
     <div>
       <label className={labelClass}>Kurs (darslik)</label>
       <select name="curriculum" defaultValue="navigate" className={inputClass}>
-        {Object.entries(CURRICULA).map(([code, c]) => (
+        {Object.entries(COURSE_SETS).map(([code, c]) => (
           <option key={code} value={code}>
             {c.title}
           </option>
@@ -295,7 +295,7 @@ function CurriculumPicker({ teacher }: { teacher: TeacherAccount }) {
         }}
         className="rounded-lg border border-ink-200 bg-white px-2 py-1 text-xs font-semibold text-ink-900 dark:border-white/15 dark:bg-white/5 dark:text-ink-100"
       >
-        {Object.entries(CURRICULA).map(([code, c]) => (
+        {Object.entries(COURSE_SETS).map(([code, c]) => (
           <option key={code} value={code}>
             {c.title}
           </option>

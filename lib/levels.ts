@@ -123,8 +123,9 @@ export const levelInfo = (code: string): LevelInfo | undefined => LEVEL_INFO.fin
 export const levelLabel = (code: string | null | undefined): string =>
   code ? levelInfo(code)?.label ?? code : "";
 
-/** Kurslar (darsliklar). Har o'qituvchiga bittasi biriktiriladi
- *  (users.curriculum), o'quvchining kursi esa uning darajasidan kelib chiqadi. */
+/** Kurslar (darsliklar). O'qituvchiga bittasi yoki ikkalasi biriktiriladi
+ *  (users.curriculum, COURSE_SETS), o'quvchining kursi esa uning darajasidan
+ *  kelib chiqadi. */
 export type Curriculum = "navigate" | "englishfile";
 export const CURRICULA: Record<Curriculum, { title: string }> = {
   navigate: { title: "Navigate" },
@@ -137,6 +138,23 @@ export const curriculumOfLevel = (code: string | null | undefined): Curriculum =
 
 export const asCurriculum = (value: string | null | undefined): Curriculum =>
   value === "englishfile" ? "englishfile" : DEFAULT_CURRICULUM;
+
+/** O'qituvchining kurslari: users.curriculum da bitta kurs yoki vergul bilan ikkalasi. */
+export type CourseSet = "navigate" | "englishfile" | "navigate,englishfile";
+export const COURSE_SETS: Record<CourseSet, { title: string; courses: Curriculum[] }> = {
+  navigate: { title: "Navigate", courses: ["navigate"] },
+  englishfile: { title: "English File", courses: ["englishfile"] },
+  "navigate,englishfile": { title: "Navigate + English File", courses: ["navigate", "englishfile"] },
+};
+export const asCourseSet = (value: string | null | undefined): CourseSet =>
+  value && value in COURSE_SETS ? (value as CourseSet) : DEFAULT_CURRICULUM;
+
+/** Ikki kursning darajalari bir ro'yxatda bo'lsa (A1 ikkalasida ham bor),
+ *  English File darajasiga «EF» qo'shiladi. */
+export const levelLabelAmong = (code: string, codes: string[]): string =>
+  new Set(codes.map(curriculumOfLevel)).size > 1 && curriculumOfLevel(code) === "englishfile"
+    ? `EF ${levelLabel(code)}`
+    : levelLabel(code);
 
 /** Kursning birinchi darajasi (yangi o'quvchi shu yerdan boshlaydi). */
 export const firstLevelOf = (c: Curriculum): string => (c === "englishfile" ? "EF-BEG" : "A1");

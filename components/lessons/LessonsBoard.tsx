@@ -51,7 +51,7 @@ import { loadExerciseQuestions, loadUnitWords, revealAnswerAction, submitExercis
 import { ANSWER_REVEALS_PER_UNIT } from "@/lib/reveals";
 import { VocabRoundFlow } from "./VocabRoundFlow";
 import { ExerciseRun, RULE_PASS_PCT } from "./ExerciseRun";
-import { levelInfo, levelLabel, curriculumOfLevel } from "@/lib/levels";
+import { levelInfo, levelLabel, levelLabelAmong, curriculumOfLevel } from "@/lib/levels";
 import { isMediaRef, LEVEL_BOOKS, mediaUrl } from "@/lib/media";
 import { LEVEL_DONE_REASON, localizeLabel, localizeLockReason } from "@/lib/i18n";
 import { useLang, useT } from "../LangProvider";
@@ -431,7 +431,7 @@ export function LessonsBoard({
                     : "text-ink-600 hover:text-ink-900 dark:text-ink-300 dark:hover:text-ink-50"
                 }`}
               >
-                {levelLabel(level.code)}
+                {levelLabelAmong(level.code, openLevels.map((l) => l.code))}
                 {level.code === currentLevel?.code ? (
                   <span className="ml-1 text-xs font-semibold text-azure-600 dark:text-azure-300">· {t("joriy", "current")}</span>
                 ) : level.order_index < (currentLevel?.order_index ?? 0) ? (

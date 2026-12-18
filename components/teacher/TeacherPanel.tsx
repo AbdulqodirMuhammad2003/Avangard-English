@@ -27,7 +27,10 @@ import {
   type TeacherActionResult,
 } from "@/app/teacher-actions";
 import { SITE_HOST, SITE_URL } from "@/lib/site";
-import { levelLabel } from "@/lib/levels";
+import { CURRICULA, curriculumOfLevel, levelLabel } from "@/lib/levels";
+
+/** O'quvchi kartasida: English File darajasi «EF A1» (Navigate A1 dan farqi uchun). */
+const courseLevelLabel = (code: string) => (curriculumOfLevel(code) === "englishfile" ? `EF ${levelLabel(code)}` : levelLabel(code));
 
 type Mode = "placement" | "password" | "info" | "delete";
 
@@ -60,8 +63,32 @@ function PlacementFields({
   onChange: (level: string, startUnitId: number | null) => void;
 }) {
   const units = levels.find((l) => l.code === level)?.units ?? [];
+  // O'qituvchida ikkala kurs bo'lsa — avval kurs tanlanadi, daraja ro'yxati shu kursniki.
+  const courses = [...new Set(levels.map((l) => curriculumOfLevel(l.code)))];
+  const course = curriculumOfLevel(level);
+  const courseLevels = levels.filter((l) => curriculumOfLevel(l.code) === course);
   return (
-    <div className="grid grid-cols-[minmax(0,1fr)_minmax(0,3fr)] gap-3">
+    <div className="flex flex-col gap-3">
+      {courses.length > 1 && (
+        <div>
+          <label className={labelClass}>Kurs (darslik)</label>
+          <select
+            value={course}
+            onChange={(e) => {
+              const first = levels.find((l) => curriculumOfLevel(l.code) === e.target.value);
+              if (first) onChange(first.code, null);
+            }}
+            className={inputClass}
+          >
+            {courses.map((c) => (
+              <option key={c} value={c}>
+                {CURRICULA[c].title}
+              </option>
+            ))}
+          </select>
+        </div>
+      )}
+      <div className="grid grid-cols-[minmax(0,1fr)_minmax(0,3fr)] gap-3">
       <div className="min-w-0">
         <label className={labelClass}>Daraja</label>
         <select
@@ -70,7 +97,7 @@ function PlacementFields({
           onChange={(e) => onChange(e.target.value, null)}
           className={inputClass}
         >
-          {levels.map((l) => (
+          {courseLevels.map((l) => (
             <option key={l.code} value={l.code}>
               {levelLabel(l.code)}
             </option>
@@ -92,6 +119,7 @@ function PlacementFields({
             </option>
           ))}
         </select>
+        </div>
       </div>
     </div>
   );
@@ -274,7 +302,7 @@ function StudentEditor({
     return (
       <form action={run(updatePlacementAction)} className={box}>
         <PlacementFields
-          levels={levels}
+          levels={levels.filter((l) => curriculumOfLevel(l.code) === curriculumOfLevel(student.level))}
           level={level}
           startUnitId={startUnitId}
           onChange={(l, u) => {
@@ -408,7 +436,7 @@ function StudentCard({ student, levels }: { student: TeacherStudent; levels: Pla
     <li className="min-w-0 rounded-2xl bg-white p-4 shadow-sm ring-1 ring-ink-950/5 dark:bg-[#201b17] dark:ring-white/10">
       <div className="flex items-start gap-3">
         <span className="font-display flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-azure-600 to-azure-900 text-sm font-bold text-white">
-          {levelLabel(student.level)}
+          {courseLevelLabel(student.level)}
         </span>
         <div className="min-w-0 flex-1">
           <p className="truncate font-semibold text-ink-950 dark:text-ink-50">{student.name}</p>
@@ -426,7 +454,7 @@ function StudentCard({ student, levels }: { student: TeacherStudent; levels: Pla
         <div className="rounded-xl bg-ink-50/70 px-3 py-2 dark:bg-white/5">
           <p className="text-ink-500 dark:text-ink-400">Boshlash joyi</p>
           <p className="font-semibold text-ink-900 dark:text-ink-100">
-            {levelLabel(student.level)}, {startUnit ? startUnit.title : "1-dars"}
+            {courseLevelLabel(student.level)}, {startUnit ? startUnit.title : "1-dars"}
           </p>
         </div>
         <div className="rounded-xl bg-ink-50/70 px-3 py-2 dark:bg-white/5">
@@ -438,7 +466,7 @@ function StudentCard({ student, levels }: { student: TeacherStudent; levels: Pla
       <div className="mt-3">
         <div className="mb-1 flex justify-between text-xs">
           <span className="text-ink-500 dark:text-ink-400">
-            {levelLabel(student.level)}: {student.done}/{student.total} dars 80%+
+            {courseLevelLabel(student.level)}: {student.done}/{student.total} dars 80%+
             {student.currentUnit ? ` · hozir: ${student.currentUnit}` : ""}
           </span>
           <span className="font-bold text-ink-800 dark:text-ink-100">{student.average}%</span>

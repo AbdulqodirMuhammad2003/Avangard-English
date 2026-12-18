@@ -5,8 +5,8 @@ import { sql } from "@/lib/db";
 import { hashPassword } from "@/lib/auth";
 import { requireAdmin, requireTeacher, type TeacherSession } from "@/lib/teacher";
 import { decryptPasswordView, encryptPasswordView } from "@/lib/password-view";
-import { getCurriculum } from "@/lib/data";
-import { CURRICULA, curriculumOfLevel, type Curriculum } from "@/lib/levels";
+import { getCurricula } from "@/lib/data";
+import { COURSE_SETS, curriculumOfLevel, type Curriculum } from "@/lib/levels";
 
 export interface TeacherActionResult {
   ok: boolean;
@@ -26,10 +26,10 @@ function ownStudent(me: TeacherSession) {
 }
 
 /** Daraja va boshlanadigan dars mosligini tekshiradi (dars shu darajaniki bo'lsin). */
-async function checkPlacement(level: string, startUnitId: number | null, curriculum: Curriculum): Promise<string | null> {
+async function checkPlacement(level: string, startUnitId: number | null, curricula: Curriculum[]): Promise<string | null> {
   const [lv] = await sql<{ id: number }[]>`SELECT id FROM levels WHERE code = ${level}`;
   if (!lv) return "Daraja noto'g'ri tanlangan.";
-  if (curriculumOfLevel(level) !== curriculum) return "Bu daraja boshqa kursga (darslikka) tegishli.";
+  if (!curricula.includes(curriculumOfLevel(level))) return "Bu daraja boshqa kursga (darslikka) tegishli.";
   if (startUnitId !== null) {
     const [u] = await sql<{ id: number }[]>`SELECT id FROM units WHERE id = ${startUnitId} AND level_id = ${lv.id}`;
     if (!u) return "Dars tanlangan darajaga tegishli emas.";
@@ -58,7 +58,7 @@ export async function createStudentAction(formData: FormData): Promise<TeacherAc
     return { ok: false, error: "Login 3–32 belgi: lotin harflari, raqamlar, nuqta, chiziqcha." };
   if (password.length < 6) return { ok: false, error: "Parol kamida 6 belgidan iborat bo'lsin." };
   if (email && !EMAIL_RE.test(email)) return { ok: false, error: "Email noto'g'ri." };
-  const placementError = await checkPlacement(level, startUnitId, await getCurriculum(me.id));
+  const placementError = await checkPlacement(level, startUnitId, await getCurricula(me.id));
   if (placementError) return { ok: false, error: placementError };
 
   const [taken] = await sql<{ id: number }[]>`
@@ -85,7 +85,7 @@ export async function updatePlacementAction(formData: FormData): Promise<Teacher
   // Joylashtirish o'quvchining kursini o'zgartirmaydi: daraja o'sha kursdan bo'lsin.
   const [student] = await sql<{ level: string | null }[]>`SELECT level FROM users WHERE id = ${id} AND role = 'student'`;
   if (!student) return { ok: false, error: "O'quvchi topilmadi." };
-  const placementError = await checkPlacement(level, startUnitId, curriculumOfLevel(student.level));
+  const placementError = await checkPlacement(level, startUnitId, [curriculumOfLevel(student.level)]);
   if (placementError) return { ok: false, error: placementError };
   await sql`UPDATE users SET level = ${level}, start_unit_id = ${startUnitId} WHERE id = ${id} AND role = 'student' AND ${ownStudent(me)}`;
   revalidatePath("/teacher");
@@ -167,7 +167,7 @@ export async function createTeacherAction(formData: FormData): Promise<TeacherAc
   const curriculum = clean(formData.get("curriculum")) || "navigate";
 
   if (name.length < 2) return { ok: false, error: "Ismni kiriting." };
-  if (!(curriculum in CURRICULA)) return { ok: false, error: "Kurs noto'g'ri." };
+  if (!(curriculum in COURSE_SETS)) return { ok: false, error: "Kurs noto'g'ri." };
   if (!USERNAME_RE.test(username))
     return { ok: false, error: "Login 3–32 belgi: lotin harflari, raqamlar, nuqta, chiziqcha." };
   if (password.length < 8) return { ok: false, error: "O'qituvchi paroli kamida 8 belgidan iborat bo'lsin." };
@@ -192,7 +192,7 @@ export async function promoteToTeacherAction(formData: FormData): Promise<Teache
   await requireAdmin();
   const id = Number(formData.get("id"));
   const curriculum = clean(formData.get("curriculum")) || "navigate";
-  if (!(curriculum in CURRICULA)) return { ok: false, error: "Kurs noto'g'ri." };
+  if (!(curriculum in COURSE_SETS)) return { ok: false, error: "Kurs noto'g'ri." };
   const rows = await sql`
     UPDATE users SET role = 'teacher', teacher_id = NULL, curriculum = ${curriculum} WHERE id = ${id} AND role = 'student' RETURNING id
   `;
@@ -250,7 +250,7 @@ export async function revokeTeacherAction(formData: FormData): Promise<TeacherAc
  *  darajasi o'zgarmaydi. */
 export async function setTeacherCurriculumAction(teacherId: number, curriculum: string): Promise<TeacherActionResult> {
   await requireAdmin();
-  if (!(curriculum in CURRICULA)) return { ok: false, error: "Kurs noto'g'ri." };
+  if (!(curriculum in COURSE_SETS)) return { ok: false, error: "Kurs noto'g'ri." };
   const rows = await sql`UPDATE users SET curriculum = ${curriculum} WHERE id = ${teacherId} AND role = 'teacher' RETURNING id`;
   if (rows.length === 0) return { ok: false, error: "O'qituvchi topilmadi." };
   revalidatePath("/teacher");
