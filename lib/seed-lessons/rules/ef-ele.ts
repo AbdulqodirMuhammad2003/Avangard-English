@@ -285,4 +285,38 @@ Kimgadir **nima qilish / qilmaslik** kerakligini aytamiz.
       q("___ Carl and Jess have time together?", ["Do", "Does", "Are", "Is"]),
     ]
   ),
+  "EF-ELE-09": rule(
+    "So'roq gapda so'z tartibi; so'roq so'zlari",
+    `Ingliz tilida so'roq gapning so'z tartibi qat'iy — o'zbek tilidagidan farq qiladi.
+
+## Present Simple so'roq gapi
+• So'roq so'zi + **do / does** + ega + fe'l:
+→ Where **do you live**? · What **does she do**? · How **do you feel** about cats?
+
+## be (am / is / are) bilan
+• So'roq so'zi + **be** + ega: How old **is Barry**? · Where **are you** from? · What's (= What **is**) his name?
+• be bilan do / does ishlatilmaydi: Where are you? (Where do you are — xato)
+
+## So'roq so'zlari
+• **What** — nima / qanday: What phone do you have?
+• **Where** — qayerda · **When** — qachon · **Who** — kim · **Why** — nega (javob: **Because**…)
+• **Which** — qaysi (ikki-uch narsadan tanlash): Which do you prefer, cats or dogs?
+• **How** — qanday · **How old** — necha yosh · **How many** — nechta · **How much** — qancha (pul)
+• **What kind of** — qanaqa: What kind of music do you like?
+
+## Qiziqish bildirish
+• Suhbatda **Really? · How interesting! · What about you? · Me too.** deng.`,
+    [
+      q("Which is correct?", ["Where do you live?", "Where you live?", "Where live you?", "Where does you live?"]),
+      q("Which is correct?", ["How old is your sister?", "How old your sister is?", "How old does your sister?", "How old is your sister is?"]),
+      q("___ do you like him? — Because he's funny.", ["Why", "Who", "When", "What"]),
+      q("___ brothers do you have? — Two.", ["How many", "How much", "How old", "What"]),
+      q("___ is that? — £3.", ["How much", "How many", "What kind", "Which"]),
+      q("___ do you prefer, tea or coffee?", ["Which", "Who", "Where", "Why"]),
+      q("What ___ of music do you like?", ["kind", "kinds", "type of", "sort"]),
+      q("What ___ your father do?", ["does", "do", "is", "are"]),
+      q("___ is your favourite singer? — Adele.", ["Who", "What", "Which", "Why"]),
+      q("I'm a teacher. — Really? ___", ["How interesting!", "How interested!", "Me too!", "What about?"]),
+    ]
+  ),
 };

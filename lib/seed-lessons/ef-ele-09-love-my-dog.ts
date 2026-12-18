@@ -1,0 +1,317 @@
+/**
+ * EF-ELE (English File Elementary), 9-dars — «Love me, love my dog» va
+ * Practical English 2 «Coffee to take away».
+ * So'roq so'zlari (what, where, which, how many, what kind of …), qiziqish
+ * bildirish (Really? How interesting! Me too.), kafeda qahva olish, vaqtni aytish.
+ * Grammatika: so'roq gapda so'z tartibi.
+ * English File 4th ed. Elementary, 3C va Practical English 2 asosida: tinglash
+ * mashqlarida kitob treklari (yopiq ombordan) va epizod videolari (YouTube),
+ * mashq matnlari o'zimizniki.
+ */
+import type { SeedExercise } from "../seed-exercises";
+import {
+  gaps,
+  hearing,
+  listen,
+  mistake,
+  pairs,
+  phrases,
+  say,
+  sentences,
+  w,
+  written,
+  type Rounds,
+} from "./helpers";
+
+const track = (n: string) => `media:englishfile-ele/audio/${n}.mp3`;
+/** Practical English 2 videolari (YouTube). */
+const yt = (id: string) => `https://www.youtube.com/watch?v=${id}`;
+
+export const EF_ELE_09_ROUNDS: Rounds = [
+  {
+    title: "1-bosqich",
+    words: [
+      w("❓", "what", "wɒt|wot", "so'roq so'z", "Nima? Qanday?", "A question word for things.", "What phone do you have? — I have a Samsung.", "Qanday telefoning bor? — Samsung."),
+      w("📍", "where", "weə|wea", "so'roq so'z", "Qayerda? Qayerga?", "A question word for places.", "Where do you work? — In a restaurant.", "Qayerda ishlaysan? — Restoranda."),
+      w("📅", "when", "wen|wen", "so'roq so'z", "Qachon?", "A question word for time.", "When do you have English classes?", "Ingliz tili darslaring qachon?"),
+      w("🧑", "who", "huː|huu", "so'roq so'z", "Kim?", "A question word for people.", "Who is your favourite actor?", "Sevimli aktyoring kim?"),
+      w("🤔", "why", "waɪ|way", "so'roq so'z", "Nega? Nima uchun?", "A question word for reasons.", "Why do you like him? — Because he's a fantastic actor.", "Nega uni yoqtirasan? — Chunki u ajoyib aktyor."),
+      w("👉", "which", "wɪtʃ|wich", "so'roq so'z", "Qaysi?", "A question word when you choose from two or three things.", "Which do you prefer, cats or dogs?", "Qaysi birini afzal ko'rasan, mushukmi yoki itmi?"),
+      w("🙂", "how", "haʊ|hau", "so'roq so'z", "Qanday? Qanaqa?", "A question word for the way or the feeling.", "How do you feel about cats?", "Mushuklar haqida qanday fikrdasan?"),
+      w("🔢", "how many", "ˌhaʊ ˈmeni|hau meni", "so'roq so'z", "Nechta?", "A question about a number.", "How many brothers and sisters do you have?", "Nechta aka-uka, opa-singling bor?"),
+      w("🎂", "how old", "ˌhaʊ ˈəʊld|hau ould", "so'roq so'z", "Necha yosh(da)?", "A question about age.", "How old is Barry? — He's two.", "Barri necha yoshda? — Ikki yoshda."),
+      w("🎵", "what kind of", "ˌwɒt ˈkaɪnd əv|wot kaynd av", "so'roq so'z", "Qanaqa, qanday turdagi?", "A question about the type of thing.", "What kind of music do you like? — Pop and reggae.", "Qanaqa musiqani yoqtirasan? — Pop va reggi."),
+      w("💷", "how much", "ˌhaʊ ˈmʌtʃ|hau mach", "so'roq so'z", "Qancha? Necha pul?", "A question about price.", "How much is that? — £12.45, please.", "Bu qancha bo'ldi? — 12 funt 45 pens."),
+      w("⚖️", "prefer", "prɪˈfɜː|prifoo", "fe'l", "Afzal ko'rmoq", "Like one thing more than another.", "I prefer cats to dogs.", "Men mushuklarni itlardan afzal ko'raman."),
+    ],
+  },
+  {
+    title: "2-bosqich",
+    words: [
+      w("😮", "Really", "ˈrɪəli|riali", "ibora", "Rostdanmi?", "A word to show surprise and interest.", "I'm a journalist. — Really?", "Men jurnalistman. — Rostdanmi?"),
+      w("✨", "How interesting", "ˌhaʊ ˈɪntrəstɪŋ|hau intrasting", "ibora", "Qanday qiziq!", "Say this when you like what a person says.", "I work for TV. — How interesting!", "Men televideniyeda ishlayman. — Qanday qiziq!"),
+      w("🔁", "What about you", "ˌwɒt əˈbaʊt juː|wot abaut yuu", "ibora", "O'zingchi? Sizchi?", "Ask the same question back.", "I'm a teacher. What about you?", "Men o'qituvchiman. O'zingchi?"),
+      w("🙋", "Me too", "ˌmiː ˈtuː|mii tuu", "ibora", "Men ham", "Say this when the same is true for you.", "I'm on holiday now. — Me too.", "Hozir ta'tildaman. — Men ham."),
+      w("🏖️", "on holiday", "ɒn ˈhɒlədeɪ|on holadey", "ibora", "Ta'tilda", "Not at work or school, resting or travelling.", "I'm a teacher, but I'm on holiday now.", "Men o'qituvchiman, lekin hozir ta'tildaman."),
+      w("🗓️", "free", "friː|frii", "sifat", "Bo'sh (vaqti bor)", "Not busy; with no work or plans.", "Are you free on Saturday?", "Shanba kuni bo'shmisan?"),
+      w("🍦", "ice cream", "ˌaɪs ˈkriːm|ays kriim", "ot", "Muzqaymoq", "A cold sweet food.", "What kind of ice cream do you like?", "Qanaqa muzqaymoqni yoqtirasan?"),
+      w("🙏", "I'm really sorry", "aɪm ˌrɪəli ˈsɒri|aym riali sori", "ibora", "Juda uzr", "Say this when you do something bad.", "Dolly! Bad dog! I'm really sorry.", "Dolli! Yomon it! Juda uzr."),
+      w("👌", "That's OK", "ˌðæts əʊˈkeɪ|zets oukey", "ibora", "Hechqisi yo'q", "Answer when a person says sorry.", "I'm really sorry. — That's OK.", "Juda uzr. — Hechqisi yo'q."),
+      w("📍", "Here we are", "ˌhɪə wi ˈɑː|hia wi aa", "ibora", "Mana, yetib keldik", "Say this when you arrive at a place.", "Here we are. This is the office.", "Mana, keldik. Bu ofis."),
+      w("🇬🇧", "Is this your first time", "ɪz ˌðɪs jə ˈfɜːst taɪm|iz zis ya foost taym", "ibora", "Bu birinchi kelishingmi?", "Ask if a person is in a place for the first time.", "Is this your first time in the UK?", "Buyuk Britaniyaga birinchi kelishingmi?"),
+      w("📞", "Talk to you later", "ˌtɔːk tə juː ˈleɪtə|took ta yuu leyta", "ibora", "Keyinroq gaplashamiz", "A friendly way to say goodbye for now.", "Talk to you later, Rob. — Yeah, sure.", "Keyinroq gaplashamiz, Rob. — Albatta."),
+    ],
+  },
+  {
+    title: "3-bosqich",
+    words: [
+      w("☕", "espresso", "eˈspresəʊ|espresou", "ot", "Espresso (kichik qora qahva)", "A small, strong black coffee.", "An espresso, please. — Single or double?", "Bitta espresso, iltimos. — Bitta portsiyami yoki ikkita?"),
+      w("🥛", "latte", "ˈlɑːteɪ|laatey", "ot", "Latte (sutli qahva)", "Coffee with a lot of hot milk.", "Can I have a latte, please?", "Bitta latte bersangiz."),
+      w("🥤", "regular", "ˈreɡjələ|regyala", "sifat", "O'rtacha (hajm)", "The normal size.", "Regular or large? — Large, please.", "O'rtachami yoki kattami? — Katta, iltimos."),
+      w("🧋", "large", "lɑːdʒ|laaj", "sifat", "Katta", "Big.", "A large cappuccino, please.", "Katta kapuchino, iltimos."),
+      w("🛍️", "take away", "ˌteɪk əˈweɪ|teyk awey", "ibora", "Olib ketish uchun", "Take your food or drink and go.", "To have here or take away? — To take away.", "Shu yerdami yoki olib ketasizmi? — Olib ketaman."),
+      w("➕", "Anything else", "ˌeniθɪŋ ˈels|enising els", "ibora", "Yana biror narsa?", "The waiter asks if you want more things.", "Anything else? — No, thanks.", "Yana biror narsa? — Yo'q, rahmat."),
+      w("🍫", "brownie", "ˈbraʊni|brauni", "ot", "Brauni (shokoladli pirojnoe)", "A small, square chocolate cake.", "A brownie for me, please.", "Menga bitta brauni, iltimos."),
+      w("🥐", "croissant", "ˈkwæsɒ̃|kwesong", "ot", "Kruassan", "A French bread for breakfast.", "And a croissant, please.", "Yana bitta kruassan, iltimos."),
+      w("🪙", "change", "tʃeɪndʒ|cheynj", "ot", "Qaytim", "The money you get back when you pay too much.", "Thank you. And your change.", "Rahmat. Mana qaytimingiz."),
+      w("🕘", "o'clock", "əˈklɒk|aklok", "ot", "(soat) ...da, rosa", "Used for the exact hour.", "My next meeting is at twelve o'clock.", "Keyingi uchrashuvim soat o'n ikkida."),
+      w("🕤", "half past", "ˌhɑːf ˈpɑːst|haaf paast", "ibora", "...dan o'ttiz daqiqa o'tdi (yarim)", "30 minutes after the hour.", "It's half past nine. (9.30)", "Soat to'qqiz yarim."),
+      w("🕘", "quarter past", "ˌkwɔːtə ˈpɑːst|kwoota paast", "ibora", "...dan o'n besh daqiqa o'tdi", "15 minutes after the hour.", "It's quarter past nine. (9.15)", "Soat to'qqizdan o'n besh daqiqa o'tdi."),
+      w("🕣", "quarter to", "ˌkwɔːtə ˈtuː|kwoota tuu", "ibora", "...ga o'n besh daqiqa qoldi", "15 minutes before the hour.", "It's quarter to ten. (9.45)", "O'nga o'n besh daqiqa qoldi."),
+    ],
+  },
+];
+
+export const EF_ELE_09_EXERCISES: SeedExercise[] = [
+  {
+    title: "What do you hear?",
+    skill: "Listening",
+    kind: "listen",
+    instructions: "Listen. Choose what you hear.",
+    questions: [
+      listen("Where do you live?", ["Where do you live?", "Where do you leave?", "Where does he live?", "When do you live?"]),
+      listen("What kind of music do you like?", ["What kind of music do you like?", "What kind of music do you love?", "What kinds of music do you like?", "What kind of movies do you like?"]),
+      listen("How old is Barry?", ["How old is Barry?", "How old is Harry?", "How is Barry?", "Who is Barry?"]),
+      listen("Which do you prefer, cats or dogs?", ["Which do you prefer, cats or dogs?", "Which do you prefer, cats or birds?", "What do you prefer, cats or dogs?", "Do you prefer cats or dogs?"]),
+      listen("Really? How interesting!", ["Really? How interesting!", "Really? How interested!", "Really? Very interesting!", "Really? How exciting!"]),
+      listen("It's quarter past nine.", ["It's quarter past nine.", "It's quarter to nine.", "It's half past nine.", "It's quarter past five."]),
+    ],
+  },
+  {
+    title: "In the park",
+    skill: "Listening",
+    kind: "audiotext",
+    instructions: "A man and a woman meet in the park with their dogs. Listen and answer the questions.",
+    questions: [
+      hearing(track("3.17"))("What's the man's name?", ["Dave", "Barry", "Becca", "Dolly"]),
+      hearing(track("3.17"))("What's his dog's name?", ["Dolly", "Barry", "Becca", "Molly"]),
+      hearing(track("3.17"))("Is Dolly a he or a she?", ["A she", "A he", "We don't know.", "Becca doesn't say."]),
+      hearing(track("3.17"))("What kind of dog is Dolly?", ["A fox terrier", "A Labrador", "A poodle", "A bulldog"]),
+      hearing(track("3.17"))("What kind of dog is Barry?", ["A Labrador", "A fox terrier", "A poodle", "A bulldog"]),
+      hearing(track("3.17"))("How old is Barry?", ["Two", "Three", "Ten", "Twelve"]),
+    ],
+  },
+  {
+    title: "At the café",
+    skill: "Listening",
+    kind: "listengap",
+    instructions: "Dave and Becca are at the café. Listen and choose the missing word.",
+    questions: [
+      gaps(track("3.18"), [
+        ["It's really hot. Would you ___ a drink?", "like", "want", "have"],
+        ["What ___ of ice cream do you like?", "kind", "type", "time"],
+        ["___ do you live?", "Where", "What", "When"],
+        ["I live quite near, in ___ Road.", "Queen's", "Park", "King's"],
+        ["What do you ___, Becca?", "do", "make", "work"],
+        ["I'm a ___.", "journalist", "teacher", "doctor"],
+        ["No, for ___.", "TV", "radio", "a magazine"],
+        ["I'm a teacher. I'm on ___ now.", "holiday", "business", "time"],
+        ["Are you free on ___?", "Saturday", "Sunday", "Friday"],
+      ]),
+    ],
+  },
+  {
+    title: "Lunch at Dave's flat",
+    skill: "Listening",
+    kind: "audiotext",
+    instructions: "Becca goes to Dave's flat. Listen. Who is it: Becca or Dave?",
+    questions: [
+      hearing(track("3.20"))("Who lives on the first floor?", ["Dave", "Becca"]),
+      hearing(track("3.20"))("Who likes the flat?", ["Becca", "Dave"]),
+      hearing(track("3.20"))("Who doesn't really like dogs?", ["Dave", "Becca"]),
+      hearing(track("3.20"))("Who doesn't have a big flat?", ["Dave", "Becca"]),
+      hearing(track("3.20"))("Who has two cats?", ["Becca", "Dave"]),
+      hearing(track("3.20"))("Who makes pasta and ice cream for lunch?", ["Dave", "Becca"]),
+      hearing(track("3.20"))("Whose dog is Dolly?", ["Dave's friend's dog", "Dave's dog", "Becca's sister's dog", "Becca's dog"]),
+      hearing(track("3.20"))("Whose dog is Barry?", ["Becca's sister's dog", "Becca's dog", "Dave's dog", "Dave's friend's dog"]),
+    ],
+  },
+  {
+    title: "Question words",
+    skill: "Listening",
+    kind: "listengap",
+    instructions: "Listen to the questions and answers. Choose the question word.",
+    questions: [
+      gaps(track("3.24"), [
+        ["___ phone do you have? — I have a Samsung.", "What", "Which", "Who"],
+        ["___ brothers and sisters do you have? — I have two sisters.", "How many", "How old", "What"],
+        ["___ do you prefer, cats or dogs? — Cats, I think.", "Which", "Why", "What kind of"],
+        ["___ do you work? — In a restaurant in the city centre.", "Where", "When", "What"],
+        ["___ do you have language classes? — On Mondays and Wednesdays.", "When", "Where", "Why"],
+        ["___ music do you like? — I like pop and reggae.", "What kind of", "How many", "Who"],
+        ["___'s your favourite actor? — Benedict Cumberbatch.", "Who", "What", "Why"],
+        ["___ do you like him? — Because he's a fantastic actor.", "Why", "Who", "When"],
+      ]),
+    ],
+  },
+  {
+    title: "Question and answer",
+    skill: "Vocabulary",
+    kind: "match",
+    instructions: "Match the questions to the answers.",
+    questions: pairs([
+      ["How old is your dog?|He's two.", "Where do you live?|In Park Road.", "What do you do?|I'm a journalist.", "Why do you like her?|Because she's funny."],
+      ["When do you get up?|At seven o'clock.", "Who's your favourite singer?|Adele.", "How many cats do you have?|Two.", "What kind of films do you like?|Comedies."],
+    ]),
+  },
+  {
+    title: "Choose the question word",
+    skill: "Vocabulary",
+    kind: "choice",
+    instructions: "Choose the correct question word.",
+    questions: [
+      say("___ is your birthday? — In May.", ["When", "Where", "Who", "Which"]),
+      say("___ is that? — £3.45.", ["How much", "How many", "How old", "What"]),
+      say("___ languages do you speak? — Two.", ["How many", "How much", "Which", "What kind of"]),
+      say("___ is your teacher? — Mr Brown.", ["Who", "What", "Where", "Why"]),
+      say("___ do you prefer, tea or coffee? — Coffee.", ["Which", "Who", "Why", "How"]),
+      say("___ are you late? — Because the traffic is terrible.", ["Why", "When", "How", "What"]),
+      say("___ is your sister? — She's 35.", ["How old", "How many", "How much", "When"]),
+      say("___ sports do you play? — Football and tennis.", ["What", "Who", "Where", "How old"]),
+    ],
+  },
+  {
+    title: "Word order in questions",
+    skill: "Word order",
+    kind: "order",
+    instructions: "Tap the words in the correct order to make a question.",
+    questions: sentences([
+      "How old is Barry?",
+      "What's his name?",
+      "Do you like it?",
+      "How do you feel about cats?",
+      "Where does your sister work?",
+      "What kind of music do you like?",
+    ]),
+  },
+  {
+    title: "Find the mistake",
+    skill: "Grammar",
+    kind: "mistake",
+    instructions: "Each question has one wrong word. Tap it.",
+    questions: [
+      mistake("Where you *live?", "Present simple questions need do: Where do you live?"),
+      mistake("What *does you do?", "you → do: What do you do?"),
+      mistake("How old *Barry is?", "With be: question word + be + subject: How old is Barry?"),
+      mistake("Where does she *works?", "After does use the base form: work."),
+      mistake("How *much brothers do you have?", "brothers — you can count them → How many."),
+      mistake("What kind *music do you like?", "What kind of music…?"),
+      mistake("Who *are your favourite actor?", "actor is singular → Who's (Who is) your favourite actor?"),
+    ],
+  },
+  {
+    title: "Write the question",
+    skill: "Grammar",
+    kind: "type",
+    instructions: "Write the missing words.",
+    questions: written([
+      ["___ do you live? — In Tashkent.", "Where"],
+      ["What ___ your brother do? — He's a vet.", "does"],
+      ["___ is your dog? — She's three.", "How old"],
+      ["What ___ of films do you like? — Comedies.", "kind"],
+      ["___ do you like him? — Because he's very funny.", "Why"],
+      ["Where ___ your parents live? — In Samarkand.", "do"],
+    ]),
+  },
+  {
+    title: "Video: Rob and Jenny meet",
+    skill: "Listening",
+    kind: "audiotext",
+    instructions: "Watch the video. Rob meets Jenny at her hotel. Answer the questions.",
+    questions: [
+      hearing(yt("TaUrH4N0aGg"))("What does Jennifer say to Rob?", ["Call me Jenny.", "Call me Jennifer.", "Call me tomorrow.", "Call me Jen."]),
+      hearing(yt("TaUrH4N0aGg"))("What time is it?", ["9:15", "9:00", "9:30", "8:15"]),
+      hearing(yt("TaUrH4N0aGg"))("Why is Rob late?", ["The traffic is terrible.", "He gets up late.", "He has a meeting.", "His car is old."]),
+      hearing(yt("TaUrH4N0aGg"))("What does Jenny want?", ["A good cup of coffee — real coffee", "Hotel coffee", "A cup of tea", "Breakfast at the hotel"]),
+      hearing(yt("TaUrH4N0aGg"))("What time is Jenny's meeting with Daniel?", ["At 9:30", "At 9:15", "At 10:00", "At 12:00"]),
+    ],
+  },
+  {
+    title: "Video: buying a coffee",
+    skill: "Listening",
+    kind: "audiotext",
+    instructions: "Watch Rob and Jenny in a coffee shop. Answer the questions.",
+    questions: [
+      hearing(yt("VUaTN0G9qGU"))("What does Jenny have?", ["A double espresso", "A single espresso", "A large latte", "A regular latte"]),
+      hearing(yt("VUaTN0G9qGU"))("What does Rob have?", ["A large latte", "A regular latte", "A double espresso", "A cappuccino"]),
+      hearing(yt("VUaTN0G9qGU"))("Do they have the coffee in the shop?", ["No, they take it away.", "Yes, they have it there.", "Rob takes it away, Jenny has it there.", "We don't know."]),
+      hearing(yt("VUaTN0G9qGU"))("What do they have to eat?", ["A brownie and a croissant", "Two brownies", "Two croissants", "A sandwich and a brownie"]),
+      hearing(yt("VUaTN0G9qGU"))("How much is it?", ["£12.45", "£2.45", "£12.55", "£20.45"]),
+      hearing(yt("VUaTN0G9qGU"))("What does the barista say at the end?", ["Thank you. And your change.", "Have a nice day.", "Anything else?", "Single or double?"]),
+    ],
+  },
+  {
+    title: "Video: first day in the office",
+    skill: "Listening",
+    kind: "audiotext",
+    instructions: "Watch Jenny's first day at the London office. Answer the questions.",
+    questions: [
+      hearing(yt("QhoII_UnrJI"))("What's Karen's job?", ["She's the administrator.", "She's the editor.", "She's a receptionist.", "She's a journalist."]),
+      hearing(yt("QhoII_UnrJI"))("Is it Jenny's first time in the UK?", ["Yes, it is.", "No, it isn't.", "It's her second time.", "She doesn't say."]),
+      hearing(yt("QhoII_UnrJI"))("Where in Europe does Jenny have family?", ["In Poland", "In Hungary", "In Germany", "In the UK"]),
+      hearing(yt("QhoII_UnrJI"))("Where does Jenny live in New York?", ["In Manhattan", "In Brooklyn", "In Queens", "Near the airport"]),
+      hearing(yt("QhoII_UnrJI"))("Who lives in Brooklyn?", ["Karen's sister", "Jenny's sister", "Daniel's brother", "Rob's parents"]),
+      hearing(yt("QhoII_UnrJI"))("What does Daniel offer Jenny?", ["Something to drink: tea, coffee or water", "A sandwich", "A brownie", "A new phone"]),
+      hearing(yt("QhoII_UnrJI"))("What time is Daniel's next meeting?", ["At twelve o'clock", "At half past nine", "At ten o'clock", "At quarter past twelve"]),
+    ],
+  },
+  {
+    title: "In a coffee shop",
+    skill: "Speaking",
+    kind: "match",
+    instructions: "Match what the barista says to what you say.",
+    questions: pairs([
+      ["Can I help you?|An espresso, please.", "Single or double?|Double.", "Regular or large?|Large.", "To have here or take away?|To take away."],
+      ["Anything else?|No, thanks.", "That's £12.45, please.|Sorry, how much?", "And your change.|Thanks.", "Is this your first time in the UK?|Yes, it is."],
+    ]),
+  },
+  {
+    title: "What's the time?",
+    skill: "Vocabulary",
+    kind: "choice",
+    instructions: "Choose the correct time.",
+    questions: [
+      say("9.00", ["It's nine o'clock.", "It's half past nine.", "It's quarter to nine.", "It's nine past."]),
+      say("9.30", ["It's half past nine.", "It's half past ten.", "It's quarter past nine.", "It's half to nine."]),
+      say("9.15", ["It's quarter past nine.", "It's quarter to nine.", "It's fifteen to nine.", "It's half past nine."]),
+      say("9.45", ["It's quarter to ten.", "It's quarter past ten.", "It's quarter to nine.", "It's half past nine."]),
+      say("12.00", ["It's twelve o'clock.", "It's half past twelve.", "It's twelve past.", "It's quarter to twelve."]),
+      say("7.30", ["It's half past seven.", "It's half past six.", "It's quarter past seven.", "It's seven thirty past."]),
+    ],
+  },
+  {
+    title: "Say it",
+    skill: "Pronunciation",
+    kind: "speak",
+    instructions: "Listen, then tap the microphone and say it yourself. Copy the rhythm.",
+    questions: phrases([
+      "Where do you work?",
+      "What phone do you have?",
+      "What kind of music do you like?",
+      "Who's your favourite actor?",
+      "Really? How interesting!",
+      "Can I have a latte, please?",
+      "To take away, please.",
+    ]),
+  },
+];
