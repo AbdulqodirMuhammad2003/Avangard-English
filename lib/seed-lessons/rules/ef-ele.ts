@@ -42,4 +42,41 @@ export const EF_ELE_RULES: Record<string, LessonRule> = {
       q("Sally and Ben ___ partners.", ["are", "is", "am", "be"]),
     ]
   ),
+  "EF-ELE-02": rule(
+    "to be: inkor (-) va so'roq (?)",
+    `## Inkor gap (-)
+• **to be** dan keyin **not** qo'yiladi: I'm **not** Italian.
+• I **am not** → I'**m not** · he / she / it **is not** → **isn't** · you / we / they **are not** → **aren't**
+• Ikkinchi qisqa shakl ham bor: You'**re not** Italian. · She'**s not** Spanish.
+• «amn't» shakli **yo'q**: I'm not tired.
+→ She **isn't** from London. · They **aren't** Spanish.
+
+## So'roq gap (?)
+• **am / is / are** egadan (**I, you, he …**) **oldinga** chiqadi:
+→ You are Brazilian. → **Are you** Brazilian?
+→ **Is she** Russian? · **Am I** on TV?
+• So'roq so'zi bilan: **Where are you** from? (Where you are from? — xato)
+
+## Qisqa javoblar
+• Yes, I **am**. / No, I'**m not**.
+• Yes, he / she / it **is**. / No, he / she / it **isn't**.
+• Yes, we / you / they **are**. / No, we / you / they **aren't**.
+• «Ha» javobida qisqartma ishlatilmaydi: Yes, I **am**. (Yes, I'm — xato)
+
+## Mamlakat va millat
+• Mamlakat, millat va tillar **bosh harf** bilan: Spain → **Spanish**, Japan → **Japanese**.
+• **from** + mamlakat: I'm **from Japan**. · millat: I'm **Japanese**.`,
+    [
+      q("I ___ Italian. I'm Spanish.", ["'m not", "amn't", "isn't", "aren't"]),
+      q("She ___ from London.", ["isn't", "aren't", "not", "amn't"]),
+      q("They ___ German. They're Swiss.", ["aren't", "isn't", "not", "'m not"]),
+      q("___ you from Brazil?", ["Are", "Is", "Am", "Do"]),
+      q("___ he Polish?", ["Is", "Are", "Am", "Does"]),
+      q("Where ___ you from?", ["are", "is", "am", "do"]),
+      q("Are you Turkish? — Yes, ___.", ["I am", "I'm", "I'm not", "I is"]),
+      q("Is it near Sydney? — No, ___.", ["it isn't", "it's not near", "it aren't", "isn't"]),
+      q("Which question is correct?", ["Are they from Japan?", "They are from Japan?", "Is they from Japan?", "Are from Japan they?"]),
+      q("Kenji is from Japan. He's ___.", ["Japanese", "Japan", "Japanish", "japanese"]),
+    ]
+  ),
 };
