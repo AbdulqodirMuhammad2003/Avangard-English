@@ -615,4 +615,36 @@ Kimgadir **nima qilish / qilmaslik** kerakligini aytamiz.
       q("Which is correct?", ["They aren't happy.", "They don't happy.", "They doesn't happy.", "They not happy."]),
     ]
   ),
+  "EF-ELE-19": rule(
+    "Past Simple: was / were",
+    `**be** fe'lining o'tgan zamoni — **was / were** (o'zbekcha **edi**, **bo'lgan**).
+
+## Shakllari
+• (+) I / he / she / it **was** · you / we / they **were**
+• (−) He **wasn't** married. · They **weren't** very happy.
+• (?) **Was** it expensive? — Yes, it **was**. / No, it **wasn't**.
+• **Were** they at the concert? — Yes, they **were**. / No, they **weren't**.
+• **Where were** you born? · **Who was** he? — He was a famous painter.
+
+## Esda tuting
+• **I was born** in 1990. (Tug'ilgan — doim o'tgan zamon; I born — xato)
+• **did** ishlatilmaydi: Was it expensive? (Did it expensive — xato)
+• Vaqt so'zlari: **yesterday**, **last night**, **two years ago**, **in 1853**, **when I was a child**
+
+## Kasb so'zlari
+• fe'l + **-er / -or**: write → writer, paint → painter, act → act**or**, invent → invent**or**
+• ot + **-ist / -ian**: art → art**ist**, science → scient**ist**, music → music**ian**, politics → politic**ian**`,
+    [
+      q("He ___ born in 1853.", ["was", "were", "is", "did"]),
+      q("Where ___ you yesterday?", ["were", "was", "did", "are"]),
+      q("They ___ at home last night.", ["weren't", "wasn't", "didn't", "not were"]),
+      q("___ it expensive?", ["Was", "Were", "Did", "Does"]),
+      q("Were you tired? — Yes, I ___.", ["was", "were", "did", "am"]),
+      q("Which is correct?", ["I was born in 1999.", "I born in 1999.", "I am born in 1999.", "I were born in 1999."]),
+      q("A person who writes novels is a ___.", ["novelist", "noveler", "novelian", "novelor"]),
+      q("A person who works in politics is a ___.", ["politician", "politicist", "politicer", "politicor"]),
+      q("invent → ___", ["inventor", "inventer", "inventist", "inventian"]),
+      q("She ___ a big fan of jazz when she was a teenager.", ["was", "were", "is", "did"]),
+    ]
+  ),
 };
