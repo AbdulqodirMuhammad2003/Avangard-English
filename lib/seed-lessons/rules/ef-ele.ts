@@ -784,4 +784,35 @@ Kimgadir **nima qilish / qilmaslik** kerakligini aytamiz.
       q("Which is correct?", ["There's a lamp next to the bed.", "There are a lamp next to the bed.", "It's a lamp next to the bed there.", "There is lamps next to the bed."]),
     ]
   ),
+  "EF-ELE-24": rule(
+    "there was / there were; predloglar",
+    `**there is / there are** ning o'tgan zamoni — **there was / there were** (o'zbekcha **...da ... bor edi**).
+
+## Shakllari
+• Birlik: **There was** a strange noise. · **There wasn't** a TV. · **Was there** a TV? — Yes, there **was**. / No, there **wasn't**.
+• Ko'plik: **There were** two beds. · **There weren't any** ghosts. · **Were there any** ghosts? — No, there **weren't**.
+• **did** ishlatilmaydi: Did there a noise? — xato → **Was there** a noise?
+
+## Joy predloglari (qayerda?)
+• **in** (ichida), **on** (ustida), **under** (ostida), **above / below** (tepasida / pastida)
+• **in front of** (oldida), **behind** (orqasida), **next to** (yonida), **near** (yaqinida)
+• **between** A and B (orasida), **opposite** (qarshisida — of qo'shilmaydi)
+
+## Harakat predloglari (qayerga?)
+• **up / down** the stairs · **into / out of** the room
+• **across** the bridge · **along** the river · **through** the door
+• **over** the wall · **round** the castle · **past** the church · **towards** him`,
+    [
+      q("There ___ a strange noise last night.", ["was", "were", "is", "did"]),
+      q("There ___ any people in the street.", ["weren't", "wasn't", "didn't", "aren't"]),
+      q("___ a TV in the room?", ["Was there", "Were there", "Did there", "Is it"]),
+      q("___ any ghosts? — No, there weren't.", ["Were there", "Was there", "Did there", "Are there"]),
+      q("The hotel is ___ two parks.", ["between", "opposite", "across", "through"]),
+      q("The bank is ___ the station.", ["opposite", "opposite of", "between", "across of"]),
+      q("The ghost walked ___ the door.", ["through", "across", "along", "over"]),
+      q("We walked ___ the bridge to the other side.", ["across", "through", "into", "under"]),
+      q("He jumped ___ the window.", ["out of", "out", "off of", "from of"]),
+      q("Which is correct?", ["Were there any guests?", "Was there any guests?", "Did there any guests?", "Were there a guests?"]),
+    ]
+  ),
 };
