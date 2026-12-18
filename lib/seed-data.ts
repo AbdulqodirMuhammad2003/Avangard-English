@@ -304,6 +304,7 @@ export const UNITS: UnitSeed[] = [
   { code: "EF-ELE-12", level: "EF-ELE", title: "12-dars", subtitle: "Blue Zones — months, always / usually / never, How often", color: "blue", icon: "chart", locked: 1, date: "", clip: null },
   { code: "EF-ELE-13", level: "EF-ELE", title: "13-dars", subtitle: "Vote for me! — verb phrases, can / can't", color: "orange", icon: "headphones", locked: 1, date: "", clip: null },
   { code: "EF-ELE-14", level: "EF-ELE", title: "14-dars", subtitle: "A quiet life? — noise, present continuous", color: "purple", icon: "chat", locked: 1, date: "", clip: null },
+  { code: "EF-ELE-15", level: "EF-ELE", title: "15-dars", subtitle: "A city for all seasons — weather, present simple or continuous; buying clothes", color: "green", icon: "book", locked: 1, date: "", clip: { url: "https://www.youtube.com/watch?v=YpeS4a9hYco", title: "Practical English 3: buying a shirt", kind: "film", start: null, end: null } },
 ];
 
 export async function seedDatabase() {

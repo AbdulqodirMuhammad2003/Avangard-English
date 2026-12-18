@@ -483,4 +483,40 @@ Kimgadir **nima qilish / qilmaslik** kerakligini aytamiz.
       q("I ___ to study, but it's impossible!", ["'m trying", "try", "trying", "'m try"]),
     ]
   ),
+  "EF-ELE-15": rule(
+    "Present Simple yoki Present Continuous?",
+    `Ikki zamonni farqlang: **odatiy ish** yoki **hozir bo'layotgan ish**.
+
+## Present Simple — odatda, doim, har kuni
+• It **never snows** here in Valencia.
+• **Does** it often **rain** there in March?
+• I usually **wear** jeans. · What **do** you **do**? — I'm a teacher. (kasb)
+• Signal so'zlar: **always, usually, often, sometimes, never, every day**
+
+## Present Continuous — hozir, ayni paytda
+• Look! It**'s snowing**!
+• I**'m walking** home, and the sun**'s shining**.
+• Today I**'m wearing** a suit. · What **are** you **doing**? — I'm reading. (hozir)
+• Signal so'zlar: **now, right now, at the moment, today, Look!, Listen!**
+
+## Ob-havo
+• **What's the weather like?** — It's **sunny / cloudy / windy / foggy / hot / cold**.
+• Hozir: It**'s raining**. It**'s snowing**. · Odatda: It **rains** a lot. It hardly ever **snows**.
+
+## Do'konda
+• Can I help you? — Yes, what **size** is this shirt? · Can I **try it on**? · **How much** is it?
+• **this / these** (yaqindagi), **that / those** (uzoqdagi): this shirt, these shoes, that jacket, those jeans.`,
+    [
+      q("Look! It ___.", ["'s raining", "rains", "raining", "rain"]),
+      q("It ___ in Tashkent in July.", ["never snows", "isn't snowing never", "is never snowing", "never snowing"]),
+      q("___ it often rain in London?", ["Does", "Is", "Do", "Are"]),
+      q("What ___? — I'm an engineer.", ["do you do", "are you doing", "you do", "do you doing"]),
+      q("What ___? — I'm cooking dinner.", ["are you doing", "do you do", "you are doing", "are you do"]),
+      q("I usually wear jeans, but today I ___ a suit.", ["'m wearing", "wear", "wears", "wearing"]),
+      q("What's the weather ___ today?", ["like", "as", "how", "is"]),
+      q("Can I ___ this shirt on?", ["try", "put", "take", "wear"]),
+      q("___ shoes over there are nice.", ["Those", "These", "This", "That"]),
+      q("The season after summer is ___.", ["autumn", "spring", "winter", "May"]),
+    ]
+  ),
 };
