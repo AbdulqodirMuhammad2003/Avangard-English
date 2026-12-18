@@ -417,4 +417,38 @@ Kimgadir **nima qilish / qilmaslik** kerakligini aytamiz.
       q("The month after July is ___.", ["August", "June", "September", "April"]),
     ]
   ),
+  "EF-ELE-13": rule(
+    "can / can't",
+    `**can** — «qila olmoq». U hamma shaxslar uchun bir xil va undan keyin fe'l **to siz** keladi.
+
+## Shakllari
+• (+) I / you / he / she / we / they **can** swim. (she **cans** — xato)
+• (−) He **can't** (= cannot) cook.
+• (?) **Can** you dance? — Yes, I **can**. / No, I **can't**.
+• Fe'l **to siz** va **-s siz**: She can **play** the piano. (can to play / can plays — xato)
+• So'roq gapda **do** kerak emas: **Can you** drive? (Do you can drive — xato)
+
+## Ma'nolari
+• **Qobiliyat**: I can play the guitar. · You can't sing! (qila olmaysan)
+• **Imkoniyat**: She can wait there. · I can't come to the meeting.
+• **Ruxsat**: You **can't** park here. · **Can** I sit here?
+• **Iltimos**: **Can** you come with me, please?
+
+## Talaffuz
+• **can** gap ichida qisqa va urg'usiz /kən/: I can **swim**.
+• **can't** doim urg'uli /kɑːnt/: I **can't** swim.
+• How well? — **very well** / **quite well** / **not very well**.`,
+    [
+      q("She ___ play the piano.", ["can", "cans", "can to", "is can"]),
+      q("___ you speak Spanish?", ["Can", "Do can", "Are", "Does"]),
+      q("I can't ___ a parking space.", ["find", "to find", "finding", "finds"]),
+      q("Can he cook? — No, he ___.", ["can't", "doesn't", "isn't", "can"]),
+      q("You ___ park here. It's not allowed.", ["can't", "can", "don't", "aren't"]),
+      q("Which is correct?", ["Can you help me, please?", "Do you can help me, please?", "You can help me, please?", "Can you to help me, please?"]),
+      q("Can you swim? — Yes, I ___.", ["can", "swim", "do", "am"]),
+      q("'You can't come in if you don't have ID.' means:", ["It isn't OK.", "You don't know how.", "Please do it.", "It's possible."]),
+      q("How well can you dance? — ___", ["Quite well.", "Quite good.", "Yes, I can.", "Very much."]),
+      q("Where ___?", ["can I sit", "I can sit", "can sit I", "do I can sit"]),
+    ]
+  ),
 };
