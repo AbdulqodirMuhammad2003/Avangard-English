@@ -310,6 +310,7 @@ export const UNITS: UnitSeed[] = [
   { code: "EF-ELE-18", level: "EF-ELE", title: "18-dars", subtitle: "Making music — instruments and musicians, be or do?", color: "purple", icon: "music", locked: 1, date: "", clip: null },
   { code: "EF-ELE-19", level: "EF-ELE", title: "19-dars", subtitle: "Selfies — jobs (writer, artist), was / were", color: "yellow", icon: "camera", locked: 1, date: "", clip: null },
   { code: "EF-ELE-20", level: "EF-ELE", title: "20-dars", subtitle: "Wrong name, wrong place — past time expressions, past simple regular verbs", color: "orange", icon: "plane", locked: 1, date: "", clip: null },
+  { code: "EF-ELE-21", level: "EF-ELE", title: "21-dars", subtitle: "Happy New Year? — irregular verbs, go / have / get; asking the way", color: "yellow", icon: "book", locked: 1, date: "", clip: { url: "https://www.youtube.com/watch?v=7EYOpQrIQVQ", title: "Practical English 4: asking the way", kind: "film", start: null, end: null } },
 ];
 
 export async function seedDatabase() {

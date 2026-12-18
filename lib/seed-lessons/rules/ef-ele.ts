@@ -683,4 +683,37 @@ Kimgadir **nima qilish / qilmaslik** kerakligini aytamiz.
       q("Which is correct?", ["Did you watch TV last night?", "Did you watched TV last night?", "Do you watched TV last night?", "Were you watch TV last night?"]),
     ]
   ),
+  "EF-ELE-21": rule(
+    "Past Simple: noto'g'ri fe'llar; yo'l so'rash",
+    `Ko'p fe'llar o'tgan zamonda **-ed** olmaydi — ularning shaklini yodlash kerak.
+
+## Eng kerakli noto'g'ri fe'llar
+• go → **went** · have → **had** · get → **got** · buy → **bought**
+• come → **came** · drink → **drank** · find → **found** · know → **knew**
+• say → **said** · take → **took** · think → **thought** · wear → **wore**
+• can → **could** · feel → **felt** · put → **put**
+
+## Inkor va so'roq — to'g'ri fe'llar kabi
+• (−) I **didn't go** out. (didn't went — xato)
+• (?) **Did** you **have** a good time? — Yes, I **did**. / No, I **didn't**.
+• What **did** you **do** at midnight? — We **went** to a party.
+• **was / were** bilan **did** ishlatilmaydi: Where **were** you? How **was** the weather?
+
+## Yo'l so'rash va ko'rsatish
+• **Excuse me**, is the museum near here? · Sorry, **can you say that again**, please?
+• **Go straight on**. · **Turn left / right** at the traffic lights. · **Go past** the church.
+• It's **on the corner** / **opposite** the bank / **at the end of the street**. **You can't miss it.**`,
+    [
+      q("We ___ to a party last night.", ["went", "goed", "go", "gone"]),
+      q("She ___ a beautiful dress.", ["wore", "weared", "wear", "worn"]),
+      q("Did you ___ a good time?", ["have", "had", "has", "having"]),
+      q("I didn't ___ my phone.", ["find", "found", "finded", "finds"]),
+      q("buy → ___", ["bought", "buyed", "brought", "boughted"]),
+      q("think → ___", ["thought", "thinked", "taught", "thoughted"]),
+      q("What ___ you do at midnight?", ["did", "were", "do", "was"]),
+      q("Where ___ you at midnight?", ["were", "did", "was", "do"]),
+      q("___ left at the traffic lights.", ["Turn", "Go", "Take", "Walk"]),
+      q("The bank is ___ the station — on the other side of the street.", ["opposite", "on the corner", "straight on", "past"]),
+    ]
+  ),
 };
