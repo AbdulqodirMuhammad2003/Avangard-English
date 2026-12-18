@@ -249,4 +249,40 @@ Kimgadir **nima qilish / qilmaslik** kerakligini aytamiz.
       q("They ___ work on Sunday.", ["don't", "doesn't", "aren't", "not"]),
     ]
   ),
+  "EF-ELE-08": rule(
+    "Present Simple: so'roq gap (?) va qisqa javoblar",
+    `Present Simple da so'roq gap **do / does** yordamchi fe'li bilan tuziladi.
+
+## So'roq gap
+• **Do** + I / you / we / they + fe'l: **Do** you **work** at night?
+• **Does** + he / she / it + fe'l: **Does** he **have** free weekends?
+• **does** dan keyin fe'lga **-s qo'shilmaydi**: Does she **work**…? (Does she works — xato)
+
+## So'roq so'zi bilan
+• So'roq so'zi + do / does + ega + fe'l:
+→ **What do** you **do**? — I'm a nurse.
+→ **What does** your husband **do**? — He's a police officer.
+→ **Where does** she **work**? — In a hotel.
+
+## Qisqa javoblar
+• Do you like your job? — **Yes, I do.** / **No, I don't.**
+• Does he work at the weekend? — **Yes, he does.** / **No, he doesn't.**
+• Qisqa javobda asosiy fe'l takrorlanmaydi: Yes, I do. (Yes, I like — xato)
+
+## Kasblar: a / an
+• Kasb oldidan **a / an** albatta qo'yiladi: She's **a** nurse. He's **an** engineer.
+• Unli tovush bilan boshlansa **an**: an actor, an accountant, an architect.`,
+    [
+      q("___ you work at night?", ["Do", "Does", "Are", "Is"]),
+      q("___ your sister work in a hotel?", ["Does", "Do", "Is", "Has"]),
+      q("What ___ your father do?", ["does", "do", "is", "are"]),
+      q("Does he ___ a uniform?", ["wear", "wears", "wearing", "to wear"]),
+      q("Do you like your job? — Yes, I ___.", ["do", "like", "am", "does"]),
+      q("Does she earn a lot? — No, she ___.", ["doesn't", "don't", "isn't", "not"]),
+      q("Which is correct?", ["Where do they live?", "Where they live?", "Where does they live?", "Where do they lives?"]),
+      q("She's ___ engineer.", ["an", "a", "—", "the"]),
+      q("What do you do? — ___", ["I'm a teacher.", "I do teacher.", "I'm teacher.", "Yes, I do."]),
+      q("___ Carl and Jess have time together?", ["Do", "Does", "Are", "Is"]),
+    ]
+  ),
 };
