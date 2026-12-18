@@ -214,4 +214,39 @@ Kimgadir **nima qilish / qilmaslik** kerakligini aytamiz.
       q("What's the ___? — I'm tired.", ["matter", "problem is", "wrong", "feel"]),
     ]
   ),
+  "EF-ELE-07": rule(
+    "Present Simple: darak (+) va inkor (-)",
+    `**Present Simple** — odatlar, doimiy holatlar va faktlar uchun: I **live** in a flat. · It **rains** a lot in Britain.
+
+## Darak gap (+)
+• I / you / we / they + **fe'l**: I **work**. · They **live** in London.
+• **he / she / it** + fe'l**-s**: She **works**. · It **rains**. · My boyfriend **cooks**.
+
+## -s qo'shish imlosi
+• Ko'pchilik fe'llarga **-s**: like → like**s**, play → play**s**
+• **ch, sh, s, x** va **go, do** → **-es**: watch → watch**es**, finish → finish**es**, go → go**es**, do → do**es**
+• Undosh + **y** → **-ies**: study → stud**ies** (lekin play → plays)
+• **have** → **has**: He **has** a cat.
+
+## Inkor gap (-)
+• I / you / we / they + **don't** (do not) + fe'l: I **don't have** a car.
+• he / she / it + **doesn't** (does not) + fe'l: It **doesn't rain** every day.
+• **doesn't** dan keyin fe'lga -s **qo'shilmaydi**: She doesn't **like** (likes — xato).
+
+## Diqqat!
+• Present Simple da **be** ishlatilmaydi: We **live** here. (We are live — xato)
+• Talaffuz: -s /s/ (speaks), /z/ (rains), /ɪz/ (watches, closes) — ko'plik otlar kabi.`,
+    [
+      q("She ___ in a flat.", ["lives", "live", "is live", "living"]),
+      q("My brother ___ history.", ["studies", "studys", "study", "is study"]),
+      q("He ___ a cat.", ["has", "have", "haves", "is have"]),
+      q("It ___ every day.", ["doesn't rain", "don't rain", "doesn't rains", "not rains"]),
+      q("I ___ glasses.", ["don't wear", "doesn't wear", "not wear", "don't wears"]),
+      q("She ___ TV in the evening.", ["watches", "watchs", "watch", "is watch"]),
+      q("We ___ in Tashkent.", ["live", "lives", "are live", "is live"]),
+      q("Which is correct?", ["He doesn't like animals.", "He doesn't likes animals.", "He don't like animals.", "He not like animals."]),
+      q("My mother ___ exercise every day.", ["does", "do", "dos", "doing"]),
+      q("They ___ work on Sunday.", ["don't", "doesn't", "aren't", "not"]),
+    ]
+  ),
 };

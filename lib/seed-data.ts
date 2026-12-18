@@ -296,6 +296,7 @@ export const UNITS: UnitSeed[] = [
   { code: "EF-ELE-04", level: "EF-ELE", title: "4-dars", subtitle: "Are you tidy or untidy? Things, plurals, in / on / under", color: "green", icon: "headphones", locked: 1, date: "", clip: null },
   { code: "EF-ELE-05", level: "EF-ELE", title: "5-dars", subtitle: "Made in America: colours, adjectives, very / really / quite", color: "blue", icon: "book", locked: 1, date: "", clip: null },
   { code: "EF-ELE-06", level: "EF-ELE", title: "6-dars", subtitle: "Slow down! Feelings, imperatives, let's", color: "orange", icon: "chat", locked: 1, date: "", clip: null },
+  { code: "EF-ELE-07", level: "EF-ELE", title: "7-dars", subtitle: "Britain: the good and the bad — present simple (+) and (-)", color: "purple", icon: "headphones", locked: 1, date: "", clip: null },
 ];
 
 export async function seedDatabase() {
