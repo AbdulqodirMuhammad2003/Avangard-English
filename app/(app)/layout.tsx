@@ -1,6 +1,7 @@
 import { redirect } from "next/navigation";
 import { getSession } from "@/lib/auth";
-import { getAllUnitsDetailed, getUserStats } from "@/lib/data";
+import { getAllUnitsDetailed, getCourses, getCurricula, getUserStats } from "@/lib/data";
+import { CourseSwitch } from "@/components/CourseSwitch";
 import { currentUnitOf } from "@/lib/progress";
 import { AnimatedWordmark, ContinueButton } from "@/components/HeaderBrand";
 import { getCertificates } from "@/lib/exam";
@@ -22,10 +23,12 @@ export default async function AppLayout({ children }: { children: React.ReactNod
   const session = await getSession();
   if (!session) redirect("/login");
 
-  const [user, certificates, units] = await Promise.all([
+  const [user, certificates, units, courses, [activeCourse]] = await Promise.all([
     getUserStats(session.userId),
     getCertificates(session.userId),
     getAllUnitsDetailed(session.userId),
+    getCourses(session.userId),
+    getCurricula(session.userId),
   ]);
   if (!user) redirect("/login");
   const lang = langForLevel(user.level);
@@ -87,6 +90,7 @@ export default async function AppLayout({ children }: { children: React.ReactNod
         </header>
         <main className="min-w-0 flex-1 overflow-x-hidden px-4 pb-28 pt-5 sm:px-6 lg:px-8 lg:pb-8 lg:pt-6">
           <InstallAppBanner />
+          {user.role === "teacher" && <CourseSwitch courses={courses} active={activeCourse} />}
           {children}
         </main>
       </div>

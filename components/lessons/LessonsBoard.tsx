@@ -192,6 +192,13 @@ export function LessonsBoard({
     () => linkedUnit?.level_code ?? currentLevel?.code ?? "A1"
   );
   const shownLevel = openLevels.find((l) => l.code === selectedLevel) ?? currentLevel;
+  // Daraja yorliqlari telefonda sig'masa: tanlanganini qatorning o'rtasiga suramiz (sahifa surilmaydi).
+  const levelTabsRef = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    const box = levelTabsRef.current;
+    const tab = box?.querySelector<HTMLElement>('[aria-selected="true"]');
+    if (box && tab) box.scrollLeft = tab.offsetLeft - box.offsetLeft - (box.clientWidth - tab.offsetWidth) / 2;
+  }, [shownLevel?.code]);
 
   const [openUnitId, setOpenUnitId] = useState<number | null>(linkedUnit?.id ?? null);
   const [view, setView] = useState<View>("main");
@@ -416,7 +423,8 @@ export function LessonsBoard({
     <div className="relative">
       {/* Darajalar yorliqlari (bittadan ko'p ochiq daraja bo'lsa) */}
       {openLevels.length > 1 && (
-        <div role="tablist" aria-label={t("Darajalar", "Levels")} className="mb-4 inline-flex rounded-full bg-ink-100 p-1 dark:bg-white/5">
+        // Telefonda sig'masa — yonga suriladi (tanlangani ko'rinadigan joyga suriladi).
+        <div role="tablist" aria-label={t("Darajalar", "Levels")} ref={levelTabsRef} className="no-scrollbar mb-4 flex w-fit max-w-full snap-x overflow-x-auto rounded-full bg-ink-100 p-1 dark:bg-white/5">
           {openLevels.map((level) => {
             const selected = level.code === shownLevel?.code;
             return (
@@ -425,7 +433,7 @@ export function LessonsBoard({
                 role="tab"
                 aria-selected={selected}
                 onClick={() => setSelectedLevel(level.code)}
-                className={`rounded-full px-4 py-1.5 text-sm font-bold transition-colors ${
+                className={`shrink-0 snap-start whitespace-nowrap rounded-full px-4 py-1.5 text-sm font-bold transition-colors ${
                   selected
                     ? "bg-white text-ink-950 shadow-sm dark:bg-white/15 dark:text-ink-50"
                     : "text-ink-600 hover:text-ink-900 dark:text-ink-300 dark:hover:text-ink-50"

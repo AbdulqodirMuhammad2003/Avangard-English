@@ -149,6 +149,16 @@ export const COURSE_SETS: Record<CourseSet, { title: string; courses: Curriculum
 export const asCourseSet = (value: string | null | undefined): CourseSet =>
   value && value in COURSE_SETS ? (value as CourseSet) : DEFAULT_CURRICULUM;
 
+/** Ikkala kursli o'qituvchi hozir qaysi kursni ko'rayotgani (cookie,
+ *  components/CourseSwitch.tsx). Darslar, Baholar, Reyting va o'qituvchi
+ *  paneli faqat shu kurs bo'yicha ko'rsatiladi. */
+export const COURSE_COOKIE = "avangard_course";
+
+/** Kurslar to'plamidan hozir ko'rsatiladigani: cookie'dagi kurs to'plamda
+ *  bo'lsa — o'sha, aks holda birinchisi. */
+export const pickCourse = (courses: Curriculum[], chosen: string | null | undefined): Curriculum =>
+  courses.find((c) => c === chosen) ?? courses[0] ?? DEFAULT_CURRICULUM;
+
 /** Ikki kursning darajalari bir ro'yxatda bo'lsa (A1 ikkalasida ham bor),
  *  English File darajasiga «EF» qo'shiladi. */
 export const levelLabelAmong = (code: string, codes: string[]): string =>

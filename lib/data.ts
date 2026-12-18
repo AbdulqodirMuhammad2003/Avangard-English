@@ -3,7 +3,8 @@ import { cache } from "react";
 import { sql } from "./db";
 import { LEVEL_DONE_REASON } from "./i18n";
 import type { ExerciseKind } from "./seed-exercises";
-import { asCourseSet, COURSE_SETS, curriculumOfLevel, firstLevelOf, type Curriculum } from "./levels";
+import { cookies } from "next/headers";
+import { asCourseSet, COURSE_COOKIE, COURSE_SETS, curriculumOfLevel, firstLevelOf, pickCourse, type Curriculum } from "./levels";
 
 export type { ExerciseKind };
 
@@ -323,16 +324,26 @@ export async function getWordPool(): Promise<{ id: number; word: string; transla
 
 // ---------- Darajalar (A1, A2, B1, B2) ----------
 
-/** Foydalanuvchining kurslari (darsliklari): o'qituvchiniki — users.curriculum
- *  (bitta yoki ikkalasi), o'quvchiniki — darajasidan (EF-… darajalar —
- *  English File). Har kim faqat o'z kurslarining darajalari va darslarini ko'radi. */
-export const getCurricula = cache(async (userId: number): Promise<Curriculum[]> => {
+/** Foydalanuvchining barcha kurslari (darsliklari): o'qituvchiniki —
+ *  users.curriculum (bitta yoki ikkalasi), o'quvchiniki — darajasidan
+ *  (EF-… darajalar — English File). */
+export const getCourses = cache(async (userId: number): Promise<Curriculum[]> => {
   const [me] = await sql<{ level: string | null; role: string; curriculum: string | null }[]>`
     SELECT level, role, curriculum FROM users WHERE id = ${userId}
   `;
   if (!me) return ["navigate"];
   return me.role === "teacher" ? COURSE_SETS[asCourseSet(me.curriculum)].courses : [curriculumOfLevel(me.level)];
 });
+
+/** Ikkala kursli o'qituvchi tanlagan kurs (cookie) — bittalik ro'yxat. */
+async function activeCourse(courses: Curriculum[]): Promise<Curriculum[]> {
+  if (courses.length < 2) return courses;
+  return [pickCourse(courses, (await cookies()).get(COURSE_COOKIE)?.value)];
+}
+
+/** Hozir ko'rsatiladigan kurs: bitta kursda — o'sha, ikkalasida — tanlangani
+ *  (CourseSwitch). Har kim faqat shu kursning darajalari va darslarini ko'radi. */
+export const getCurricula = cache(async (userId: number): Promise<Curriculum[]> => activeCourse(await getCourses(userId)));
 
 /** Daraja shu kurslardan biriga tegishlimi. */
 const inCurriculum = (cs: Curriculum[]) => (l: { code: string }) => cs.includes(curriculumOfLevel(l.code));
@@ -704,10 +715,10 @@ export async function getLevelBoard(userId: number, requestedLevel?: string, tea
       SELECT id, name, curriculum FROM users WHERE id = ${teacherId} AND role = 'teacher'
     `;
     if (t) viewingTeacher = { id: t.id, name: t.name };
-    if (t) viewedCurricula = COURSE_SETS[asCourseSet(t.curriculum)].courses;
+    if (t) viewedCurricula = await activeCourse(COURSE_SETS[asCourseSet(t.curriculum)].courses);
   }
   const curricula: Curriculum[] =
-    viewedCurricula ?? (isTeacher ? COURSE_SETS[asCourseSet(me?.curriculum)].courses : [curriculumOfLevel(me?.level)]);
+    viewedCurricula ?? (isTeacher ? await activeCourse(COURSE_SETS[asCourseSet(me?.curriculum)].courses) : [curriculumOfLevel(me?.level)]);
   const ownerId = isTeacher ? viewingTeacher?.id ?? userId : me?.teacher_id ?? null;
   // Mazmuni bor darajalar va har birida shu guruhning nechta o'quvchisi borligi.
   const levelRows = await sql<{ code: string; students: number }[]>`

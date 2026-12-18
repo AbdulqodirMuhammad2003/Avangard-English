@@ -16,6 +16,7 @@ import {
   type VocabRoundWithWords,
 } from "@/lib/data";
 import { ANSWER_REVEALS_PER_UNIT } from "@/lib/reveals";
+import { COURSE_COOKIE, CURRICULA } from "@/lib/levels";
 import { finishExam, saveExamAnswers, startExam, type ExamAnswer, type ExamResult } from "@/lib/exam";
 import {
   AUTH_COOKIE,
@@ -345,4 +346,11 @@ export async function loadExerciseQuestions(exerciseId: number): Promise<Exercis
 export async function loadUnitWords(unitId: number): Promise<VocabRoundWithWords[]> {
   const userId = await requireStudy({ unitId });
   return getUnitWords(userId, unitId);
+}
+
+/** Ikkala kursli o'qituvchi: qaysi kursni ko'rishini tanlaydi (CourseSwitch). Cookie o'zgargani
+ *  uchun joriy sahifa server tomonda o'zi qayta chiziladi. */
+export async function setCourseAction(course: string): Promise<void> {
+  if (!(course in CURRICULA)) return;
+  (await cookies()).set(COURSE_COOKIE, course, { path: "/", maxAge: 60 * 60 * 24 * 365, sameSite: "lax" });
 }
