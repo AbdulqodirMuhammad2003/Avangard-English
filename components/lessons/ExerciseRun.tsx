@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import { ArrowCounterclockwise, ArrowRight, BookFill, Checkmark, DeleteLeftFill, EyeFill, InfoCircleFill, LightbulbFill, LocationFill, MicFill, Rosette, Speaker2Fill, StarFill, TortoiseFill, Xmark } from "../ui/IosIcons";
 import type { UnitDetail } from "@/lib/data";
-import { isMediaRef, mediaUrl } from "@/lib/media";
+import { isMediaRef, isYouTubeRef, mediaUrl, toYouTubeEmbedUrl } from "@/lib/media";
 import { MediaAudioPlayer } from "./MediaAudioPlayer";
 import { Blanked, type BlankTone } from "./Blanked";
 import { GapPicker } from "./GapPicker";
@@ -205,7 +205,7 @@ export function ExerciseRun({
   // birinchi savolda o'qiladi, keyin o'quvchi o'zi qayta eshitadi.
   useEffect(() => {
     // Yozib olingan audioni (media:) pleyerning o'zi boshqaradi.
-    if (question?.audio_text && !isMediaRef(question.audio_text) && !(kind === "audiotext" && qIndex > 0))
+    if (question?.audio_text && !isMediaRef(question.audio_text) && !isYouTubeRef(question.audio_text) && !(kind === "audiotext" && qIndex > 0))
       speakEn(question.audio_text);
   }, [question?.audio_text, qIndex, kind]);
 
@@ -664,6 +664,19 @@ export function ExerciseRun({
       {(kind === "audiotext" || kind === "listenmatch" || kind === "listengap") && isMediaRef(question.audio_text) && (
         <MediaAudioPlayer key={question.audio_text} src={mediaUrl(question.audio_text)} autoPlay={qIndex === 0} />
       )}
+      {/* YouTube video ham savol blokidan tashqarida: savollar orasida qayta yuklanmaydi. */}
+      {isYouTubeRef(question.audio_text) && toYouTubeEmbedUrl(question.audio_text, null, null) && (
+        <div className="aspect-video w-full overflow-hidden rounded-2xl bg-black shadow-md">
+          <iframe
+            key={question.audio_text}
+            src={toYouTubeEmbedUrl(question.audio_text, null, null)!}
+            title={t("Mashq videosi", "Exercise video")}
+            className="h-full w-full"
+            allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowFullScreen
+          />
+        </div>
+      )}
 
       <div key={qIndex} className="flex animate-fade-up flex-col gap-4">
         {!pageMode && (
@@ -803,7 +816,7 @@ export function ExerciseRun({
 
         {pageMode && (
           <>
-            {kind === "audiotext" && !isMediaRef(question.audio_text) && (
+            {kind === "audiotext" && !isMediaRef(question.audio_text) && !isYouTubeRef(question.audio_text) && (
               <div className="flex items-center gap-3 rounded-2xl bg-gold-50 px-4 py-3 dark:bg-gold-950/30">
                 <button
                   onClick={() => question.audio_text && speakEn(question.audio_text)}

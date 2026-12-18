@@ -89,6 +89,8 @@ export const EF_ELE_03_ROUNDS: Rounds = [
 ];
 
 const MICAELA = track("1.41");
+/** Practical English 1 videolari (YouTube). */
+const yt = (id: string) => `https://www.youtube.com/watch?v=${id}`;
 
 export const EF_ELE_03_EXERCISES: SeedExercise[] = [
   {
@@ -322,5 +324,49 @@ export const EF_ELE_03_EXERCISES: SeedExercise[] = [
       "Would you like a coffee? Yes, please.",
       "I don't understand.",
     ]),
+  },
+  {
+    title: "Video: Rob and Jenny",
+    skill: "Listening",
+    kind: "audiotext",
+    instructions: "Watch the video. Rob and Jenny talk about their jobs and their cities. Answer the questions.",
+    questions: [
+      hearing(yt("YsH3S6PEQ6Q"))("Where does Rob live?", ["In London", "In New York", "In Budapest", "In Manchester"]),
+      hearing(yt("YsH3S6PEQ6Q"))("What's the name of Rob's magazine?", ["London 24/7", "New York 24/7", "London Life", "City 24/7"]),
+      hearing(yt("YsH3S6PEQ6Q"))("Where is Jenny from?", ["New York", "London", "Poland", "Boston"]),
+      hearing(yt("YsH3S6PEQ6Q"))("What's Jenny's job?", ["She's the new assistant editor of a magazine.", "She's a writer for London 24/7.", "She's a receptionist.", "She's a student."]),
+      hearing(yt("YsH3S6PEQ6Q"))("Why is Jenny in London?", ["She's on a business trip.", "She's on holiday.", "She lives there.", "She's a student there."]),
+      hearing(yt("YsH3S6PEQ6Q"))("Is it Jenny's first time in the UK?", ["Yes, it is.", "No, it isn't.", "We don't know.", "It's her second time."]),
+    ],
+  },
+  {
+    title: "Video: checking in",
+    skill: "Listening",
+    kind: "audiotext",
+    instructions: "Watch Jenny at the hotel. Answer the questions.",
+    questions: [
+      hearing(yt("HX0xSAvoiSc"))("What does Jenny say first?", ["Hello. I have a reservation.", "Hello. I'd like a room.", "Hi. Where's the lift?", "Good evening. I'm on holiday."]),
+      hearing(yt("HX0xSAvoiSc"))("How do you spell her surname?", ["Z-I-E-L-I-N-S-K-I", "Z-E-L-I-N-S-K-I", "S-I-E-L-I-N-S-K-I", "Z-I-E-L-I-N-S-K-Y"]),
+      hearing(yt("HX0xSAvoiSc"))("How many nights is she at the hotel?", ["Five", "Four", "Three", "Six"]),
+      hearing(yt("HX0xSAvoiSc"))("What does the receptionist want to see?", ["Her passport", "Her phone", "Her ticket", "Her credit card"]),
+      hearing(yt("HX0xSAvoiSc"))("What's her room number?", ["306", "316", "360", "206"]),
+      hearing(yt("HX0xSAvoiSc"))("Which floor is the room on?", ["The third floor", "The first floor", "The second floor", "The sixth floor"]),
+      hearing(yt("HX0xSAvoiSc"))("What's 'the lift' in American English?", ["The elevator", "The stairs", "The escalator", "The key"]),
+    ],
+  },
+  {
+    title: "Video: an evening at the hotel",
+    skill: "Listening",
+    kind: "audiotext",
+    instructions: "Watch Jenny in the evening at the hotel. Answer the questions.",
+    questions: [
+      hearing(yt("VwZNOIoRUS0"))("Is Jenny on holiday?", ["No, she's here on business.", "Yes, she is.", "No, she's a student.", "We don't know."]),
+      hearing(yt("VwZNOIoRUS0"))("Where is the man from?", ["Budapest, in Hungary", "New York", "London", "Warsaw, in Poland"]),
+      hearing(yt("VwZNOIoRUS0"))("Who phones Jenny?", ["Rob Walker", "Her mother", "The receptionist", "Daniel"]),
+      hearing(yt("VwZNOIoRUS0"))("How is Rob?", ["Fine, but a little tired", "Very tired and ill", "Very happy", "Bored"]),
+      hearing(yt("VwZNOIoRUS0"))("Where can Rob meet Jenny tomorrow?", ["At the hotel", "At the office", "In a coffee shop", "At the station"]),
+      hearing(yt("VwZNOIoRUS0"))("What time do they meet?", ["At 9:00", "At 10:00", "At 8:00", "At 9:30"]),
+      hearing(yt("VwZNOIoRUS0"))("Does Jenny want another tea?", ["No — it's time for bed.", "Yes, please.", "Yes, a big one.", "No, she wants a coffee."]),
+    ],
   },
 ];

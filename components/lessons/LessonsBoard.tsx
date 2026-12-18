@@ -52,7 +52,7 @@ import { ANSWER_REVEALS_PER_UNIT } from "@/lib/reveals";
 import { VocabRoundFlow } from "./VocabRoundFlow";
 import { ExerciseRun, RULE_PASS_PCT } from "./ExerciseRun";
 import { levelInfo, levelLabel, levelLabelAmong, curriculumOfLevel } from "@/lib/levels";
-import { isMediaRef, LEVEL_BOOKS, mediaUrl } from "@/lib/media";
+import { isMediaRef, LEVEL_BOOKS, mediaUrl, toYouTubeEmbedUrl } from "@/lib/media";
 import { LEVEL_DONE_REASON, localizeLabel, localizeLockReason } from "@/lib/i18n";
 import { useLang, useT } from "../LangProvider";
 
@@ -89,34 +89,6 @@ const CLIP_KIND_LABELS: Record<ClipKind, [string, string]> = {
   hujjatli: ["Hujjatli film", "Documentary"],
   intervyu: ["Intervyu", "Interviews"],
 };
-
-/** Turli YouTube havola shakllarini (watch?v=, youtu.be/, shorts/) o'rnatib
- *  ko'rsatish uchun `/embed/VIDEO_ID` ko'rinishiga o'giradi, parchaning
- *  boshi/oxirini (soniyalarda) qo'shadi. Havola tushunarsiz bo'lsa `null`. */
-function toYouTubeEmbedUrl(
-  url: string,
-  start: number | null,
-  end: number | null
-): string | null {
-  try {
-    const u = new URL(url);
-    let id: string | null = null;
-    if (u.hostname.includes("youtu.be")) {
-      id = u.pathname.slice(1);
-    } else if (u.hostname.includes("youtube.com")) {
-      if (u.pathname === "/watch") id = u.searchParams.get("v");
-      else if (u.pathname.startsWith("/shorts/")) id = u.pathname.split("/")[2];
-      else if (u.pathname.startsWith("/embed/")) id = u.pathname.split("/")[2];
-    }
-    if (!id) return null;
-    const params = new URLSearchParams({ rel: "0", hl: "en", cc_lang_pref: "en" });
-    if (start) params.set("start", String(start));
-    if (end) params.set("end", String(end));
-    return `https://www.youtube-nocookie.com/embed/${id}?${params}`;
-  } catch {
-    return null;
-  }
-}
 
 /** Daraja imtihoni kartasi uchun holat (o'quvchining joriy darajasi). */
 export interface BoardExam {

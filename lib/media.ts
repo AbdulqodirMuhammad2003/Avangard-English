@@ -13,6 +13,11 @@ const PREFIX = "media:";
 
 export const isMediaRef = (value: string | null | undefined): value is string => !!value?.startsWith(PREFIX);
 
+/** Mashqning `audio_text` i YouTube havolasi bo'lsa — mashq ustida video
+ *  ko'rsatiladi (o'qib berilmaydi), savollar shu video bo'yicha. */
+export const isYouTubeRef = (value: string | null | undefined): value is string =>
+  !!value && /^https:\/\/(www\.|m\.)?(youtube\.com|youtu\.be)\//.test(value);
+
 /** `media:a/b.mp3` → `/media/a/b.mp3` (brauzer uchun manzil). */
 export const mediaUrl = (ref: string) => `/media/${ref.slice(PREFIX.length)}`;
 
@@ -30,3 +35,31 @@ export const LEVEL_BOOKS: Record<string, { title: string; parts: string[] }> = {
     parts: ["media:books/navigate-b2-1.pdf", "media:books/navigate-b2-2.pdf", "media:books/navigate-b2-3.pdf"],
   },
 };
+
+/** Turli YouTube havola shakllarini (watch?v=, youtu.be/, shorts/) o'rnatib
+ *  ko'rsatish uchun `/embed/VIDEO_ID` ko'rinishiga o'giradi, parchaning
+ *  boshi/oxirini (soniyalarda) qo'shadi. Havola tushunarsiz bo'lsa `null`. */
+export function toYouTubeEmbedUrl(
+  url: string,
+  start: number | null,
+  end: number | null
+): string | null {
+  try {
+    const u = new URL(url);
+    let id: string | null = null;
+    if (u.hostname.includes("youtu.be")) {
+      id = u.pathname.slice(1);
+    } else if (u.hostname.includes("youtube.com")) {
+      if (u.pathname === "/watch") id = u.searchParams.get("v");
+      else if (u.pathname.startsWith("/shorts/")) id = u.pathname.split("/")[2];
+      else if (u.pathname.startsWith("/embed/")) id = u.pathname.split("/")[2];
+    }
+    if (!id) return null;
+    const params = new URLSearchParams({ rel: "0", hl: "en", cc_lang_pref: "en" });
+    if (start) params.set("start", String(start));
+    if (end) params.set("end", String(end));
+    return `https://www.youtube-nocookie.com/embed/${id}?${params}`;
+  } catch {
+    return null;
+  }
+}
