@@ -519,4 +519,34 @@ Kimgadir **nima qilish / qilmaslik** kerakligini aytamiz.
       q("The season after summer is ___.", ["autumn", "spring", "winter", "May"]),
     ]
   ),
+  "EF-ELE-16": rule(
+    "Object pronouns: me, you, him, her, it, us, them",
+    `Gapda olmosh **fe'ldan oldin** (ega) va **fe'ldan keyin** (to'ldiruvchi) turli shaklda bo'ladi.
+
+## Ega va to'ldiruvchi olmoshlar
+• I → **me** · you → **you** · he → **him** · she → **her**
+• it → **it** · we → **us** · they → **them**
+
+## Qayerda ishlatiladi?
+• **Fe'ldan keyin**: I like Anna. → I like **her**. · Do you know **him**?
+• **Predlogdan keyin**: Look at **them**! · Wait for **me**! · Listen to **it**.
+• **Fe'ldan oldin** — ega olmoshi: **He** works in the fields. (Him works — xato)
+
+## Egalik olmoshlari bilan adashtirmang
+• **his / her / their** + ot: **their** mother, **his** bottle, **her** ring
+• **him / her / them** — yolg'iz o'zi: Their mother looks after **them**.
+• **her** ikkalasi ham bo'la oladi: I like **her**. · **Her** ring is silver.`,
+    [
+      q("I don't know Tom. Do you know ___?", ["him", "he", "his", "them"]),
+      q("This is Lola. I like ___.", ["her", "she", "hers", "him"]),
+      q("Where are my glasses? I can't find ___.", ["them", "they", "it", "their"]),
+      q("Can you help ___? We're lost.", ["us", "we", "our", "them"]),
+      q("___ is my brother.", ["He", "Him", "His", "Them"]),
+      q("___ mother looks after them.", ["Their", "Them", "They", "There"]),
+      q("Look at ___! They're dancing.", ["them", "they", "their", "us"]),
+      q("Call ___ tomorrow, please.", ["me", "I", "my", "mine"]),
+      q("I love this song. Do you like ___?", ["it", "them", "him", "its"]),
+      q("Which is correct?", ["She gives him a box.", "She gives he a box.", "Her gives him a box.", "She gives his a box."]),
+    ]
+  ),
 };
