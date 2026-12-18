@@ -314,6 +314,7 @@ export const UNITS: UnitSeed[] = [
   { code: "EF-ELE-22", level: "EF-ELE", title: "22-dars", subtitle: "A murder mystery — past simple regular and irregular", color: "red", icon: "book", locked: 1, date: "", clip: null },
   { code: "EF-ELE-23", level: "EF-ELE", title: "23-dars", subtitle: "A house with a history — the house, there is / there are, some / any", color: "green", icon: "home", locked: 1, date: "", clip: null },
   { code: "EF-ELE-24", level: "EF-ELE", title: "24-dars", subtitle: "Room 333 — prepositions of place and movement, there was / there were", color: "blue", icon: "book", locked: 1, date: "", clip: null },
+  { code: "EF-ELE-25", level: "EF-ELE", title: "25-dars", subtitle: "#mydinnerlastnight — food and drink, a / an, some / any", color: "red", icon: "food", locked: 1, date: "", clip: null },
 ];
 
 export async function seedDatabase() {

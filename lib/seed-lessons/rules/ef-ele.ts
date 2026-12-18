@@ -815,4 +815,37 @@ Kimgadir **nima qilish / qilmaslik** kerakligini aytamiz.
       q("Which is correct?", ["Were there any guests?", "Was there any guests?", "Did there any guests?", "Were there a guests?"]),
     ]
   ),
+  "EF-ELE-25": rule(
+    "Sanaladigan / sanalmaydigan otlar: a / an, some / any",
+    `Inglizchada otlar ikki xil: **sanaladigan** (bitta, ikkita …) va **sanalmaydigan** (sanab bo'lmaydi).
+
+## Sanaladigan otlar (countable)
+• Birlik: **a** banana, **an** egg, **an** apple (unli tovushdan oldin **an**)
+• Ko'plik: **some** bananas, **some** eggs (tasdiq) · **any** eggs (inkor, so'roq)
+
+## Sanalmaydigan otlar (uncountable)
+• bread, rice, milk, cheese, sugar, water, meat, coffee, pasta …
+• **a / an** olmaydi va ko'plik **-s** olmaydi: **some** bread (a bread — xato), **some** milk (milks — xato)
+
+## some yoki any?
+• (+) There's **some** milk. · I'd like **some** rice.
+• (−) We don't have **any** milk. · There aren't **any** tomatoes.
+• (?) Is there **any** juice? · Are there **any** eggs?
+• Taklif va iltimosda — **some**: Can I have **some** water? Would you like **some** tea?
+
+## O'lchov so'zlari
+• **a cup of** coffee · **a piece of** bread · **a bottle of** water · **a glass of** milk`,
+    [
+      q("I'd like ___ egg, please.", ["an", "a", "some", "any"]),
+      q("Can I have ___ bread?", ["some", "a", "an", "any"]),
+      q("We don't have ___ sugar.", ["any", "some", "a", "an"]),
+      q("Are there ___ tomatoes?", ["any", "some", "a", "an"]),
+      q("Which is uncountable?", ["rice", "banana", "egg", "potato"]),
+      q("Which is countable?", ["onion", "milk", "cheese", "bread"]),
+      q("Which is correct?", ["There's some milk in the fridge.", "There are some milks in the fridge.", "There's a milk in the fridge.", "There's any milk in the fridge."]),
+      q("I had ___ sandwich for lunch.", ["a", "an", "some", "any"]),
+      q("a ___ of coffee", ["cup", "piece", "bottle", "glass of"]),
+      q("Would you like ___ tea?", ["some", "any", "a", "an"]),
+    ]
+  ),
 };
