@@ -581,4 +581,38 @@ Kimgadir **nima qilish / qilmaslik** kerakligini aytamiz.
       q("Which is correct?", ["I don't like driving at night.", "I don't like drive at night.", "I not like driving at night.", "I don't like to driving at night."]),
     ]
   ),
+  "EF-ELE-18": rule(
+    "Takrorlash: be yoki do?",
+    `So'roq va inkor gaplarda **be** (am / is / are) yoki **do / does** ishlatiladi. Qaysi biri kerakligini gapdagi so'z hal qiladi.
+
+## be (am / is / are)
+• **Ot, sifat, joy** bilan: She **is** British. **Is** he a musician? They **aren't** happy.
+• **Present Continuous**da (+ -ing): She **isn't** listening. What **are** you doing?
+• Where **is** Adele from? (be from)
+
+## do / does
+• **Present Simple**dagi boshqa fe'llar bilan: **Do** you play in a band? I **don't** like hip hop.
+• he / she / it → **does / doesn't**: **Does** he play the piano? She **doesn't** sing.
+• What kind of music **do** you listen to?
+
+## Esda tuting
+• **be** va **do** birga kelmaydi: Are you like jazz? — xato → **Do** you like jazz?
+• **-ing** bo'lsa → **be**: She **is** play**ing**. (She does playing — xato)
+
+## Musiqachilar
+• -ist: piano → **pianist**, violin → **violinist**, guitar → **guitarist**
+• -er: drums → **drummer** · player: **bass player**, **keyboard player**`,
+    [
+      q("___ you like jazz?", ["Do", "Are", "Does", "Is"]),
+      q("___ she a musician?", ["Is", "Does", "Do", "Are"]),
+      q("I ___ like hip hop.", ["don't", "'m not", "doesn't", "isn't"]),
+      q("He ___ listening to me.", ["isn't", "doesn't", "don't", "aren't"]),
+      q("Where ___ Adele from?", ["is", "does", "do", "are"]),
+      q("___ he play the guitar?", ["Does", "Is", "Do", "Are"]),
+      q("What ___ you doing?", ["are", "do", "does", "is"]),
+      q("A person who plays the violin is a ___.", ["violinist", "violiner", "violin player man", "violinman"]),
+      q("A person who plays the drums is a ___.", ["drummer", "drumist", "drumer", "drummist"]),
+      q("Which is correct?", ["They aren't happy.", "They don't happy.", "They doesn't happy.", "They not happy."]),
+    ]
+  ),
 };
