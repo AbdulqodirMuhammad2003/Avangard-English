@@ -844,8 +844,44 @@ Kimgadir **nima qilish / qilmaslik** kerakligini aytamiz.
       q("Which is countable?", ["onion", "milk", "cheese", "bread"]),
       q("Which is correct?", ["There's some milk in the fridge.", "There are some milks in the fridge.", "There's a milk in the fridge.", "There's any milk in the fridge."]),
       q("I had ___ sandwich for lunch.", ["a", "an", "some", "any"]),
-      q("a ___ of coffee", ["cup", "piece", "bottle", "glass of"]),
+      q("a ___ of coffee", ["cup", "piece", "slice", "loaf"]),
       q("Would you like ___ tea?", ["some", "any", "a", "an"]),
+    ]
+  ),
+  "EF-ELE-26": rule(
+    "Miqdor so'zlari: how much / how many, a lot of, a little, a few",
+    `Miqdor haqida so'rash va javob berish ot **sanaladigan** yoki **sanalmaydigan** ekaniga bog'liq.
+
+## So'roq
+• Sanalmaydigan: **How much** sugar do you eat? (qancha)
+• Sanaladigan: **How many** eggs do you eat? (nechta)
+
+## Javoblar (ko'pdan kamga)
+| | Sanalmaydigan (sugar) | Sanaladigan (biscuits) |
+|---|---|---|
+| ko'p | **a lot** / **a lot of** sugar | **a lot** / **a lot of** biscuits |
+| ancha | **quite a lot** | **quite a lot** |
+| oz | **not much** · **a little** | **not many** · **a few** |
+| hech | **none** | **none** |
+
+• Gapda: There's **a lot of** salt in crisps. · I eat **a few** biscuits. · There's **a little** sugar in it.
+• Inkorda: I don't eat **much** sugar. · I don't eat **many** sweets.
+• Qisqa javobda **of** tushadi: How much? — **A lot.** (a lot of — faqat otdan oldin)
+• **too much** = haddan ortiq: Don't eat **too much** salt.
+
+## Idishlar
+**a bottle of** water · **a box of** chocolates · **a can of** Coke · **a carton of** milk · **a jar of** jam · **a packet of** biscuits · **a tin of** tuna`,
+    [
+      q("___ sugar do you eat?", ["How much", "How many", "How lot", "How"]),
+      q("___ eggs do you want?", ["How many", "How much", "How lot", "How"]),
+      q("I eat ___ biscuits a week.", ["a few", "a little", "much", "a lot"]),
+      q("There's ___ sugar in dark chocolate.", ["a little", "a few", "many", "few of"]),
+      q("I don't drink ___ coffee.", ["much", "many", "a few", "lot"]),
+      q("I don't eat ___ sweets.", ["many", "much", "a little", "lot"]),
+      q("There's ___ salt in crisps.", ["a lot of", "a lot", "many", "a few"]),
+      q("How much fast food do you eat? — ___. I never eat it.", ["None", "A few", "Many", "A lot"]),
+      q("a ___ of jam", ["jar", "can", "carton", "box of"]),
+      q("Which is correct?", ["How much water do you drink?", "How many water do you drink?", "How much waters do you drink?", "How many waters you drink?"]),
     ]
   ),
 };
