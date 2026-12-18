@@ -381,4 +381,40 @@ Kimgadir **nima qilish / qilmaslik** kerakligini aytamiz.
       q("My birthday is ___ July.", ["in", "on", "at", "to"]),
     ]
   ),
+  "EF-ELE-12": rule(
+    "Takrorlanish ravishlari va iboralarining o'rni",
+    `Biror ishni qanchalik tez-tez qilishimizni aytish uchun takrorlanish ravishlari ishlatiladi.
+
+## Ravishlar
+• **always** (100%) → **usually** → **often** → **sometimes** → **hardly ever** → **never** (0%)
+
+## Gapdagi o'rni
+• Asosiy fe'ldan **oldin**: I **always have** breakfast. · He **hardly ever eats** fruit.
+• **be** dan **keyin**: He**'s often** in a hurry. · I'm **never** late.
+• Inkor gapda: I **don't usually** sleep for eight hours.
+• **never** o'zi inkor — **don't** bilan ishlatilmaydi: I never eat meat. (I don't never — xato)
+
+## Takrorlanish iboralari
+• **every** day / week / month / year
+• **once** (bir marta), **twice** (ikki marta), **three times** + **a** day / week / month / year
+• Ular odatda gap **oxirida** keladi: I go to the gym **twice a week**.
+
+## How often…?
+• **How often** do you eat fish? — **Hardly ever.** Maybe **once a month**.
+
+## Oylar
+• Oylar doim **bosh harf** bilan yoziladi va **in** bilan ishlatiladi: **in** January, **in** July.`,
+    [
+      q("Which is correct?", ["I always have breakfast.", "I have always breakfast.", "Always I have breakfast.", "I have breakfast always."]),
+      q("Which is correct?", ["He's often late.", "He often is late.", "Often he's late.", "He's late often."]),
+      q("I go to the gym ___ a week. (2 times)", ["twice", "two", "second", "double"]),
+      q("___ do you go to the cinema? — Once a month.", ["How often", "How much", "How many", "When often"]),
+      q("We ___ eat fast food. (0%)", ["never", "don't never", "hardly", "ever"]),
+      q("She ___ late. (almost never)", ["is hardly ever", "hardly ever is", "is ever hardly", "hardly is ever"]),
+      q("My birthday is ___ October.", ["in", "on", "at", "the"]),
+      q("Which is correct?", ["I see my parents every week.", "I see every week my parents.", "I every week see my parents.", "Every I see my parents week."]),
+      q("I don't ___ sleep for eight hours.", ["usually", "never", "always not", "hardly ever"]),
+      q("The month after July is ___.", ["August", "June", "September", "April"]),
+    ]
+  ),
 };
