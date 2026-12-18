@@ -299,6 +299,7 @@ export const UNITS: UnitSeed[] = [
   { code: "EF-ELE-07", level: "EF-ELE", title: "7-dars", subtitle: "Britain: the good and the bad — present simple (+) and (-)", color: "purple", icon: "headphones", locked: 1, date: "", clip: null },
   { code: "EF-ELE-08", level: "EF-ELE", title: "8-dars", subtitle: "9 to 5 — jobs, present simple questions", color: "green", icon: "chat", locked: 1, date: "", clip: null },
   { code: "EF-ELE-09", level: "EF-ELE", title: "9-dars", subtitle: "Love me, love my dog — question words; buying a coffee", color: "orange", icon: "headphones", locked: 1, date: "", clip: { url: "https://www.youtube.com/watch?v=TaUrH4N0aGg", title: "Practical English 2: Rob and Jenny meet", kind: "film", start: null, end: null } },
+  { code: "EF-ELE-10", level: "EF-ELE", title: "10-dars", subtitle: "Family photos — family, possessive 's, Whose", color: "purple", icon: "book", locked: 1, date: "", clip: null },
 ];
 
 export async function seedDatabase() {

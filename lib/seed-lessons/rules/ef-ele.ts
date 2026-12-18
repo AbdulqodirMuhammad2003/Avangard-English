@@ -319,4 +319,36 @@ Kimgadir **nima qilish / qilmaslik** kerakligini aytamiz.
       q("I'm a teacher. — Really? ___", ["How interesting!", "How interested!", "Me too!", "What about?"]),
     ]
   ),
+  "EF-ELE-10": rule(
+    "Egalik 's va Whose…?",
+    `Kimgadir tegishli narsani aytish uchun shaxs nomiga **'s** qo'shiladi — o'zbek tilidagi **-ning** qo'shimchasi kabi.
+
+## 's (apostrof + s)
+• Ot + **'s** + narsa: **Jake's** sister — Jeykning opasi · my **father's** car — otamning mashinasi
+• Ikki marta ham bo'ladi: Grace's **boyfriend's** name — Greysning yigitining ismi
+• Odamlar uchun **of** emas, **'s**: my mother's name (the name of my mother — noto'g'ri)
+
+## Ko'plikdagi otlar
+• **-s** bilan tugagan ko'plik: faqat **'** qo'yiladi: my **parents'** house
+• Notog'ri ko'plik (children, people, men): **'s**: the **children's** toys
+
+## Whose…?
+• **Whose** = kimning? Whose bag is it? — It's **Anna's**.
+• **Whose** (kimning) va **Who's** (= Who is, kim) talaffuzi bir xil, lekin ma'nosi boshqa: **Who's** that? — My sister.
+
+## 's ning uch ma'nosi
+• Tim**'s** a lawyer. → **is** · Tim**'s** wife → **egalik** · He**'s** got… (keyin o'rganamiz)`,
+    [
+      q("This is ___ car.", ["my sister's", "my sisters", "of my sister", "my sister"]),
+      q("___ bag is this? — It's Lola's.", ["Whose", "Who's", "Who", "Which"]),
+      q("___ that? — My uncle.", ["Who's", "Whose", "Who", "Whos"]),
+      q("This is my ___ house. (mother and father)", ["parents'", "parent's", "parents", "parents's"]),
+      q("My brother's daughter is my ___.", ["niece", "nephew", "cousin", "aunt"]),
+      q("My mother's sister is my ___.", ["aunt", "uncle", "niece", "cousin"]),
+      q("In 'Tim's a lawyer', 's = ___", ["is", "possessive", "has", "was"]),
+      q("Which is correct?", ["What's your brother's name?", "What's the name of your brother's?", "What's your brothers name?", "What's your brother name?"]),
+      q("The ___ toys are in the box.", ["children's", "childrens'", "childrens", "children"]),
+      q("Your husband's mother is your ___.", ["mother-in-law", "grandmother", "aunt", "sister-in-law"]),
+    ]
+  ),
 };
