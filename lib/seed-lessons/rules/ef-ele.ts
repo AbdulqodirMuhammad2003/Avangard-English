@@ -549,4 +549,36 @@ Kimgadir **nima qilish / qilmaslik** kerakligini aytamiz.
       q("Which is correct?", ["She gives him a box.", "She gives he a box.", "Her gives him a box.", "She gives his a box."]),
     ]
   ),
+  "EF-ELE-17": rule(
+    "like / love / don't mind / hate + fe'l-ing; sanalar",
+    `Biror ishni yoqtirish-yoqtirmaslik haqida gapirganda, fe'lga **-ing** qo'shiladi.
+
+## Shakl
+• 😍 I **love** cook**ing**. · 🙂 I **like** get**ting** up early.
+• 😐 I **don't mind** work**ing** on Saturdays. (menga farqi yo'q)
+• 🙁 I **don't like** driv**ing** at night. · 😡 I **hate** clean**ing** the flat.
+• So'roq: **Do** you **like** swimm**ing**? · **Does** she **like** dancing?
+• **-ing** imlosi: get → ge**tt**ing, swim → swi**mm**ing, drive → driv**ing**
+
+## Tartib sonlar
+• 1st **first** · 2nd **second** · 3rd **third** · 4th fourth · 5th **fifth**
+• 8th **eighth** · 9th **ninth** · 12th **twelfth** · 20th **twentieth** · 21st twenty-**first** · 30th **thirtieth**
+• Ko'pchiligi son + **-th**: six → sixth, seven → seventh.
+
+## Sanani aytish
+• Yoziladi: 1/3 yoki 1st March → aytiladi: **the first of March**
+• Predlog: **on** the third of May · **in** May (faqat oy)`,
+    [
+      q("I love ___ in the sea.", ["swimming", "swim", "swiming", "to swimming"]),
+      q("She hates ___ up early.", ["getting", "get", "geting", "gets"]),
+      q("I don't mind ___ the washing-up.", ["doing", "do", "does", "to doing"]),
+      q("___ he like watching football?", ["Does", "Do", "Is", "Are"]),
+      q("3rd = ___", ["third", "three", "thirth", "threeth"]),
+      q("12th = ___", ["twelfth", "twelveth", "twelvth", "twelf"]),
+      q("5th = ___", ["fifth", "fiveth", "fivth", "fift"]),
+      q("How do you say 1/3?", ["the first of March", "the one of March", "March one", "the first March of"]),
+      q("My birthday is ___ the second of June.", ["on", "in", "at", "of"]),
+      q("Which is correct?", ["I don't like driving at night.", "I don't like drive at night.", "I not like driving at night.", "I don't like to driving at night."]),
+    ]
+  ),
 };
