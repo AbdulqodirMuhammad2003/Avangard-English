@@ -451,4 +451,36 @@ Kimgadir **nima qilish / qilmaslik** kerakligini aytamiz.
       q("Where ___?", ["can I sit", "I can sit", "can sit I", "do I can sit"]),
     ]
   ),
+  "EF-ELE-14": rule(
+    "Present Continuous: be + fe'l + -ing",
+    `**Present Continuous** — hozir, ayni paytda bo'layotgan ish uchun (o'zbekcha **-yapti**): She**'s cooking**. — U ovqat pishiryapti.
+
+## Shakllari
+• (+) I**'m** work**ing** · you / we / they**'re** work**ing** · he / she / it**'s** work**ing**
+• (−) I**'m not** sleeping · he **isn't** listening · they **aren't** playing
+• (?) **Are** you watch**ing** TV? — Yes, I **am**. / No, I**'m not**.
+• **Is** she cook**ing**? — Yes, she **is**. / No, she **isn't**.
+• **What are** you do**ing**? — I'm trying to study.
+
+## -ing qo'shish imlosi
+• Ko'pchilik fe'llar: play → play**ing**, cook → cook**ing**
+• Oxiridagi **-e** tushadi: make → mak**ing**, practise → practis**ing**
+• Qisqa unli + bitta undosh → undosh ikkilanadi: swim → swi**mm**ing, run → ru**nn**ing, sit → si**tt**ing
+
+## Qachon ishlatiladi?
+• Hozir bo'layotgan ish: **now**, **right now**, **at the moment**, **Listen!**, **Look!**
+• **be** ni tushirib qoldirmang: She's cooking. (She cooking — xato)`,
+    [
+      q("Be quiet! The baby ___.", ["is sleeping", "sleeps", "sleeping", "are sleeping"]),
+      q("They ___ a party next door.", ["'re having", "'s having", "having", "have having"]),
+      q("___ you listening to me?", ["Are", "Do", "Is", "Does"]),
+      q("What ___ he doing?", ["is", "are", "does", "do"]),
+      q("We ___ watching TV. We're reading.", ["aren't", "don't", "isn't", "not"]),
+      q("swim → ___", ["swimming", "swiming", "swimmming", "swimeing"]),
+      q("make → ___", ["making", "makeing", "makking", "maked"]),
+      q("Is she working? — No, she ___.", ["isn't", "doesn't", "aren't", "not"]),
+      q("Which is correct?", ["Listen! The dog is barking.", "Listen! The dog barking.", "Listen! The dog barks now.", "Listen! The dog are barking."]),
+      q("I ___ to study, but it's impossible!", ["'m trying", "try", "trying", "'m try"]),
+    ]
+  ),
 };
