@@ -147,4 +147,38 @@ export const EF_ELE_RULES: Record<string, LessonRule> = {
       q("Which is correct?", ["They're books.", "They're a books.", "They're book.", "It's books."]),
     ]
   ),
+  "EF-ELE-05": rule(
+    "Sifatlar va very / really / quite",
+    `## 1. Sifat otdan OLDIN keladi
+→ It's a **beautiful** picture. (a picture beautiful — xato)
+→ Can I have a **hot dog**? · The **White** House
+• Sifat unli tovush bilan boshlansa — **an**: It's **an old** book. (a old book — xato)
+
+## 2. Sifat ko'plikda O'ZGARMAYDI
+→ They're **blue** jeans. (blues jeans — xato)
+→ In New York the taxis are **yellow**. (yellows — xato)
+
+## 3. Sifat be dan keyin ham keladi
+• (+) / (-): ega + **be** + sifat — My car's **new**. · The computer **isn't cheap**.
+• (?): **be** + ega + sifat — **Is your car new?** · **Are taxis cheap** in New York?
+• Ot bo'lmasa, a / an ham yo'q: She's **tall**. (She's a tall — xato)
+
+## 4. very / really, quite
+• **very / really** — juda: A Ferrari is **very / really fast**.
+• **quite** — ancha, birmuncha (juda emas): It's **quite cold** today.
+• **not very** — unchalik emas: He **isn't very** tall.
+• Bular sifatdan **oldin** turadi: It's a **very big** city.`,
+    [
+      q("Which is correct?", ["It's a beautiful picture.", "It's a picture beautiful.", "It's beautiful picture.", "It's an beautiful picture."]),
+      q("They're ___ jeans.", ["blue", "blues", "a blue", "the blues"]),
+      q("It's ___ old house.", ["an", "a", "—", "two"]),
+      q("In New York the taxis are ___.", ["yellow", "yellows", "a yellow", "the yellows"]),
+      q("___ cheap?", ["Is your phone", "Your phone is", "Is cheap your phone", "Your phone"]),
+      q("She's ___.", ["quite tall", "a quite tall", "tall quite", "quite a tall"]),
+      q("It's cold, but not very cold. It's ___ cold.", ["quite", "very", "really", "not"]),
+      q("A Ferrari is ___ fast.", ["really", "quite a", "a very", "fasts"]),
+      q("Which is correct?", ["We aren't rich.", "We aren't riches.", "We not rich.", "We aren't a rich."]),
+      q("Can I have a ___, please?", ["hot dog", "dog hot", "hots dog", "dog hots"]),
+    ]
+  ),
 };
