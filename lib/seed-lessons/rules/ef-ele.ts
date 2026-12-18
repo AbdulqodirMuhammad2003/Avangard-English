@@ -181,4 +181,37 @@ export const EF_ELE_RULES: Record<string, LessonRule> = {
       q("Can I have a ___, please?", ["hot dog", "dog hot", "hots dog", "dog hots"]),
     ]
   ),
+  "EF-ELE-06": rule(
+    "Buyruq gap va Let's",
+    `## 1. Buyruq gap (imperative)
+Kimgadir **nima qilish / qilmaslik** kerakligini aytamiz.
+• (+) fe'lning **asosiy shakli**: **Open** the door. · **Turn** right. · **Sit** down.
+• (-) **Don't** + fe'l: **Don't worry.** · **Don't turn** left! · **Don't smoke** here.
+• **Be** + sifat: **Be quiet.** · **Be careful!** · **Don't be** late.
+• Ega (**you**) **aytilmaydi**: Be quiet. (You be quiet — xato)
+• Xushmuomala bo'lish uchun **please**: **Please** sit down. / Open the door, **please**.
+• Yana ham muloyim: **Can you** close the window, please?
+
+## 2. Let's (taklif)
+• **Let's** + fe'l — «keling, …aylik»: **Let's go** home. · **Let's stop** at a café.
+• **Let's not** + fe'l — «…maylik»: **Let's not stop** now.
+• Let's dan keyin **to** yo'q: Let's go. (Let's to go — xato)
+
+## 3. His-tuyg'ular: be + sifat
+• O'zbekchada «qornim och», inglizchada **be** bilan: I'**m hungry**. (I have hungry — xato)
+→ I'm **thirsty / tired / cold / hot / bored / worried**.
+→ **What's the matter?** — I'm **sad**.`,
+    [
+      q("___ careful!", ["Be", "Are", "You be", "Is"]),
+      q("___ worry. Everything's OK.", ["Don't", "No", "Not", "Doesn't"]),
+      q("___ the window, please.", ["Close", "Closes", "You close", "Closing"]),
+      q("Let's ___ at a café.", ["stop", "to stop", "stops", "stopping"]),
+      q("It's late. Let's ___ out.", ["not go", "don't go", "no go", "not to go"]),
+      q("I want a drink. I ___.", ["'m thirsty", "have thirsty", "thirsty", "'m thirst"]),
+      q("Don't ___ photos here.", ["take", "takes", "taking", "to take"]),
+      q("Which is correct?", ["Please be quiet.", "Please you be quiet.", "Please are quiet.", "Please quiet."]),
+      q("Which is correct?", ["Don't drive fast!", "No drive fast!", "Not drive fast!", "Don't drives fast!"]),
+      q("What's the ___? — I'm tired.", ["matter", "problem is", "wrong", "feel"]),
+    ]
+  ),
 };
