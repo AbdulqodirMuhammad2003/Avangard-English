@@ -111,4 +111,40 @@ export const EF_ELE_RULES: Record<string, LessonRule> = {
       q("Which is correct?", ["Its flag is red and yellow.", "It's flag is red and yellow.", "Its' flag is red and yellow.", "It flag is red and yellow."]),
     ]
   ),
+  "EF-ELE-04": rule(
+    "Birlik va ko'plik otlar, a / an",
+    `## a yoki an?
+• **a / an** — «bitta», faqat **birlik** otdan oldin: It's **a** book. · It's **an** umbrella.
+• Unli **tovush** (a, e, i, o, u) bilan boshlansa — **an**: **an** identity card, **an** old book.
+• u / eu «yu» deb o'qilsa — **a**: **a** university, **a** euro.
+• Ko'plikda **a / an yo'q**: They're books. (They're a books — xato)
+
+## Ko'plik yasash
+• Ko'pchilik otlarga **-s**: a book → book**s**, a key → key**s**
+• **ch, sh, s, x** bilan tugasa — **-es**: watch → watch**es**, box → box**es**, class → class**es**
+• Undosh + **y** → **-ies**: diary → diar**ies**, country → countr**ies** (lekin key → keys: e + y)
+• Ikki so'zli otda faqat **ikkinchisi** ko'plik: credit card → credit card**s**
+
+## Noto'g'ri ko'plik
+• a man → **men** · a woman → **women** · a child → **children** · a person → **people**
+
+## Doim ko'plikdagi otlar
+• **glasses, sunglasses, headphones, scissors** — a / an olmaydi: **They're** glasses. (a glasses — xato)
+
+## Savol: What is it? / What are they?
+→ What **is it**? — **It's a** watch. · What **are they**? — **They're** keys.
+• **the** — qaysi narsa ekanini bilganimizda: Look at **the** board.`,
+    [
+      q("It's ___ umbrella.", ["an", "a", "the", "—"]),
+      q("She's at ___ university.", ["a", "an", "—", "two"]),
+      q("a watch → two ___", ["watches", "watchs", "watch", "watchies"]),
+      q("a diary → two ___", ["diaries", "diarys", "diary", "diaryes"]),
+      q("a key → two ___", ["keys", "kies", "keyes", "key"]),
+      q("a child → two ___", ["children", "childs", "childrens", "child"]),
+      q("a person → two ___", ["people", "persons", "peoples", "person"]),
+      q("What are they? — ___ glasses.", ["They're", "It's a", "They're a", "It's"]),
+      q("a credit card → two ___", ["credit cards", "credits cards", "credits card", "credit card"]),
+      q("Which is correct?", ["They're books.", "They're a books.", "They're book.", "It's books."]),
+    ]
+  ),
 };
