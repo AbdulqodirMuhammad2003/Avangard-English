@@ -749,4 +749,39 @@ Kimgadir **nima qilish / qilmaslik** kerakligini aytamiz.
       q("Which is correct?", ["She didn't hear anything.", "She didn't heard anything.", "She not heard anything.", "She wasn't hear anything."]),
     ]
   ),
+  "EF-ELE-23": rule(
+    "there is / there are, some / any",
+    `Biror joyda nima **bor** yoki **yo'q**ligini aytish uchun **there is / there are** ishlatiladi (o'zbekcha **...da ... bor**).
+
+## Birlik (a / an)
+• (+) **There's** (= there is) a library.
+• (−) **There isn't** a dishwasher.
+• (?) **Is there** a garage? — Yes, **there is**. / No, **there isn't**.
+
+## Ko'plik
+• (+) **There are some** families in the village. (bir nechta — aniq son emas)
+• (−) **There aren't any** neighbours near here.
+• (?) **Are there any** neighbours? — Yes, **there are**. / No, **there aren't**.
+• **How many** bedrooms **are there**? — There are six.
+
+## some yoki any?
+• **some** — tasdiq gapda: There are **some** books.
+• **any** — inkor va so'roqda: There aren't **any** shops. Are there **any** chairs?
+• **There are three** families (aniq son) — **There are some** families (bir nechta).
+
+## Esda tuting
+• **It has** a garage — bu xato ma'noda; uy haqida: **There's** a garage.`,
+    [
+      q("___ a big garden.", ["There's", "There are", "It's", "It has"]),
+      q("___ three bathrooms upstairs.", ["There are", "There's", "There is", "They are"]),
+      q("There ___ a dishwasher.", ["isn't", "aren't", "not", "no"]),
+      q("___ a garage? — Yes, there is.", ["Is there", "Are there", "There is", "Has it"]),
+      q("Are there ___ neighbours?", ["any", "some", "a", "an"]),
+      q("There are ___ pictures on the wall.", ["some", "any", "a", "an"]),
+      q("There aren't ___ shops near here.", ["any", "some", "a", "no"]),
+      q("How many bedrooms ___?", ["are there", "there are", "is there", "there is"]),
+      q("Are there any chairs? — No, there ___.", ["aren't", "isn't", "don't", "not"]),
+      q("Which is correct?", ["There's a lamp next to the bed.", "There are a lamp next to the bed.", "It's a lamp next to the bed there.", "There is lamps next to the bed."]),
+    ]
+  ),
 };
