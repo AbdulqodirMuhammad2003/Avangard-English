@@ -716,4 +716,37 @@ Kimgadir **nima qilish / qilmaslik** kerakligini aytamiz.
       q("The bank is ___ the station — on the other side of the street.", ["opposite", "on the corner", "straight on", "past"]),
     ]
   ),
+  "EF-ELE-22": rule(
+    "Past Simple: to'g'ri va noto'g'ri fe'llar",
+    `Past Simple'da tasdiq gapda fe'l **ikki xil** bo'ladi, inkor va so'roqda esa **hammasi bir xil** ishlaydi.
+
+## Tasdiq (+)
+• To'g'ri fe'llar: **-ed** — arrive → arriv**ed**, kill → kill**ed**, hate → hat**ed**
+• Noto'g'ri fe'llar: yodlanadi — sit → **sat**, sleep → **slept**, speak → **spoke**, see → **saw**, hear → **heard**, read → **read** /red/
+
+## Inkor (−) va so'roq (?) — doim did
+• I **didn't** kill him. · Nobody **didn't** … emas → **Nobody spoke**.
+• **Did** you **hear** anything? — Yes, I **did**. / No, I **didn't**.
+• **What time did** you **go** to bed? · **What did** you **do** after dinner?
+• **did** dan keyin fe'l **asl shaklda**: Did you **see**…? (Did you saw — xato)
+
+## be — alohida
+• **was / were** bilan **did** ishlatilmaydi: **Were** you angry? (Did you angry — xato)
+• Was your husband asleep? — I don't know.
+
+## Esda tuting
+• **read** yozilishi o'zgarmaydi, lekin o'tgan zamonda /red/ deb o'qiladi.`,
+    [
+      q("Nobody ___.", ["spoke", "speaked", "didn't speak", "spoken"]),
+      q("We ___ in different rooms.", ["slept", "sleeped", "sleep", "slep"]),
+      q("___ you hear anything?", ["Did", "Were", "Do", "Was"]),
+      q("I didn't ___ anybody.", ["see", "saw", "seen", "seed"]),
+      q("___ you angry with him?", ["Were", "Did", "Was", "Do"]),
+      q("The inspector ___ at nine.", ["arrived", "arrive", "did arrive", "arrives"]),
+      q("They ___ down in the library.", ["sat", "sitted", "sit", "seat"]),
+      q("What time ___ you get up?", ["did", "were", "do", "was"]),
+      q("Which verb is irregular?", ["sleep", "kill", "hate", "close"]),
+      q("Which is correct?", ["She didn't hear anything.", "She didn't heard anything.", "She not heard anything.", "She wasn't hear anything."]),
+    ]
+  ),
 };
