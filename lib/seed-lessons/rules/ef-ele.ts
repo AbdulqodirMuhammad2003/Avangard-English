@@ -351,4 +351,34 @@ Kimgadir **nima qilish / qilmaslik** kerakligini aytamiz.
       q("Your husband's mother is your ___.", ["mother-in-law", "grandmother", "aunt", "sister-in-law"]),
     ]
   ),
+  "EF-ELE-11": rule(
+    "Vaqt predloglari (at / in / on) va joy predloglari (at / in / to)",
+    `O'zbek tilida **-da**, **-ga** qo'shimchalari ishlatiladigan joyda ingliz tilida predloglar keladi.
+
+## Vaqt: at / in / on
+• **at** + soat: at seven o'clock, at 7.30 · **at night**, **at the weekend**
+• **in** + kun qismi, oy, yil: **in the morning / afternoon / evening**, in March, in 2025
+• **on** + hafta kuni, sana: **on Monday**, **on Tuesdays**, on Saturday morning
+
+## Joy: at / in / to
+• **to** — harakat (qayerga?): go **to** work, go **to** school, get **to** work
+• **at** — joyda (qayerda?): **at** home, **at** work, **at** school, **at** the station
+• **in** — ichida, shahar va mamlakatda: **in** a hospital, **in** London, **in** Uzbekistan
+
+## Diqqat!
+• **home** oldidan **to** qo'yilmaydi: go **home**, get **home** (go to home — xato)
+• get up / go to bed **at** + soat: I go to bed **at** ten.`,
+    [
+      q("I get up ___ seven o'clock.", ["at", "in", "on", "to"]),
+      q("We go shopping ___ Saturday.", ["on", "in", "at", "to"]),
+      q("I have a shower ___ the morning.", ["in", "on", "at", "to"]),
+      q("She works ___ night.", ["at", "in", "on", "to"]),
+      q("I go ___ work by bus.", ["to", "at", "in", "on"]),
+      q("He has lunch ___ school.", ["at", "to", "on", "by"]),
+      q("Which is correct?", ["I go home at six.", "I go to home at six.", "I go at home at six.", "I go in home at six."]),
+      q("They live ___ London.", ["in", "at", "on", "to"]),
+      q("We relax ___ the weekend.", ["at", "on", "in", "to"]),
+      q("My birthday is ___ July.", ["in", "on", "at", "to"]),
+    ]
+  ),
 };
