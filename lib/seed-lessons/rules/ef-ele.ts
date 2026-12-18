@@ -79,4 +79,36 @@ export const EF_ELE_RULES: Record<string, LessonRule> = {
       q("Kenji is from Japan. He's ___.", ["Japanese", "Japan", "Japanish", "japanese"]),
     ]
   ),
+  "EF-ELE-03": rule(
+    "Egalik sifatlari: my, your, his, her …",
+    `Egalik sifatlari **kimniki** ekanini bildiradi va **otdan oldin** keladi: **my** book — mening kitobim.
+
+## Olmosh → egalik sifati
+• I → **my** — I'm Italian. **My** family are from Rome.
+• you → **your** — You're in Class 1. This is **your** classroom.
+• he → **his** (erkak) — He's the director. **His** name is Michael.
+• she → **her** (ayol) — She's our teacher. **Her** name is Tina.
+• it → **its** (narsa, joy) — It's a language school. **Its** name is English House.
+• we → **our** — **Our** students are from Europe and Asia.
+• they → **their** — They're French. **Their** names are Luc and Marie.
+
+## Diqqat!
+• O'zbek tilida «uning» bitta, ingliz tilida esa ikkita: erkak — **his**, ayol — **her**.
+• Egalik sifati ko'plikda **o'zgarmaydi**: **our** students (ours students — xato).
+• **it's** = it is (It's a school.) · **its** = uning (narsaning): **Its** name is English House.
+• **they're** = they are · **their** = ularning · **there** = u yerda — talaffuzi bir xil, ma'nosi har xil!
+• Savolda: Where are **you** from? (olmosh) · What's **your** name? (egalik)`,
+    [
+      q("He's my brother. ___ name is Tom.", ["His", "Her", "He's", "Its"]),
+      q("She's from Spain. ___ surname is Vazquez.", ["Her", "His", "She's", "Its"]),
+      q("We're students. ___ teacher is Mark.", ["Our", "We", "Their", "Ours"]),
+      q("They're Japanese. ___ names are Kenji and Yuki.", ["Their", "They're", "There", "Them"]),
+      q("It's a hotel. ___ name is The Ritz.", ["Its", "It's", "His", "Their"]),
+      q("What's ___ email address?", ["your", "you", "you're", "yours"]),
+      q("I'm Ben. ___ name's Ben.", ["My", "Me", "I", "Mine"]),
+      q("Where are ___ from?", ["you", "your", "you're", "yours"]),
+      q("Which is correct?", ["our students", "ours students", "ours student", "we students"]),
+      q("Which is correct?", ["Its flag is red and yellow.", "It's flag is red and yellow.", "Its' flag is red and yellow.", "It flag is red and yellow."]),
+    ]
+  ),
 };

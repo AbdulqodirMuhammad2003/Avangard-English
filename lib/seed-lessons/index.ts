@@ -138,6 +138,7 @@ import { B1_35_EXERCISES, B1_35_ROUNDS } from "./b1-35-changing-work";
 import { B1_36_EXERCISES, B1_36_ROUNDS } from "./b1-36-job-interview";
 import { EF_ELE_01_EXERCISES, EF_ELE_01_ROUNDS } from "./ef-ele-01-welcome";
 import { EF_ELE_02_EXERCISES, EF_ELE_02_ROUNDS } from "./ef-ele-02-one-world";
+import { EF_ELE_03_EXERCISES, EF_ELE_03_ROUNDS } from "./ef-ele-03-email";
 import { A1_RULES } from "./rules/a1";
 import { A2_RULES } from "./rules/a2";
 import { B1_RULES } from "./rules/b1";
@@ -312,6 +313,7 @@ const LESSONS: LessonContent[] = [
   { code: "B1-36", rounds: B1_36_ROUNDS, exercises: B1_36_EXERCISES },
   { code: "EF-ELE-01", rounds: EF_ELE_01_ROUNDS, exercises: EF_ELE_01_EXERCISES },
   { code: "EF-ELE-02", rounds: EF_ELE_02_ROUNDS, exercises: EF_ELE_02_EXERCISES },
+  { code: "EF-ELE-03", rounds: EF_ELE_03_ROUNDS, exercises: EF_ELE_03_EXERCISES },
 ];
 
 /** Har bir darsning «Qoida» bo'limi (sodda tushuntirish + 10 ta test) —

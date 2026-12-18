@@ -292,6 +292,7 @@ export const UNITS: UnitSeed[] = [
   // ---------- EF-ELE — English File Elementary (har Filedan 3 dars — A, B, C; Practical English C darsida) ----------
   { code: "EF-ELE-01", level: "EF-ELE", title: "1-dars", subtitle: "Welcome to the class: be (+), days, numbers 0–20", color: "blue", icon: "chat", locked: 0, date: "", clip: null },
   { code: "EF-ELE-02", level: "EF-ELE", title: "2-dars", subtitle: "One world: countries, be (-) and (?), numbers 21–100", color: "orange", icon: "headphones", locked: 1, date: "", clip: null },
+  { code: "EF-ELE-03", level: "EF-ELE", title: "3-dars", subtitle: "What's your email? Possessive adjectives, checking into a hotel", color: "purple", icon: "book", locked: 1, date: "", clip: null },
 ];
 
 export async function seedDatabase() {
