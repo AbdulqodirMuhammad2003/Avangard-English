@@ -150,6 +150,14 @@ export const EF_ELE_27_EXERCISES: SeedExercise[] = [
       hearing(yt("-DDvsalnrSE"))("It's my birthday today!", ["Happy birthday!", "Good luck!", "Never mind.", "Well done!"]),
       hearing(yt("-DDvsalnrSE"))("We're getting married!", ["Congratulations!", "Never mind.", "Good luck!", "Happy birthday!"]),
       hearing(yt("-DDvsalnrSE"))("I have an exam tomorrow.", ["Good luck!", "Congratulations!", "Happy birthday!", "Oh dear!"]),
+    ],
+  },
+  {
+    title: "More reactions",
+    skill: "Listening",
+    kind: "audiotext",
+    instructions: "Watch the second video. Then choose what you say in each situation.",
+    questions: [
       hearing(yt("ekWT0S2c89o"))("I passed my driving test!", ["Well done!", "Never mind.", "Good luck!", "Oh dear!"]),
       hearing(yt("ekWT0S2c89o"))("I didn't win the quiz.", ["Oh dear, never mind.", "Well done!", "Congratulations!", "Happy birthday!"]),
     ],
