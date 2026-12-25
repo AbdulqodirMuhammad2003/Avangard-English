@@ -950,4 +950,38 @@ Kimgadir **nima qilish / qilmaslik** kerakligini aytamiz.
       q("Which is correct?", ["What's the most beautiful square?", "What's the beautifulest square?", "What's most beautiful square?", "What's the more beautiful square?"]),
     ]
   ),
+  "EF-ELE-29": rule(
+    "be going to (rejalar)",
+    `Kelajakdagi **rejalar** haqida gapirish uchun **be going to + fe'lning oddiy shakli** ishlatiladi (o'zbekcha **...moqchiman, ...aman**): I'm **going to rent** a flat. — Kvartira ijaraga olmoqchiman.
+
+## Shakllari
+| | (+) | (−) | (?) |
+|---|---|---|---|
+| I | I**'m going to** fly | I**'m not going to** fly | **Am** I **going to** fly? |
+| he / she / it | She**'s going to** stay | She **isn't going to** stay | **Is** she **going to** stay? |
+| you / we / they | We**'re going to** visit | We **aren't going to** visit | **Are** you **going to** visit? |
+
+• Qisqa javob: Are you going to go out? — Yes, I **am**. / No, I**'m not**.
+• **do / does** ishlatilmaydi: Do you going to…? — xato → **Are** you going to…?
+• **going to** dan keyin fe'l o'zgarmaydi: going to **visit** (visiting / visits — xato).
+• **go** fe'li bilan: I'm going to **go** to France yoki qisqaroq: I'm **going to** France.
+
+## Kelajak vaqt iboralari
+**tomorrow** · **tonight** · **the day after tomorrow** · **next** week / month / year / summer · **this** summer / weekend · **in two weeks' time**
+
+## Taklif qilish
+**Let's** go to Paris. · **Why don't we** stay in a hostel? — **That's a good idea.**`,
+    [
+      q("We ___ going to rent a flat.", ["'re", "'s", "do", "be"]),
+      q("She ___ going to stay in a hotel.", ["isn't", "doesn't", "aren't", "not"]),
+      q("___ you going to go out tonight?", ["Are", "Do", "Is", "Does"]),
+      q("I'm going to ___ a film.", ["see", "seeing", "saw", "sees"]),
+      q("What ___ he going to do next year?", ["is", "does", "are", "do"]),
+      q("Are you going to fly? — Yes, I ___.", ["am", "do", "going", "will"]),
+      q("They're going to visit us ___.", ["next week", "last week", "yesterday", "a week ago"]),
+      q("___ don't we eat out tonight?", ["Why", "What", "How", "Let's"]),
+      q("Which is correct?", ["I'm going to visit my grandparents.", "I going to visit my grandparents.", "I'm going to visiting my grandparents.", "I'm go to visit my grandparents."]),
+      q("Which sentence is about a plan?", ["We're going to book a flight next week.", "We booked a flight last week.", "We book a flight every year.", "We were booking a flight."]),
+    ]
+  ),
 };
