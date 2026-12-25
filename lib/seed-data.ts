@@ -324,6 +324,7 @@ export const UNITS: UnitSeed[] = [
   { code: "EF-ELE-32", level: "EF-ELE", title: "32-dars", subtitle: "Experiences or things? — verb + to + infinitive, bucket list", color: "yellow", icon: "book", locked: 1, date: "", clip: null },
   { code: "EF-ELE-33", level: "EF-ELE", title: "33-dars", subtitle: "How smart is your phone? — phones and the internet, the or no the; public transport", color: "yellow", icon: "chat", locked: 1, date: "", clip: null },
   { code: "EF-ELE-34", level: "EF-ELE", title: "34-dars", subtitle: "I've seen it ten times! — present perfect, irregular past participles", color: "green", icon: "book", locked: 1, date: "", clip: null },
+  { code: "EF-ELE-35", level: "EF-ELE", title: "35-dars", subtitle: "He's been everywhere! — present perfect or past simple, irregular verbs", color: "green", icon: "food", locked: 1, date: "", clip: null },
 ];
 
 export async function seedDatabase() {

@@ -1144,4 +1144,41 @@ Ikki bo'g'inli so'zlarning ko'pchiligida urg'u **birinchi** bo'g'inda: **ar**gue
       q("Which is correct?", ["Has he ever read a Japanese novel?", "Have he ever read a Japanese novel?", "Did he ever read a Japanese novel?", "Has he ever readed a Japanese novel?"]),
     ]
   ),
+  "EF-ELE-35": rule(
+    "Present perfect yoki past simple?",
+    `Ikkalasi ham o'tgan voqea haqida, lekin farqi bor.
+
+## Present perfect — tajriba, vaqt aytilmaydi
+• **Have** you **been** to the new Thai restaurant? — Hech borganmisan?
+• I**'ve eaten** Japanese food. · She**'s never won** a medal.
+• Ko'pincha: **ever, never, recently, twice, three times**
+
+## Past simple — aniq vaqt, aniq voqea
+• I **went** there **last week**. · **When did** you **go** there? · **Did** you **like** it?
+• Vaqt iboralari: **yesterday, last week / month / year, two days ago, in 2020, on Wednesday, when I was a child**
+
+## Odatiy suhbat
+Suhbat ko'pincha present perfect bilan boshlanadi, keyin tafsilotlar past simple bilan so'raladi:
+A: **Have** you **been** to Mexican Wave? — B: Yes, I **have**.
+A: **When did** you **go** there? — B: Last month. I **went** with people from work.
+
+## Eslatma
+• Aniq vaqt bilan present perfect ishlatilmaydi: I've went / I've been there last year — xato → I **went** there last year.
+• **When** bilan savol — doim past simple: When **did** you meet him?
+
+## Past participle (3-shakl)
+be → **been** · do → **done** · eat → **eaten** · speak → **spoken** · sing → **sung** · lose → **lost** · meet → **met** · win → **won** · get → **got** · have → **had**`,
+    [
+      q("Have you been to Mexican Wave? — Yes. I ___ there last month.", ["went", "have been", "have gone", "go"]),
+      q("___ you ever been to Samarkand?", ["Have", "Did", "Were", "Do"]),
+      q("When ___ you go there?", ["did", "have", "were", "do"]),
+      q("I ___ my phone yesterday.", ["lost", "have lost", "lose", "losed"]),
+      q("She ___ a medal in 2020.", ["won", "has won", "wins", "has winned"]),
+      q("I've never ___ Japanese food.", ["eaten", "ate", "eat", "eated"]),
+      q("Have you ever ___ to a famous person?", ["spoken", "spoke", "speaked", "speak"]),
+      q("Which time expression goes with the past simple?", ["last week", "ever", "never", "recently"]),
+      q("Which is correct?", ["I went to London last year.", "I've been to London last year.", "I've went to London last year.", "I go to London last year."]),
+      q("Which is correct?", ["Have you ever sung in public?", "Did you ever sung in public?", "Have you ever sang in public?", "Have you ever sing in public?"]),
+    ]
+  ),
 };
