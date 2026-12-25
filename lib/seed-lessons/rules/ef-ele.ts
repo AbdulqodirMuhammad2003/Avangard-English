@@ -1079,4 +1079,36 @@ Ikki bo'g'inli so'zlarning ko'pchiligida urg'u **birinchi** bo'g'inda: **ar**gue
       q("Which is correct?", ["She learned to swim when she was eight.", "She learned swim when she was eight.", "She learned to swam when she was eight.", "She learned swimming to when she was eight."]),
     ]
   ),
+  "EF-ELE-33": rule(
+    "Aniq artikl: the yoki the siz",
+    `O'zbek tilida artikl yo'q, shuning uchun **the** ni qachon ishlatishni yodlab olish kerak.
+
+## the ishlatiladi
+• Orttirma darajadan oldin: **the best** app, **the biggest** city
+• Faqat bitta bo'lgan narsalar: **the sun**, **the world**, **the internet**, **the Tube**
+• Ikkalamizga ma'lum bo'lgan aniq narsa: Can you close **the door**? (shu xonadagi eshik)
+• Ilgari tilga olingan narsa: I bought a phone. **The** phone is great.
+
+## the ishlatilmaydi
+• Umuman olingan odamlar yoki narsalar (ko'plik yoki sanalmaydigan): **Men** use the internet more than **women**. · I love **dogs**. · **Music** is important to me.
+• Ovqatlanish: have **breakfast / lunch / dinner**
+• Ba'zi umumiy joylar: go to **work**, at **school**, at **university**, go **home**, in **bed**
+• Transport bilan **by**: by **bus**, by **coach**, by **train**
+
+## Talaffuz
+• Undosh tovushdan oldin /ðə/: **the** centre, **the** sun, **the** world
+• Unli tovushdan oldin /ði/: **the** alphabet, **the** end, **the** internet`,
+    [
+      q("___ use the internet more than women.", ["Men", "The men", "A men", "The man"]),
+      q("It's ___ best app in the world.", ["the", "—", "a", "an"]),
+      q("I have ___ at one o'clock.", ["lunch", "the lunch", "a lunch", "the lunches"]),
+      q("She goes to ___ by bus.", ["work", "the work", "a work", "works"]),
+      q("___ sun is very hot today.", ["The", "—", "A", "An"]),
+      q("I love ___. They're my favourite animals.", ["dogs", "the dogs", "a dogs", "dog"]),
+      q("Can you close ___ door, please?", ["the", "—", "a", "an"]),
+      q("We went to Samarkand ___.", ["by coach", "by the coach", "by a coach", "with coach"]),
+      q("Which is pronounced /ði/?", ["the internet", "the centre", "the sun", "the world"]),
+      q("Which is correct?", ["I usually go home at six.", "I usually go to the home at six.", "I usually go to home at six.", "I usually go the home at six."]),
+    ]
+  ),
 };

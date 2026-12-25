@@ -322,6 +322,7 @@ export const UNITS: UnitSeed[] = [
   { code: "EF-ELE-30", level: "EF-ELE", title: "30-dars", subtitle: "The fortune teller — verb phrases, be going to (predictions)", color: "blue", icon: "book", locked: 1, date: "", clip: null },
   { code: "EF-ELE-31", level: "EF-ELE", title: "31-dars", subtitle: "Culture shock — adverbs of manner and modifiers, money", color: "yellow", icon: "chat", locked: 1, date: "", clip: null },
   { code: "EF-ELE-32", level: "EF-ELE", title: "32-dars", subtitle: "Experiences or things? — verb + to + infinitive, bucket list", color: "yellow", icon: "book", locked: 1, date: "", clip: null },
+  { code: "EF-ELE-33", level: "EF-ELE", title: "33-dars", subtitle: "How smart is your phone? — phones and the internet, the or no the; public transport", color: "yellow", icon: "chat", locked: 1, date: "", clip: null },
 ];
 
 export async function seedDatabase() {
