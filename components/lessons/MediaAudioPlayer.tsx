@@ -73,7 +73,12 @@ export function MediaAudioPlayer({ src, autoPlay = false }: { src: string; autoP
         ref={audio}
         src={src}
         preload="metadata"
-        onPlay={() => {
+        onPlay={(e) => {
+          // Bir mashqda bir nechta yozuv bo'lsa — bir vaqtda faqat bittasi o'ynaydi.
+          const me = e.currentTarget;
+          document.querySelectorAll("audio").forEach((a) => {
+            if (a !== me && !a.paused) a.pause();
+          });
           setPlaying(true);
           setStarted(true);
         }}

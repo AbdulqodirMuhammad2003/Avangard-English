@@ -857,8 +857,28 @@ export function ExerciseRun({
                 const stem = kind === "audiotext" ? q.prompt : q.prompt.split("||")[1];
                 const gotIt = checked !== null && pageQuestionRight(k);
                 const multi = rightOptions(q).length > 1;
+                // Bitta mashqda bir nechta yozuv bo'lsa (masalan, ikki video yoki
+                // ikki trek): yangi yozuv boshlangan savol ustida o'z pleyeri.
+                // Birinchi yozuv yuqorida, savollar blokidan tashqarida.
+                const media = q.audio_text;
+                const newMedia =
+                  kind === "audiotext" && k > 0 && media && media !== pending[k - 1].audio_text ? media : null;
                 return (
                   <li key={q.id} className="flex flex-col gap-2.5">
+                    {newMedia && isMediaRef(newMedia) && (
+                      <MediaAudioPlayer key={newMedia} src={mediaUrl(newMedia)} autoPlay={false} />
+                    )}
+                    {newMedia && isYouTubeRef(newMedia) && toYouTubeEmbedUrl(newMedia, null, null) && (
+                      <div className="aspect-video w-full overflow-hidden rounded-2xl bg-black shadow-md">
+                        <iframe
+                          src={toYouTubeEmbedUrl(newMedia, null, null)!}
+                          title={t("Mashq videosi", "Exercise video")}
+                          className="h-full w-full"
+                          allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                          allowFullScreen
+                        />
+                      </div>
+                    )}
                     <p lang="en" className="flex items-start gap-2.5 text-base font-semibold text-ink-950 dark:text-ink-50">
                       <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-gold-400 text-sm font-bold text-ink-950">
                         {k + 1}
