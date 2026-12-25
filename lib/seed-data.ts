@@ -319,6 +319,7 @@ export const UNITS: UnitSeed[] = [
   { code: "EF-ELE-27", level: "EF-ELE", title: "27-dars", subtitle: "Facts and figures — comparatives, high numbers; at a restaurant", color: "red", icon: "chart", locked: 1, date: "", clip: { url: "https://www.youtube.com/watch?v=tc3HJGsZ-Ms", title: "Practical English 5: at a restaurant", kind: "film", start: null, end: null } },
   { code: "EF-ELE-28", level: "EF-ELE", title: "28-dars", subtitle: "The most dangerous place… — places and buildings, superlatives", color: "blue", icon: "home", locked: 1, date: "", clip: null },
   { code: "EF-ELE-29", level: "EF-ELE", title: "29-dars", subtitle: "Five continents in a day — be going to (plans), city holidays", color: "blue", icon: "plane", locked: 1, date: "", clip: null },
+  { code: "EF-ELE-30", level: "EF-ELE", title: "30-dars", subtitle: "The fortune teller — verb phrases, be going to (predictions)", color: "blue", icon: "book", locked: 1, date: "", clip: null },
 ];
 
 export async function seedDatabase() {

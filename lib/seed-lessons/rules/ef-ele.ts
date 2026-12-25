@@ -984,4 +984,37 @@ Kimgadir **nima qilish / qilmaslik** kerakligini aytamiz.
       q("Which sentence is about a plan?", ["We're going to book a flight next week.", "We booked a flight last week.", "We book a flight every year.", "We were booking a flight."]),
     ]
   ),
+  "EF-ELE-30": rule(
+    "be going to (bashoratlar)",
+    `**be going to** faqat reja uchun emas, **bashorat** uchun ham ishlatiladi — hozir ko'rib yoki bilib turgan narsamizga qarab kelajakni aytamiz.
+
+## Reja yoki bashorat?
+• **Reja** (o'zim qaror qildim): She's going to **go on holiday** next week.
+• **Bashorat** (shunday bo'lishini o'ylayman / ko'ryapman): She's going to **be very lucky**. · Look at those clouds! **It's going to rain.**
+
+## Shakllari (29-dars bilan bir xil)
+• (+) You**'re going to** fall in love. · It**'s going to** snow.
+• (−) He **isn't going to** win. · They **aren't going to** be late.
+• (?) **Am** I **going to** be happy? — Yes, you **are**. / No, you**'re not**.
+
+## Bashorat uchun foydali iboralar
+• **I think** it's going to snow tonight. · **I don't think** they're going to win.
+• **Be careful!** You're going to fall!
+• **Maybe.** / **I'm sure.**
+
+## So'z urg'usi
+Ikki bo'g'inli so'zlarning ko'pchiligida urg'u **birinchi** bo'g'inda: **ar**gue, **for**tune, **mar**ried. Ba'zilarida — **ikkinchi**da: be**lieve**, i**dea**, sur**prise**, to**day**.`,
+    [
+      q("Look at those clouds. It ___ going to rain.", ["'s", "'re", "does", "will"]),
+      q("___ I going to be happy?", ["Am", "Do", "Is", "Are"]),
+      q("You're going to ___ married.", ["get", "getting", "got", "gets"]),
+      q("Be careful! You're going to ___!", ["fall", "falling", "fell", "falls"]),
+      q("I don't think they're going ___ the match.", ["to win", "win", "winning", "to winning"]),
+      q("Which is a prediction?", ["It's going to be cold tomorrow.", "We're going to book a hotel.", "I'm going to visit my aunt on Sunday.", "They're going to rent a car."]),
+      q("Which is a plan?", ["I'm going to start a new course in May.", "You're going to be lucky.", "It's going to snow.", "Our team is going to lose."]),
+      q("Which word is stressed on the second syllable?", ["believe", "argue", "money", "travel"]),
+      q("Which word is stressed on the first syllable?", ["fortune", "surprise", "idea", "today"]),
+      q("Which is correct?", ["I think it's going to snow tonight.", "I think it going to snow tonight.", "I think it's going to snowing tonight.", "I think it's go to snow tonight."]),
+    ]
+  ),
 };
