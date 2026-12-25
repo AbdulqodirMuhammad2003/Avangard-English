@@ -884,4 +884,38 @@ Kimgadir **nima qilish / qilmaslik** kerakligini aytamiz.
       q("Which is correct?", ["How much water do you drink?", "How many water do you drink?", "How much waters do you drink?", "How many waters you drink?"]),
     ]
   ),
+  "EF-ELE-27": rule(
+    "Qiyoslash sifatlari (comparative adjectives)",
+    `Ikki narsani solishtirganda sifatning **qiyosiy darajasi** + **than** ishlatiladi (o'zbekcha **...dan ...roq**): Gold is heavier **than** silver. — Oltin kumushdan og'irroq.
+
+## Qanday yasaladi?
+• Bir bo'g'inli: **+er** — loud → **louder**, short → **shorter**, cheap → **cheaper**
+• **-e** bilan tugasa: **+r** — nice → **nicer**, large → **larger**
+• Bitta unli + bitta undosh: undosh **ikkilanadi** — big → **bigger**, hot → **hotter**, thin → **thinner**
+• Undosh + **y**: **y → ier** — heavy → **heavier**, easy → **easier**, happy → **happier**
+• Uzun sifatlar (2–3+ bo'g'in): **more** + sifat — **more** dangerous, **more** difficult, **more** expensive
+• Noto'g'ri: good → **better**, bad → **worse**, far → **further**
+
+## Eslatma
+• **than** (dan), **then** emas: bigger **than** Japan
+• **more** va **-er** birga ishlatilmaydi: more bigger — xato
+• Talaffuz: **-er** va **than** kuchsiz /ə/ bilan aytiladi: a loud**er** noise **than** a lion
+
+## Katta sonlar
+• 199 = one hundred **and** ninety-nine · 650 = six hundred **and** fifty
+• 4,000 = four thousand · 25,000 = twenty-five thousand · 67,000,000 = sixty-seven million
+• **hundred, thousand, million** songa ko'plik **-s** olmaydi: two hundred (two hundreds — xato)`,
+    [
+      q("China is ___ than Japan.", ["bigger", "biger", "more big", "more bigger"]),
+      q("Gold is ___ than silver.", ["heavier", "heavyer", "more heavy", "heavyest"]),
+      q("K2 is ___ than Everest.", ["more difficult", "difficulter", "more difficulter", "difficult"]),
+      q("Today is ___ than yesterday. (good)", ["better", "gooder", "more good", "best"]),
+      q("The weather is ___ than last week. (bad)", ["worse", "badder", "more bad", "worst"]),
+      q("My sister is taller ___ me.", ["than", "then", "that", "as"]),
+      q("Edinburgh is ___ than Sydney in July. (hot)", ["hotter", "hoter", "more hot", "hottest"]),
+      q("This test is ___ than the last one. (easy)", ["easier", "easyer", "more easy", "more easier"]),
+      q("650 =", ["six hundred and fifty", "six hundreds fifty", "sixty-five", "six hundred fifteen"]),
+      q("Which is correct?", ["There are two hundred people.", "There are two hundreds people.", "There are two hundreds of people.", "There are two hundred of people."]),
+    ]
+  ),
 };

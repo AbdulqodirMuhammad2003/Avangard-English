@@ -195,14 +195,14 @@ export const EF_ELE_26_EXERCISES: SeedExercise[] = [
       mistake("I eat *a little biscuits.", "Countable → a few biscuits."),
       mistake("There's a lot *sugar in Coke.", "a lot of sugar."),
       mistake("I don't eat *many fast food.", "Uncountable → much."),
-      mistake("There are *a few milk in the fridge.", "Uncountable → There's a little milk."),
+      mistake("There's *a few milk in the fridge.", "Uncountable → There's a little milk."),
     ],
   },
   {
     title: "/ʃ/ or /s/?",
     skill: "Pronunciation",
     kind: "choice",
-    instructions: "Choose the word with a different first sound.",
+    instructions: "Choose the correct word.",
     questions: [
       say("Which word starts with /ʃ/?", ["sugar", "salt", "sweets", "salad"]),
       say("Which word starts with /s/?", ["cereal", "shopping", "sure", "shower"]),

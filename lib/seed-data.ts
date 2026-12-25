@@ -316,6 +316,7 @@ export const UNITS: UnitSeed[] = [
   { code: "EF-ELE-24", level: "EF-ELE", title: "24-dars", subtitle: "Room 333 — prepositions of place and movement, there was / there were", color: "blue", icon: "book", locked: 1, date: "", clip: null },
   { code: "EF-ELE-25", level: "EF-ELE", title: "25-dars", subtitle: "#mydinnerlastnight — food and drink, a / an, some / any", color: "red", icon: "food", locked: 1, date: "", clip: null },
   { code: "EF-ELE-26", level: "EF-ELE", title: "26-dars", subtitle: "White gold — food containers, how much / how many, quantifiers", color: "red", icon: "food", locked: 1, date: "", clip: null },
+  { code: "EF-ELE-27", level: "EF-ELE", title: "27-dars", subtitle: "Facts and figures — comparatives, high numbers; at a restaurant", color: "red", icon: "chart", locked: 1, date: "", clip: { url: "https://www.youtube.com/watch?v=tc3HJGsZ-Ms", title: "Practical English 5: at a restaurant", kind: "film", start: null, end: null } },
 ];
 
 export async function seedDatabase() {
