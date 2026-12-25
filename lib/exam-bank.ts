@@ -8,6 +8,7 @@
 
 import { A1_EXAM_BANK } from "./exam-banks/a1";
 import { B1_EXAM_BANK } from "./exam-banks/b1";
+import { EF_ELE_EXAM_BANK } from "./exam-banks/ef-ele";
 
 export interface ExamGrammarItem {
   prompt: string;
@@ -23,4 +24,5 @@ export const GRAMMAR_BANKS: Record<string, Record<string, ExamGrammarItem[]>> = 
   A2: {},
   B1: B1_EXAM_BANK,
   B2: {},
+  "EF-ELE": EF_ELE_EXAM_BANK,
 };

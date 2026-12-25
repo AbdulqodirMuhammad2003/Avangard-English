@@ -3,7 +3,7 @@ import { sql } from "./db";
 import { getLevelBoard, UNLOCK_RULE_ENABLED, UNLOCK_THRESHOLD } from "./data";
 import { GRAMMAR_BANKS, type ExamGrammarItem } from "./exam-bank";
 import { normalizeAnswer } from "./english-speech";
-import { curriculumOfLevel, levelInfo, levelLabel } from "./levels";
+import { curriculumOfLevel, LEVEL_INFO, levelInfo, levelLabel } from "./levels";
 import { localizeLabel, translator, type Lang } from "./i18n";
 
 /**
@@ -34,14 +34,16 @@ const EXAMS: Record<string, { title: string; bank: Record<string, ExamGrammarIte
 /** Bankida savol bor (tayyor) imtihon. */
 const isReady = (level: string) => Object.keys(EXAMS[level]?.bank ?? {}).length > 0;
 const EXAM_LEVELS = Object.keys(EXAMS);
+/** Darajaning kurs ichidagi tartibi (LEVEL_INFO ro'yxati bo'yicha). */
+const levelOrder = (code: string) => LEVEL_INFO.findIndex((l) => l.code === code);
 
 /** O'quvchi qaysi daraja imtihonini ko'radi: o'z darajasiniki; u darajada
- *  imtihon hali bo'lmasa — o'z kursidagi oxirgi tayyor imtihon (o'tganini
+ *  imtihon hali bo'lmasa — o'z kursidagi o'z darajasidan yuqori bo'lmagan oxirgi tayyor imtihon (o'tganini
  *  ko'rsatish uchun); kursida hech biri bo'lmasa — o'z darajasi («tayyorlanmoqda»). */
 async function examLevelOf(userId: number): Promise<{ level: string; isTeacher: boolean }> {
   const [u] = await sql<{ level: string; role: string }[]>`SELECT level, role FROM users WHERE id = ${userId}`;
   return {
-    level: !u ? EXAM_LEVELS[0] : EXAMS[u.level] ? u.level : EXAM_LEVELS.filter((c) => curriculumOfLevel(c) === curriculumOfLevel(u.level)).at(-1) ?? u.level,
+    level: !u ? EXAM_LEVELS[0] : EXAMS[u.level] ? u.level : EXAM_LEVELS.filter((c) => curriculumOfLevel(c) === curriculumOfLevel(u.level) && levelOrder(c) <= levelOrder(u.level)).at(-1) ?? u.level,
     isTeacher: u?.role === "teacher",
   };
 }
