@@ -1181,4 +1181,42 @@ be → **been** · do → **done** · eat → **eaten** · speak → **spoken** 
       q("Which is correct?", ["Have you ever sung in public?", "Did you ever sung in public?", "Have you ever sang in public?", "Have you ever sing in public?"]),
     ]
   ),
+  "EF-ELE-36": rule(
+    "Takrorlash: savol tuzish",
+    `Inglizcha savolda **yordamchi fe'l** egadan **oldin** keladi. Qaysi yordamchi fe'l kerakligi zamonga bog'liq.
+
+## Savol tartibi
+**(So'roq so'z) + yordamchi fe'l + ega + asosiy fe'l …?**
+• **Where do you live?** (Where you live? — xato)
+
+## Qaysi yordamchi fe'l?
+| Zamon / tuzilma | Savol |
+|---|---|
+| be (am / is / are) | **Are** you tidy? · Where **are** your parents from? |
+| Present simple | What **do** you usually do? · **Does** she like jazz? |
+| Present continuous | Why **are** you learn**ing** English? |
+| Past simple | What **did** you do last weekend? (did + fe'lning 1-shakli: did you **get**) |
+| be going to | Where **are** you **going to** go? |
+| can | **Can** you play a musical instrument? (Does he can — xato) |
+| Present perfect | **Have** you ever **been** to Britain? · **Has** she **seen** it? |
+
+## So'roq so'zlar
+**What** (nima) · **Where** (qayerda) · **When** (qachon) · **Why** (nega) · **How** (qanday) · **Who** (kim) · **What time** (soat nechada) · **How many** (nechta) · **How much** (qancha) · **What kind of** (qanday turdagi) · **How often** (qanchalik tez-tez)
+
+## Eslatma
+• **be** va **can** bilan **do / did** ishlatilmaydi.
+• **did** dan keyin fe'l o'zgarmaydi: What time did you **get** up? (got — xato)`,
+    [
+      q("Where ___ you live?", ["do", "are", "did", "have"]),
+      q("What ___ you do last weekend?", ["did", "do", "have", "are"]),
+      q("Why ___ you learning English?", ["are", "do", "did", "have"]),
+      q("___ you ever been to India?", ["Have", "Did", "Are", "Do"]),
+      q("___ she play the piano?", ["Can", "Does can", "Is", "Has"]),
+      q("Where ___ you going to go on holiday?", ["are", "do", "did", "have"]),
+      q("What time did you ___ up?", ["get", "got", "getting", "gets"]),
+      q("___ he like jazz?", ["Does", "Do", "Is", "Has"]),
+      q("Which is correct?", ["Where are your parents from?", "Where do your parents from?", "Where your parents are from?", "Where are from your parents?"]),
+      q("Which is correct?", ["How often do you go to the gym?", "How often you go to the gym?", "How often are you go to the gym?", "How often does you go to the gym?"]),
+    ]
+  ),
 };
