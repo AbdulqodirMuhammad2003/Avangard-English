@@ -1017,4 +1017,36 @@ Ikki bo'g'inli so'zlarning ko'pchiligida urg'u **birinchi** bo'g'inda: **ar**gue
       q("Which is correct?", ["I think it's going to snow tonight.", "I think it going to snow tonight.", "I think it's going to snowing tonight.", "I think it's go to snow tonight."]),
     ]
   ),
+  "EF-ELE-31": rule(
+    "Ravishlar: holat ravishlari va kuchaytiruvchilar",
+    `**Ravish** (adverb) ish-harakat **qanday** bajarilishini aytadi: She drives **carefully**. — U **ehtiyotkorlik bilan** haydaydi. Sifat esa otni tasvirlaydi: a **careful** driver.
+
+## Qanday yasaladi?
+• Odatda sifat + **-ly**: slow → **slowly**, quiet → **quietly**, polite → **politely**
+• **-y** → **-ily**: easy → **easily**, happy → **happily**
+• **-ful** → **-fully**: careful → **carefully** (ikkita l)
+• Noto'g'ri: good → **well**, hard → **hard**, fast → **fast**, late → **late**
+• Diqqat: **hardly** = deyarli ... emas (boshqa ma'no!). He works **hard** (qattiq ishlaydi).
+
+## Qayerga qo'yiladi?
+• Fe'ldan (yoki fe'l + to'ldiruvchidan) **keyin**: She speaks English **fluently** (speaks fluently English — xato).
+• Kuchaytiruvchilar (**very, really, incredibly, quite, not very**) sifat yoki ravishdan **oldin**:
+  - **really** big portions · **incredibly** friendly · **quite** fast · **very** well · **not very** good
+
+## Sifat bilan ravishni adashtirmang
+• The test was **incredibly** easy (incredible easy — xato).
+• He sings **well** (sings good — xato).`,
+    [
+      q("He drives very ___.", ["carefully", "careful", "carefuly", "care"]),
+      q("She speaks English ___.", ["well", "good", "goodly", "nice"]),
+      q("My father works very ___.", ["hard", "hardly", "hardy", "hardily"]),
+      q("They drive very ___.", ["fast", "fastly", "faster", "fastily"]),
+      q("The portions were ___ big.", ["really", "real", "reallyly", "much"]),
+      q("easy → ___", ["easily", "easyly", "easly", "easy"]),
+      q("Which is correct?", ["She speaks English fluently.", "She speaks fluently English.", "She fluently speaks English fluently.", "She speaks English fluent."]),
+      q("Which is correct?", ["The people are incredibly friendly.", "The people are incredible friendly.", "The people are friendly incredibly.", "The people incredibly are friendly."]),
+      q("Which word is an adjective?", ["quiet", "quietly", "slowly", "politely"]),
+      q("He's a ___ driver. He drives ___.", ["careful … carefully", "carefully … careful", "careful … careful", "carefully … carefully"]),
+    ]
+  ),
 };
