@@ -1111,4 +1111,37 @@ Ikki bo'g'inli so'zlarning ko'pchiligida urg'u **birinchi** bo'g'inda: **ar**gue
       q("Which is correct?", ["I usually go home at six.", "I usually go to the home at six.", "I usually go to home at six.", "I usually go the home at six."]),
     ]
   ),
+  "EF-ELE-34": rule(
+    "Present perfect: tajriba (ever / never)",
+    `**Present perfect** hayotimizda **qachondir** bo'lgan (yoki bo'lmagan) tajriba haqida gapiradi — **qachon** bo'lgani muhim emas: I**'ve read** the book. — Kitobni **o'qiganman**.
+
+## Shakli: have / has + past participle (3-shakl)
+| | (+) | (−) | (?) |
+|---|---|---|---|
+| I / you / we / they | I**'ve seen** it | I **haven't seen** it | **Have** you **seen** it? |
+| he / she / it | She**'s read** it | She **hasn't read** it | **Has** she **read** it? |
+
+• Qisqa javob: Have you seen it? — **Yes, I have.** / **No, I haven't.** (Yes, I did — xato)
+• **'s** = **has** ham bo'lishi mumkin: Ben**'s** fallen in love = Ben **has** fallen…
+
+## Past participle (3-shakl)
+• To'g'ri fe'llar: **-ed** (o'tgan zamon bilan bir xil): watch → **watched**, open → **opened**, book → **booked**
+• Noto'g'ri fe'llar — yodlash kerak: see – saw – **seen** · read – read – **read** /red/ · hear – heard – **heard** · buy – bought – **bought** · fall – fell – **fallen** · give – gave – **given** · leave – left – **left** · tell – told – **told** · be – was – **been** · eat – ate – **eaten**
+
+## ever va never
+• **Have** you **ever** cried in a film? — Hech ... ganmisan?
+• I**'ve never** opened a bank account. — Hech qachon ... maganman. (**never** bilan **not** ishlatilmaydi)`,
+    [
+      q("I ___ seen that film.", ["'ve", "'s", "did", "am"]),
+      q("She ___ read the book.", ["has", "have", "did", "is"]),
+      q("___ you ever cried in a film?", ["Have", "Did", "Has", "Do"]),
+      q("Have you seen it? — No, I ___.", ["haven't", "didn't", "don't", "hasn't"]),
+      q("see → past participle", ["seen", "saw", "seed", "sawn"]),
+      q("give → past participle", ["given", "gave", "gived", "give"]),
+      q("leave → past participle", ["left", "leaved", "leave", "lefted"]),
+      q("Ben's ___ in love with Sally.", ["fallen", "fell", "fall", "falled"]),
+      q("Which is correct?", ["I've never been to London.", "I haven't never been to London.", "I've never went to London.", "I never have been to London."]),
+      q("Which is correct?", ["Has he ever read a Japanese novel?", "Have he ever read a Japanese novel?", "Did he ever read a Japanese novel?", "Has he ever readed a Japanese novel?"]),
+    ]
+  ),
 };
