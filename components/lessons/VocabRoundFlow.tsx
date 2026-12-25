@@ -661,6 +661,9 @@ function StageQuestion({
 
 /** Imloda qabul qilinadigan belgilar: harflar, raqamlar, apostrof va chiziqcha. */
 const SPELL_CHAR = /[a-z0-9'’-]/i;
+/** So'zdagi tinish belgilari (?, !, ., …) yozilmaydi: ular katak emas,
+ *  oldindan qo'yilgan belgi bo'lib turadi (masalan, «Sorry?»). */
+const isTypable = (ch: string) => SPELL_CHAR.test(ch);
 
 function SpellingStage({
   word,
@@ -672,8 +675,8 @@ function SpellingStage({
   const t = useT();
   const target = word.word;
   const letterSlots = useMemo(() => target.split(""), [target]);
-  // Yoziladigan belgilar soni (bo'shliqlarsiz) — kataklar shuncha.
-  const letterCount = letterSlots.filter((ch) => ch !== " ").length;
+  // Yoziladigan belgilar soni (bo'shliq va tinish belgilarisiz) — kataklar shuncha.
+  const letterCount = letterSlots.filter(isTypable).length;
   // Kataklar o'lchami eng uzun so'zga qarab tanlanadi — telefonda so'z bitta
   // qatorda qolishi uchun. Bir nechta so'zli ibora bo'shliqlarda bo'linadi.
   const longest = Math.max(...target.split(" ").map((w) => w.length));
@@ -686,10 +689,11 @@ function SpellingStage({
     "--tile": `min(${tileMax}rem, calc((100cqw - ${(longest - 1) * gapPx}px) / ${longest}))`,
     gap: `${gapPx}px`,
   } as CSSProperties;
-  // So'zlar bo'yicha guruhlangan kataklar: [belgi, umumiy tartib raqami].
+  // So'zlar bo'yicha guruhlangan kataklar: [belgi, yoziladigan belgining
+  // tartib raqami]; tinish belgisi — -1 (katak emas, oldindan qo'yilgan).
   const wordGroups = useMemo(() => {
     let pos = 0;
-    return target.split(" ").map((w) => w.split("").map((ch) => [ch, pos++] as const));
+    return target.split(" ").map((w) => w.split("").map((ch) => [ch, isTypable(ch) ? pos++ : -1] as const));
   }, [target]);
 
   // O'quvchi yozgan harflar (bo'shliqlarsiz); kataklarga ketma-ket tushadi.
@@ -716,7 +720,7 @@ function SpellingStage({
     const cur = typedRef.current;
     if (checkedRef.current !== null || cur.length < letterCount) return;
     let k = 0;
-    const answer = letterSlots.map((ch) => (ch === " " ? " " : cur[k++])).join("");
+    const answer = letterSlots.map((ch) => (isTypable(ch) ? cur[k++] : ch)).join("");
     const ok = normalize(answer) === normalize(target);
     checkedRef.current = ok;
     setChecked(ok);
@@ -791,7 +795,18 @@ function SpellingStage({
       <div className="relative flex flex-wrap items-center justify-center gap-x-3 gap-y-2" style={{ containerType: "inline-size" }}>
         {wordGroups.map((group, gi) => (
           <span key={gi} className="flex flex-nowrap justify-center" style={tileVars}>
-            {group.map(([, pos]) => {
+            {group.map(([ch, pos], i) => {
+              if (pos < 0) {
+                return (
+                  <span
+                    key={`p${i}`}
+                    style={{ height: "calc(var(--tile) * 1.2)", fontSize: "calc(var(--tile) * 0.6)" }}
+                    className="flex shrink-0 items-end justify-center px-0.5 pb-1 font-bold text-ink-400 dark:text-ink-500"
+                  >
+                    {ch}
+                  </span>
+                );
+              }
               const letter = typed[pos] ?? "";
               const isCursor = checked === null && pos === typed.length;
               return (
