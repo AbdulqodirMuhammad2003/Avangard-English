@@ -918,4 +918,36 @@ Kimgadir **nima qilish / qilmaslik** kerakligini aytamiz.
       q("Which is correct?", ["There are two hundred people.", "There are two hundreds people.", "There are two hundreds of people.", "There are two hundred of people."]),
     ]
   ),
+  "EF-ELE-28": rule(
+    "Orttirma daraja (superlative adjectives)",
+    `Uch yoki undan ko'p narsa ichida **eng ...** ni aytish uchun **the** + sifatning orttirma darajasi ishlatiladi: The Nile is **the longest** river **in** the world. — Nil dunyodagi **eng uzun** daryo.
+
+## Qanday yasaladi?
+| Sifat | Qiyosiy | Orttirma |
+|---|---|---|
+| old, tall, long | older | **the oldest**, **the tallest** |
+| nice, safe (-e) | nicer | **the nicest**, **the safest** |
+| big, hot (undosh ikkilanadi) | bigger | **the biggest**, **the hottest** |
+| busy, happy (y → i) | busier | **the busiest**, **the happiest** |
+| dangerous, beautiful | more dangerous | **the most dangerous**, **the most beautiful** |
+| good / bad | better / worse | **the best** / **the worst** |
+
+## Eslatma
+• Orttirma darajadan oldin doim **the**: Monday is **the worst** day (worst day — xato).
+• Joydan keyin **in**: the tallest building **in** the world / **in** my town (of the world — xato).
+• **most** va **-est** birga ishlatilmaydi: the most funniest — xato → **the funniest**.
+• Talaffuz: **the most d**angerous, **fas-test** — undoshlar guruhini tushirib qoldirmang.`,
+    [
+      q("Russia is ___ country in the world.", ["the biggest", "the bigest", "the most big", "biggest"]),
+      q("What's ___ building in your town?", ["the oldest", "the older", "the most old", "oldest of"]),
+      q("This is ___ street in the city.", ["the busiest", "the busyest", "the most busy", "busiest of"]),
+      q("It's ___ place in the world to cross the road.", ["the most dangerous", "the dangerousest", "the more dangerous", "most dangerous of"]),
+      q("This is ___ restaurant in town. (good)", ["the best", "the goodest", "the better", "the most good"]),
+      q("Monday is ___ day of the week. (bad)", ["the worst", "the baddest", "worse", "the most bad"]),
+      q("The tallest cathedral ___ the world is in Ulm.", ["in", "of", "on", "at"]),
+      q("July is ___ month. (hot)", ["the hottest", "the hotest", "the most hot", "hotter"]),
+      q("Which is correct?", ["She's the funniest person I know.", "She's the most funniest person I know.", "She's the funnyest person I know.", "She's funniest person I know."]),
+      q("Which is correct?", ["What's the most beautiful square?", "What's the beautifulest square?", "What's most beautiful square?", "What's the more beautiful square?"]),
+    ]
+  ),
 };
