@@ -1049,4 +1049,34 @@ Ikki bo'g'inli so'zlarning ko'pchiligida urg'u **birinchi** bo'g'inda: **ar**gue
       q("He's a ___ driver. He drives ___.", ["careful … carefully", "carefully … careful", "careful … careful", "carefully … carefully"]),
     ]
   ),
+  "EF-ELE-32": rule(
+    "Fe'l + to + infinitiv",
+    `Ba'zi fe'llardan keyin ikkinchi fe'l **to + fe'lning oddiy shakli** (infinitiv) bilan keladi: I **decided to go** to Australia. — Avstraliyaga **borishga** qaror qildim.
+
+## Infinitiv oladigan fe'llar
+**decide** (qaror qilmoq) · **forget** (unutmoq, o'tgan: forgot) · **hope** (umid qilmoq) · **learn** (o'rganmoq) · **need** (kerak bo'lmoq) · **plan** (rejalashtirmoq, o'tgan: planned) · **promise** (va'da bermoq) · **remember** (esda tutmoq) · **try** (urinmoq, o'tgan: tried) · **want** (xohlamoq) · **would like** (xohlardim)
+
+## Misollar
+• I **want to learn** Chinese.
+• Don't **forget to lock** the door.
+• She **promised to help** me.
+• **Would** you **like to go** to Australia? — Yes, I **would**. / No, I **wouldn't**.
+
+## Eslatma
+• **to** dan keyin fe'l o'zgarmaydi: She decided **to leave** (to left / to leaving — xato).
+• Birinchi fe'l zamon bo'yicha o'zgaradi: I **wanted** to go · She **needs** to go.
+• **to** kuchsiz /tə/ bilan aytiladi: I want **to** go **to** Australia.`,
+    [
+      q("I want ___ a new car.", ["to buy", "buy", "buying", "to buying"]),
+      q("Would you like ___ to the cinema?", ["to come", "come", "coming", "to coming"]),
+      q("She decided ___ her job.", ["to leave", "leave", "leaving", "to left"]),
+      q("Don't forget ___ the door.", ["to lock", "lock", "locking", "locked"]),
+      q("We need ___ some milk.", ["to get", "get", "getting", "got"]),
+      q("He ___ to call me, but he didn't.", ["promised", "promise to", "promising", "promised to"]),
+      q("Would you like to go? — No, I ___.", ["wouldn't", "don't", "won't", "not"]),
+      q("Which verb takes to + infinitive?", ["decide", "can", "must", "should"]),
+      q("Which is correct?", ["I hope to see you soon.", "I hope see you soon.", "I hope seeing you soon.", "I hope to seeing you soon."]),
+      q("Which is correct?", ["She learned to swim when she was eight.", "She learned swim when she was eight.", "She learned to swam when she was eight.", "She learned swimming to when she was eight."]),
+    ]
+  ),
 };
